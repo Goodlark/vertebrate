@@ -124202,7 +124202,7 @@
     "first_seen": "2026-11-21T20:44:52",
     "week": "2026-W47",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -124459,7 +124459,7 @@
     "first_seen": "2026-11-21T20:44:52",
     "week": "2026-W47",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -125367,7 +125367,7 @@
     "first_seen": "2026-11-22T20:54:51",
     "week": "2026-W47",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -125476,7 +125476,7 @@
     "first_seen": "2026-11-22T20:54:51",
     "week": "2026-W47",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -125688,7 +125688,7 @@
     "first_seen": "2026-11-22T20:54:51",
     "week": "2026-W47",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -125964,7 +125964,7 @@
     "first_seen": "2026-11-24T01:58:54",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -126664,7 +126664,7 @@
     "first_seen": "2026-11-24T01:58:54",
     "week": "2026-W48",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -126794,7 +126794,7 @@
     "first_seen": "2026-11-24T01:58:54",
     "week": "2026-W48",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -128393,7 +128393,7 @@
     "first_seen": "2026-11-24T23:43:41",
     "week": "2026-W48",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -129601,7 +129601,7 @@
     "first_seen": "2026-11-25T23:27:27",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -130402,7 +130402,7 @@
     "first_seen": "2026-11-26T23:27:19",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -130643,7 +130643,7 @@
     "first_seen": "2026-11-26T23:27:19",
     "week": "2026-W48",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -131541,7 +131541,7 @@
     "first_seen": "2026-11-27T23:10:43",
     "week": "2026-W48",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -131981,7 +131981,7 @@
     "first_seen": "2026-11-27T23:10:43",
     "week": "2026-W48",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -132007,7 +132007,7 @@
     "first_seen": "2026-11-27T23:10:43",
     "week": "2026-W48",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -132463,7 +132463,7 @@
     "first_seen": "2026-11-27T23:10:43",
     "week": "2026-W48",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -132589,6 +132589,517 @@
     "week": "2026-W48",
     "why": null,
     "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVE9TSHUxMFJVLVhqMVo0aVJJSFJYSXBrbG1BMjltOHZEOGJqXzlScE85RUhreFY1b3Z4aGNEMFlOTVpKTS1XR0dGaUVwcHo4UThxUHRtRkdpN1kydmFFYndCcm5iLXg0Q19oakpXT2cxQlAyN3Y1TGtydHhyTWM5QmI2ZUJKZVp2Q05WZVNBNU1FSklXZXp0STg1SnZfTS02bGZkOUVVYkpneWdNNlJkbXFjQmFKS1B2eFpKaA?oc=5",
+    "title": "Tesla Files to Buy German Machine Maker EMAG’s Assets to Build Optimus Robots",
+    "source": "24/7 Wall St.",
+    "published": "Sat, 28 Nov 2026 13:53:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Tesla has filed to acquire assets from German machine maker EMAG to manufacture its Optimus humanoid robots.",
+    "companies": [
+      "Tesla",
+      "EMAG"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "robotics"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYVRkenNVYzAweTY3RE1LYWpLdFdWNVlsNmxnVEtuRGkxdWt2RTdBWjB5clQyaURLemRTRW9mZkFPczRWX1Q4b1NuRHRDa0hmS3BCUHc5X2FxbWZLOXEycmVqMkxFUE1xbFNOTktISTZFa0VSNFJZS0lpQVhvdVo5Z2RWb0wxdUotQVh1WVo0OEg2RHhJdkZGbTRwSkdXbHVfSjM5eUNjUTlYVzRKNW5kcWwxbWIwdUVoX21MYWFEZUUyQTdJMTFqTm5zbnI0X2lTLUE?oc=5",
+    "title": "ROKAE Robotics Partners with TermiTech to Deploy Robots in CNPC Laboratory",
+    "source": "Gasgoo",
+    "published": "Sat, 28 Nov 2026 05:13:13 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "ROKAE Robotics and TermiTech are deploying robots into a Chinese National Petroleum Corporation laboratory, marking an industrial expansion for the Chinese robot maker.",
+    "companies": [
+      "ROKAE Robotics",
+      "TermiTech",
+      "CNPC"
+    ],
+    "people": [],
+    "themes": [
+      "industrial automation",
+      "manufacturing",
+      "robotics deployment",
+      "physical AI"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDNxMDVsNGFNb2Jiem56M0l5N2ctb0NPUUNMOWMxZVByaDNMclE2eUIwMnVNVmJvdjlMWDVaTTlMeUVrT3BCYnVVX3BPR0JrS2hFRmU4OFlyczI2RWZaMWZOUTlHZ3EtbVl3WGFiaS00dGVQV0c1ZEpCOHhHSDU2YmhIV3g1cHJiYmd1b2J6azAzUDBLQlV1Mk1QeTFrUGhwSjhSU3M3eWR1SHVoRUtwamlVUQ?oc=5",
+    "title": "Robbyant Open-Sources AI Models for Robot Mapping and Autonomous Navigation",
+    "source": "AI Insider",
+    "published": "Sat, 28 Nov 2026 11:49:16 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Robbyant released open-source AI models designed to help robots map environments and navigate autonomously.",
+    "companies": [
+      "Robbyant"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous navigation",
+      "robot mapping",
+      "open-source",
+      "physical AI"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEUxWUd6UEZYc3l4dGlZMlJKOUJhZ2psU0dNRGV3TkJ2ZGdHeGVVclBoZXZ0WWJoTHc0eGF6d1cycWNJc3o2a2FVa3lURzQ1NE1HTWFscW5nU0EwRE56TEVmeUVlT2R0cEkxeEJ5OVJja0UzdGhKMy1EbGdBU2QyWXpLS2NBM25zSDlMRFZveWVPTnFv?oc=5",
+    "title": "Volvo Trains AEON Humanoid Robots at Ghent Factory Ahead of 2027 Production Pilot",
+    "source": "Electric Cars Report",
+    "published": "Sat, 28 Nov 2026 07:57:18 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Volvo is training AEON humanoid robots at its Ghent factory for a 2027 production pilot, moving physical AI from concept to assembly line.",
+    "companies": [
+      "Volvo",
+      "AEON"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "factory automation"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX1diOVNldkk3aDcxUlNiRU1ZM0NWVVA1YnJkVzRSMkZmVjJKLXZaZkJGVG9fcFdHTHFGQkNqTkFocDlIQ0tfcU5hQkp6ZF93SGpROVA1ajBZUDJDLXpnakdCTGpEUVJZTFNIcWZEbW5FZXMtOHNFNFF6eWlNSF9HdXljb0ZrYUh0TTRyTXZESjhYY0l3RGc?oc=5",
+    "title": "Volvo to deploy humanoid robots in its car factories by mid-2027",
+    "source": "Engineering and Technology Magazine",
+    "published": "Sat, 28 Nov 2026 06:51:02 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Volvo plans to deploy humanoid robots on its assembly lines by mid-2027, betting on physical AI to handle factory work.",
+    "companies": [
+      "Volvo"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "robotics deployment"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQekcwbU04bEx3SHhud2ZFVUJCbi1rZlRvcm00b2RFRHhZTE1pcVN2RFE0a0Y4cVV1dkZWOHVOcFE1U2Z1a3pmaTlFOS1pUVNwNzJKX3ZpRnZWVE5HMHNvbDdkSDYyckhhMENlMS1WaUhRRHlkNWJZTXduZzhzNzlYcVZiNWVUTm85RjF3SHNCS1A?oc=5",
+    "title": "Xpeng reveals world’s ‘most advanced’ humanoid robot",
+    "source": "CarExpert",
+    "published": "Wed, 25 Nov 2026 21:38:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Xpeng unveiled a humanoid robot it claims is the world's most advanced, expanding the Chinese automaker's push beyond vehicles into physical AI.",
+    "companies": [
+      "Xpeng"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWV5bEFNUU9Rdnp0SHZ1c1BHbngzTkNCRFROY3BnNElUdFg5SmlTR053RDZESjhlU1lTWVQxaEdJcEMzMHlaN0N4eHFnaXpJdnRCTEVqbmhwdGVraWVyQ28yckxkUkU0UXRRUVA5SW4xREE3OHpmVEZjZUlxSVBwQTlwUGd3Vk1YdXhZb0FoSFR4bHM?oc=5",
+    "title": "Waymo's Driverless Cars Keep Making Headlines for the Wrong Reasons",
+    "source": "Futurism",
+    "published": "Sat, 28 Nov 2026 14:50:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Waymo robotaxi was filmed smashing through a railroad crossing barrier, the kind of scenario that engineers love to call an 'edge case' until it happens on camera. Futurism, meanwhile, reports broader—if vaguely sourced—concerns that Waymo is struggling to keep its vehicles under control, suggesting the barrier incident may not be an isolated glitch.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "control systems",
+      "safety",
+      "incident"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWV5bEFNUU9Rdnp0SHZ1c1BHbngzTkNCRFROY3BnNElUdFg5SmlTR053RDZESjhlU1lTWVQxaEdJcEMzMHlaN0N4eHFnaXpJdnRCTEVqbmhwdGVraWVyQ28yckxkUkU0UXRRUVA5SW4xREE3OHpmVEZjZUlxSVBwQTlwUGd3Vk1YdXhZb0FoSFR4bHM?oc=5",
+        "title": "Waymo's Driverless Cars Keep Making Headlines for the Wrong Reasons",
+        "source": "Futurism"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWXQza0o0OFZYTXRadEZsa2VBdXl3QUJmR1JqdUhxelBJQXRWNlNJbDRUQ3EyOVVzRmJjRUZTUWUyZE5lQWNYVnIyOElQNEtVU2dEbFBzcFlpS1JXMzFFV0RjWEFMNTdVWnBBZUt3M0FjNlFBaHlFakw3S2FTeGJ2Ty1jS2Nyams5eTVUbGZPUWxSU0s1cVE?oc=5",
+        "title": "Driverless Waymo SMASHES through railroad crossing barrier",
+        "source": "Yahoo"
+      }
+    ],
+    "body": "<p>A Waymo robotaxi, empty of any human hand on the wheel, drove through a lowered railroad crossing gate this week, snapping the striped arm clean off as if it were a toothpick. The footage, which circulated widely after being picked up by Yahoo, shows the vehicle rolling forward with the mechanical confidence of a car that has been told, correctly, that no train is coming, and incorrectly, that a lowered gate is simply part of the scenery. No injuries were reported. The barrier did not survive the encounter.</p>\n\n<p>The incident landed just as Futurism published a separate report arguing that Waymo is having broader difficulty keeping its vehicles under control — a piece notably thin on specifics, offering more atmosphere than evidence. Taken together, though, the two stories have done what individual anecdotes about self-driving cars always seem to do eventually: they've made a single viral clip feel like a pattern, whether or not the data actually supports one.</p>\n\n<p>This is the central tension of the robotaxi business. Waymo has spent years building a reputation as the industry's most careful operator, racking up millions of driverless miles in Phoenix, San Francisco, Los Angeles, and Austin while its rivals stumbled or shut down entirely. That reputation is precisely what makes a railroad-gate incident so newsworthy: it's not that one crash proves the technology is broken, it's that Waymo was supposed to be the company that had already thought of this.</p>\n\n<p>Railroad crossings are a known hard problem in autonomous driving — a gate is a static object, but the logic of \"gate down, do not proceed\" requires a kind of common-sense reasoning that's surprisingly difficult to encode reliably into a perception stack trained mostly on lane lines and brake lights. Engineers have a tidy word for failures like this: edge case. It's a term that sounds reassuring in a slide deck and a lot less reassuring when the edge case is a two-ton vehicle snapping a safety barrier in front of a camera phone.</p>\n\n<p>The stakes here go beyond one bent gate arm. Waymo's expansion plans depend on regulators, city officials, and a skeptical public continuing to extend trust that the company has earned through sheer mileage and a relatively clean safety record. Every viral clip chips at that trust in a way that's disproportionate to its statistical significance — a single dramatic failure can outweigh a thousand unremarkable rides in the court of public opinion, and public opinion is what city councils and state DMVs ultimately answer to.</p>\n\n<p>For the robotics and AV industry more broadly, the episode is a reminder that the hardest part of autonomy was never the easy 95 percent of driving — it's the long tail of weird, infrequent situations that humans navigate on instinct and machines have to be explicitly, painstakingly taught. Until that gap closes, every gate, every oddly parked truck, and every confused pedestrian is a test the industry has to pass in public, with the cameras already rolling.</p>",
+    "slug": "waymo-s-driverless-cars-keep-making-headlines-for-the-wrong--13b04e"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVQ2TUpfaUMyNWVRWmIwbElZczhNX181YWRCdmVfM3JxMHNTMlE1bC0zcXNOcFhBYnI1bl93MTg4YVVvLVVwOVJRaGtsQXhKVldvd1BQWVhERVU1aExiRDY4NG9nTFoxbzdQTDVJeHVreWFrdnMyYVFTY0o4VEw1YTl6WUNSX29kTVA3S1EyNTdCX3Y1SUh0VnpOTG9rVWZacHJfdg?oc=5",
+    "title": "A Dallas Rider Tried Tesla’s Driverless Cybercab, Then Checked What Uber Would Charge",
+    "source": "Yahoo Autos",
+    "published": "Sat, 28 Nov 2026 21:21:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A Tesla Cybercab test rider in Dallas compares the driverless experience to Uber pricing in a personal account.",
+    "companies": [
+      "Tesla",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "rideshare"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUlBWSGF5NDFSWWFiRk16TGVjbmRjSmpndFFaS3ZrcW91WEU1VFoyNE9LZHdhVWZpYTdFNHVXVmo5d25IVEFJTUJ0Z3VTSWtkSW1ESlNRWUJaaHlDcWk1OTk4Um5OaDBRY0hiM1pGbU8xYjEwM1lXbDFJTlpTcXFBRTVKTjN0cVEtbGZQWWJxNnNkb2h2Tmdn?oc=5",
+    "title": "Denver residents keep fucking with Waymo cars",
+    "source": "Westword",
+    "published": "Sat, 28 Nov 2026 18:09:16 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Denver residents have made harassing Waymo driverless vehicles a sport, complicating the company's already tense rollout in the city.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "urban deployment",
+      "public resistance"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOTBlTE5ENGVNVnhxOVNJd1M4NGVORG50clFDV3c3anljQ2x6SW1yeHRFbm5nRGl4Z1lCMjBnME8wTGpibzNXUHdZZXVLbHRSSUF5UHFwYVJGTFFQb0dfLUVDR0RqUXNvR0MtbHR0ZnhxSW9UamM5Y1Z3b2V3VUhYOE5Pbi1SM2pseTNuRkVCMUtMNjJsZExEdld3?oc=5",
+    "title": "Colorado driver blocking and egging dozens of Waymos in bizarre spree",
+    "source": "New York Post",
+    "published": "Sat, 28 Nov 2026 04:47:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Colorado resident engaged in a protest campaign against Waymo's driverless vehicles, blocking and vandalizing dozens of the company's robotaxis over weeks.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "public reaction"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZkx6bUw4aVBabnV6NTdVRVA5WlpEZHdmc0JSWWs1TTlwMWZDT19lTEpQck9WMzZteFQ1ME00UFltS1NDZm9QZFR0ZU1lZkUzZGJpdFFFbmJGU2t3UGtfaEJHaUVIOFFXZm0wTjJpMmVsdjRITkI4UDRYRmhGY2ZxbFZ6engxTjB3VjJybXlnd1ZRMDVtLWFWVFJtRzZFdjdyU2lkTEo0TGEtV0w1ZFhhVjhDdGVyZFFfNllqZlBQUE5wM1VsRzA3NWhYZFdyWWl1Q2Q2ekp3ZjZjSkVlUUNF?oc=5",
+    "title": "WeRide: Q3 Proves The International Robotaxi Inflection While The Market Prices It For Distress (Strong Buy)",
+    "source": "Seeking Alpha",
+    "published": "Sat, 28 Nov 2026 06:40:33 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A Seeking Alpha analyst argues WeRide's Q3 results demonstrate international robotaxi viability, despite the market's pessimistic valuation.",
+    "companies": [
+      "WeRide"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "international"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb3VPT19td2tmc01QVUtmT2NTOEl1S0ViY3Jva2YyYmpMTmdJVmZ3cU1NVUZTeXdEOE43TWhXbDFuZE55THU3MTRLZjNrUGRPR24tS3B5SkhBZjZINXBCTGNfc3B5M1h3cTJSSk5YUG5rWkFESkVSVnA3NlFkLXg3S0VuUURvUWtQWEhkemlqRVNXQWRaNHU0?oc=5",
+    "title": "China’s smart city deploys driverless buses after more than 12,000-mile testing",
+    "source": "Interesting Engineering",
+    "published": "Sat, 28 Nov 2026 12:20:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "A Chinese smart city has deployed driverless buses into service following over 12,000 miles of testing.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous transit",
+      "smart city"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWXQza0o0OFZYTXRadEZsa2VBdXl3QUJmR1JqdUhxelBJQXRWNlNJbDRUQ3EyOVVzRmJjRUZTUWUyZE5lQWNYVnIyOElQNEtVU2dEbFBzcFlpS1JXMzFFV0RjWEFMNTdVWnBBZUt3M0FjNlFBaHlFakw3S2FTeGJ2Ty1jS2Nyams5eTVUbGZPUWxSU0s1cVE?oc=5",
+    "title": "Driverless Waymo SMASHES through railroad crossing barrier",
+    "source": "Yahoo",
+    "published": "Sat, 28 Nov 2026 13:45:34 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Waymo driverless vehicle crashed through a railroad crossing barrier, raising fresh questions about autonomous vehicle safety in unpredictable scenarios.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "incident"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVlJcGZlRnBVa3BJVDd6NG9MUzZDSkQ5Z3d1VlNHa2pJMHZEcHM2RzNtWnoyS0kyMW5qMXdGZXJCaGRuYzJ2MnM1Q1hOZENYTUs2SzRPa1E0Ri1aaWFmdWJBTDNwTS1neFkyay1vSTFJbnI1X09Md3dzY0szZFVBM1c4VEluLTYtWERWcXFSWFh2Vkk1?oc=5",
+    "title": "‘How Can TSLA Compete With Waymo?’ Gary Black Questions Tesla’s Robotaxi Strategy, Predicts Waymo Will Lead in Miles and Trips",
+    "source": "Yahoo Finance",
+    "published": "Fri, 27 Nov 2026 01:30:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Gary Black, Tesla's largest shareholder, publishes a skeptical analysis of Tesla's robotaxi ambitions against Waymo's operational lead.",
+    "companies": [
+      "Tesla",
+      "Waymo",
+      "Uber"
+    ],
+    "people": [
+      "Gary Black"
+    ],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "rideshare"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVlJcGZlRnBVa3BJVDd6NG9MUzZDSkQ5Z3d1VlNHa2pJMHZEcHM2RzNtWnoyS0kyMW5qMXdGZXJCaGRuYzJ2MnM1Q1hOZENYTUs2SzRPa1E0Ri1aaWFmdWJBTDNwTS1neFkyay1vSTFJbnI1X09Md3dzY0szZFVBM1c4VEluLTYtWERWcXFSWFh2Vkk1?oc=5",
+        "title": "‘How Can TSLA Compete With Waymo?’ Gary Black Questions Tesla’s Robotaxi Strategy, Predicts Waymo Will Lead in Miles and Trips",
+        "source": "Yahoo Finance"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVQ2TUpfaUMyNWVRWmIwbElZczhNX181YWRCdmVfM3JxMHNTMlE1bC0zcXNOcFhBYnI1bl93MTg4YVVvLVVwOVJRaGtsQXhKVldvd1BQWVhERVU1aExiRDY4NG9nTFoxbzdQTDVJeHVreWFrdnMyYVFTY0o4VEw1YTl6WUNSX29kTVA3S1EyNTdCX3Y1SUh0VnpOTG9rVWZacHJfdg?oc=5",
+        "title": "A Dallas Rider Tried Tesla’s Driverless Cybercab, Then Checked What Uber Would Charge",
+        "source": "Yahoo Autos"
+      }
+    ],
+    "body": "<p>Gary Black, one of Tesla’s more vocal institutional shareholders, spent part of this week doing what he does often: publishing numbers that make Elon Musk’s timelines look optimistic. In a new analysis circulated to investors and picked up by Yahoo Finance, Black laid out a blunt question — how, exactly, does Tesla catch Waymo in the robotaxi race — and answered it with a prediction that Alphabet’s self-driving unit will keep its lead in both miles driven and trips completed for the foreseeable future.</p>\n\n<p>The timing is pointed. Tesla has spent the year promoting its Cybercab and a small robotaxi pilot in Austin and, more recently, Dallas, where a rider recently took a driverless Cybercab for a spin and then did something very ordinary: checked what Uber would have charged for the same trip. The comparison, reported by Yahoo Autos, is less a verdict than a glimpse of how the technology is actually being judged on the ground — not by range specs or sensor suites, but by whether it beats a ride-share app on price and convenience.</p>\n\n<p>That juxtaposition — a shareholder’s spreadsheet skepticism next to a rider’s Uber price check — captures where the robotaxi business actually stands. Waymo has been running fully driverless rides commercially for years now, in Phoenix, San Francisco, Los Angeles and beyond, racking up millions of paid trips and the unglamorous operational knowledge that comes with them: fleet maintenance, mapping particular cities block by block, handling edge cases that don’t show up in a demo. Tesla, by contrast, is still proving out a strategy that relies on camera-only perception and a far thinner service footprint, with pilots that remain small, supervised in parts, and geographically narrow.</p>\n\n<p>Black’s argument isn’t that Tesla can’t eventually compete — it’s that the gap in deployed miles and trips functions like compounding interest. Every ride Waymo completes generates data and public trust that Tesla has to build from a much smaller base, in a market where regulators, insurers and city governments are watching closely. For an industry still trying to convince ordinary people to get into a car with no one at the wheel, trust is the scarce commodity, and it’s earned one unremarkable, incident-free trip at a time.</p>\n\n<p>For riders, the stakes are more mundane but just as telling: if a driverless trip doesn’t beat an Uber on price or wait time, novelty wears off fast. That’s the quiet threat buried in both stories. Robotaxis won’t win on the strength of keynote demos or shareholder decks; they’ll win, if they win, by being cheaper, faster, or simply there when a human-driven alternative isn’t. Right now, by Black’s accounting and by one Dallas rider’s napkin math, Waymo is closer to clearing that bar than Tesla is.</p>",
+    "slug": "story-c6044e"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQenRxMzZNMVpxRGwwRUJlbHBKWTVuYmNzWVp0RTNlcGRWWEZmMlVlZkF6cGxya2Noa3VxeHJUbDBzU3RYVzFFM0FyazdST3lUbHgtOEpMVUtvY3JWN2t2VjlhbmNvc3I3eDl2ckhNS3AwNkQyOWF1SmxWNUl6c0FaRm55WG94dXctU2hRb0xQZjhndw?oc=5",
+    "title": "Petraeus: Autonomous Drones Now in Combat, No Defense Against Swarms",
+    "source": "DroneXL",
+    "published": "Sat, 28 Nov 2026 13:55:00 GMT",
+    "topic": "Drones",
+    "category": "opinion",
+    "one_line": "David Petraeus warns that autonomous drones are already deployed in active combat with no existing countermeasures against coordinated swarms.",
+    "companies": [],
+    "people": [
+      "David Petraeus"
+    ],
+    "themes": [
+      "autonomous drones",
+      "swarms",
+      "combat deployment",
+      "military"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONzBtSzROVktVYjY2S3VuRW1LMTNqMHdEQlA1R3p0d2Y1MWdDa0k5TFI5cDEwY20ydmVoRTRiVXZRZWpDZkZ1OUlSUkNkemxBODY1alRPbldHMUpQV0pqVEE2MlpvaVhnd1BfeTh0MXFjckZLR2EwbnNvQ1pjZnZUbDFRaFN2S0tFVXFCbWZ6bkpGS2E3X2RtdHc5Yy1oZ3BKdGFZbFluSWFfS284VTRxQ0p2ZU55b2Jya0U4THRvdVdrQXhtQzVWaXFOMGN4ZGFpcVVOeHRWRm04NnoxWVE?oc=5",
+    "title": "Japan's Terra Drone says it delivered Terra B1, ATLA’s first domestically built AI-powered autonomous interceptor drone",
+    "source": "Defence Industry Europe",
+    "published": "Sat, 28 Nov 2026 00:15:02 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Terra Drone delivered Terra B1, Japan's first domestic AI-powered autonomous interceptor drone, to the government's Advanced Technology for Logistics and Autonomous systems program.",
+    "companies": [
+      "Terra Drone"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "interceptor",
+      "AI",
+      "Japan",
+      "military"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxONDRUSWVEdmVwZHhLSlphTVBORnY3WF82N0k4M0laN25KTzVJY25hZFhXZHpqRVdoTmg4d25qMzVzZlhVRmxIaURrY1pvNVpxd3Fzd1JqeVFxaWloWnZWeEpvMEN0LWRCOWI3SG1wcGh3YlkxWXlzWFpTcFUzNll2RXpBcGw5V1RrS25pXzM0S3lLNVZHN3paTlM5cEQwOG1qSEFnemFmc1NjVzdPc3hCLWZBT2ZyaVVjdFVBZTNyeXhjS1hYdmc2RjdPM0dPSWN1NE1qRmFIc0hUc1BYSmphdmpwRUxrdnk4cG5HQi1GX3duLW5kdFVWeWVtTm82R08yS2ppY0h0aHVVeGlRMy10blNMa1FoUW0tUkVDSmxUbG04QjhJ?oc=5",
+    "title": "Hair dye that turns your head into a brain-computer interface — eHAIR coats strands in conductive polymers to amplify EEG signals without surgery",
+    "source": "Tom's Hardware",
+    "published": "Sat, 28 Nov 2026 11:00:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Researchers have developed eHAIR, a conductive polymer hair treatment that amplifies EEG signals to enable brain-computer interface readings without surgical implants.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "EEG",
+      "non-invasive",
+      "wearable neurotechnology"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1lObW0tWEl0Zk4tWWFaRjhEb3Z4TmNfeWN6VU45eDdST2VibjUwaXFyTktUZFF2QThnc2V4eS1jUFVkaFpwcnNJZ2czWU5iWTVIZnpDei1MMG9SMnAtdS12SFMxX1ZhUGVTakhrekNjV1FFWnptQzF0bjlHOHVkLVJYbTlOdzlDRzZuQnpwSEFEMEJMNlVYUVpaM2NLa19GY3RlWXctRkt2NW4tS2pESFFsRDRkRUczQWt2N3dNM0ptMWt5aUpsNEtUclpXNmg3ZmfSAdcBQVVfeXFMTTRCM2ROZkVLRkxhYkphY0g4WWlBOUpxcEhmbVpYLUZZOElENlNLYU43OHp1ZVczUzI1NUo0anEtbEk3ZVZZN3BLdHJTbFFJMXhBWktMSmZTS0RDVXAtc0U4RmRIcXBqMC1Ha0JmYlBNRTRMb3BTeGlRbDNhNU9HNDU3Q0taOGtKMXo5dVpodGdFRzZIY1ROa2FNY0l4RFhKYlpDNnM1bVJNbG9HTklwQUdTRFNNbmZsVEpUQ2cxUXU1MEZlZ2xjYVFVTHdjRnFRMFd0MVY4UHM?oc=5",
+    "title": "Elon Musk’s Neuralink gets FDA approval for study on brain-computer interface",
+    "source": "Al Arabiya English",
+    "published": "Thu, 26 Nov 2026 08:39:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Neuralink won FDA approval to begin human trials of its brain-computer interface implant, clearing a major regulatory hurdle for Elon Musk's neurotechnology venture.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "FDA approval",
+      "human trials",
+      "neural implant"
+    ],
+    "first_seen": "2026-11-28T21:59:59",
+    "week": "2026-W48",
+    "why": null,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
