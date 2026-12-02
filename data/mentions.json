@@ -128693,7 +128693,7 @@
     "first_seen": "2026-11-25T23:27:27",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -128956,7 +128956,7 @@
     "first_seen": "2026-11-25T23:27:27",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -129012,7 +129012,7 @@
     "first_seen": "2026-11-25T23:27:27",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -129038,7 +129038,7 @@
     "first_seen": "2026-11-25T23:27:27",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -129143,7 +129143,7 @@
     "first_seen": "2026-11-25T23:27:27",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -129196,7 +129196,7 @@
     "first_seen": "2026-11-25T23:27:27",
     "week": "2026-W48",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -129223,7 +129223,7 @@
     "first_seen": "2026-11-25T23:27:27",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -129372,7 +129372,7 @@
     "first_seen": "2026-11-25T23:27:27",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -129930,7 +129930,7 @@
     "first_seen": "2026-11-25T23:27:27",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -130081,7 +130081,7 @@
     "first_seen": "2026-11-26T23:27:19",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -130297,7 +130297,7 @@
     "first_seen": "2026-11-26T23:27:19",
     "week": "2026-W48",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -130800,7 +130800,7 @@
     "first_seen": "2026-11-26T23:27:19",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -132070,7 +132070,7 @@
     "first_seen": "2026-11-27T23:10:43",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -132359,7 +132359,7 @@
     "first_seen": "2026-11-27T23:10:43",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -133384,7 +133384,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -133751,7 +133751,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -134446,7 +134446,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -134529,6 +134529,1441 @@
     "week": "2026-W49",
     "why": null,
     "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzJSdTVjTmpMSmp2ZG9KemllcUxaZUo3Q25GOWhNT0tyZElERDM4RjMtX1llNk51Q3lUV0s3cjZFVnlWWG8tZjJ2b0tzUGtlSGh1X2JBWU1fWTFEbTg5REJrZFVhX3YwWkx5WmJEWE5Sb1FnMC1HNm1rcDk2NFFwd1FXc0Jhd3p3SnFJd0xHcVh2TFp5XzZndDJHa1Z3WS00b05qSmNsWDlDN2UzUlJN?oc=5",
+    "title": "XPeng’s Humanoid Robot Drops LiDAR and Depth Cameras for Vision Only: Report",
+    "source": "Electric Vehicles",
+    "published": "Wed, 02 Dec 2026 09:37:00 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "XPeng's humanoid robot abandons LiDAR and depth sensors in favor of pure vision-based navigation, a shift that suggests confidence in monocular perception but raises questions about reliability in complex environments.",
+    "companies": [
+      "XPeng"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "computer vision",
+      "sensor design"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVJvZHpua3Q2X1JiR0w4U1daSkVVWDdxNVlMNUtGcmROWWVEZE9pdXFheHMwZDlqN3QzSjV5SnJSRGh0MWx2Y0ZnSUM1UmdONTJaTmRCT3VqNGFHMlFCU2RFWGFhSkg2dUZFYlZwd044NjAzVTh0OFdEbVVMOHl3cHdlRnpxVW42ZUtoNHZxTGx0S2dDd2JURjNVUQ?oc=5",
+    "title": "XPENG’s IRON humanoid robot eyes 2027 sales at an EV-like price",
+    "source": "TechNode",
+    "published": "Wed, 02 Dec 2026 03:52:12 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "XPeng plans to sell its IRON humanoid robot starting in 2027 at mass-market EV pricing, positioning the machine as a consumer product rather than a research prototype.",
+    "companies": [
+      "XPeng"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "consumer robotics"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG5HVkpMVkU0TGluNnR1bWdPYnYtTmhOaVlMRVlIWEZmWm1rXy1pa1RoX2tod1F6bkxNV3VvNDNELXRvdWI0RVI4ZWNTb20zNHVqV3RWU2xid1RhZGpkMTRiajkwRVRJRjlhanhqUE9Ea0xVa2RMVlFnQ1dvV3BiRENWRndkWVFTU1ZFS3ZmNEhTdG9FdXJ4TUFyMzZJNXhIc2sxWUxjVlgzUQ?oc=5",
+    "title": "Agility Robotics has a workhorse humanoid robot coming to the market (AGLT:NASDAQ)",
+    "source": "Seeking Alpha",
+    "published": "Tue, 01 Dec 2026 20:05:53 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Agility Robotics is bringing its Digit humanoid robot to commercial deployment, targeting warehouse and logistics work.",
+    "companies": [
+      "Agility Robotics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "warehouse automation"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2NoeEtDVlJsd3JUck9KdDN1MEpOY3F6alhzdlhXcnZaOUFYNU5UWGtOVXh6Tkh1WGNiMkZOQjBNYnNFUGJFNXVhRWl2UENFNEIzOWxxZ2dXUndrUXJhMTFjSkJQMTRRQnQ0aUZWTFVIRXF5X2tiQkN1QW14NThjc1VEM3haSjUwN0YwYU5ST0F4MlY4Uml4LXc1M0dSNkNnbnVVc0JOMWlzLV9TX1I5RkpkeWFYUlBPNl9EZjlyeDJpRTJSamJWdEJsV1Z4X1lqWmZuVWpkWQ?oc=5",
+    "title": "Chinese automaker XPENG unveiled its IRON humanoid robot at its annual AI Day in Guangzhou on Wednesday, November 25. The company plans to train the robot as a shop assistant early next year.",
+    "source": "Facebook",
+    "published": "Wed, 02 Dec 2026 05:27:26 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "XPENG unveiled its IRON humanoid robot at an AI Day event in Guangzhou, planning to deploy it as a shop assistant by early 2025.",
+    "companies": [
+      "XPENG"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "retail deployment"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyOWJibGh1c0RWUFFHM2hvbVdwUktVQzlSWXBCRzRDc2xhQ1BseFZvekRrLXBGSkxQRjhma0oxQUtRZUhKZDVYRkR4T25hYnlvMUFnbTBaNzlsYWlLVnlBNzNfcHd3VEE?oc=5",
+    "title": "Samsung’s Humanoid to Feature Dual Battery Packs",
+    "source": "THE ELEC, Korea Electronics Industry Media",
+    "published": "Wed, 02 Dec 2026 08:27:35 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Samsung's humanoid robot will use dual battery packs to extend its operational range.",
+    "companies": [
+      "Samsung"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "battery technology"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVFCWnd0Z1BXUV9SdXFvMGRyVHUtY2k1ei1ZY0hZTnZaOHREOHFQQzZfNXZqcnk5Y2ttcG5CWXBzMnAwYW9nbWNBZFlIN1J0YkNfLVhleGJfNTZJeXd1bWpVdFd0d0dLbXp1b3AxZDRUSzgzV1BJX3VEQTRGU3FDWWJTb1NjZGxrWUFPM2lNRGNCYkpnTERmdk9XWjFfVmZEM01OMDRYM0Z5SlVmQ2s4?oc=5",
+    "title": "Samsung set to debut its first humanoid robot in January 2027",
+    "source": "Kursiv Media",
+    "published": "Wed, 02 Dec 2026 10:14:44 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Samsung will unveil its first humanoid robot in January 2027, entering a crowded market where Tesla, Figure, and Boston Dynamics already operate.",
+    "companies": [
+      "Samsung"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYkdVck90ZHpXVmVkOFMyc1phaE5XYTJkR0dRNjhMNWZibDE5OG9ETzItVG5LWVp5Y3MtOEtKaVNpdnRvbkVJYTdBaERGcC1PMzh4Sl9haFc0OTJDeVduZ1lYWjhyWk9XX2V5ZDlqY2pERTRNZnVyRVNRWEhsbDZRUTluOWJORGVQczBoMWVwWkNlcndXaXl6QTJDV2RXcURDdHhKNmI0c0NkZDJGV2ZtS3AzVkVGV2QtYXhVUVVDVjJGZUZ4MEY4UXRUbUxMQQ?oc=5",
+    "title": "China’s Humanoid Robots Go Global: Selling Overseas Is Just the First Step",
+    "source": "Gasgoo",
+    "published": "Tue, 01 Dec 2026 15:30:27 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Chinese humanoid robot makers are expanding internationally, but the article offers analysis and speculation rather than reporting a specific deployment or sale.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "export"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcHdsQlMwdDF1Rm1JMVBJZVBlWHVjWml6eVNCSURwZ3pvd2lHQWlxX2g4UjI3b0UxTzkzVU44TE55Q3RueUp5VWt0eW9ubW9aZE9FYnJ0RFdFSkFWXzIwcVdrUF9uUmZoQUF6UnFsV1cwVGlsdVRmUmZveEkySDQ2ZVhmZ2VybllUZXItdTFzVGZ5b3U2TmZabGlQenJnaHhaQ20ybDNtRWlrdDRXM3VWRTlvWHE5WUtBRlBrY1JzOThJUQ?oc=5",
+    "title": "Late to the race: Samsung and LG eye CES 2027 to debut bipedal humanoids",
+    "source": "Korea JoongAng Daily",
+    "published": "Wed, 02 Dec 2026 09:46:12 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Samsung and LG plan to unveil bipedal humanoid robots at CES 2027, joining the race to commercialize physical AI after years of watching competitors advance.",
+    "companies": [
+      "Samsung",
+      "LG"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "bipedal robots"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5",
+    "title": "China imposes export controls on certain robots, Unitree shares plunge",
+    "source": "Reuters",
+    "published": "Mon, 30 Nov 2026 12:11:00 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "China's new export restrictions on humanoid and quadruped robots hammered Unitree's stock, signaling Beijing's move to control sensitive robotics technology.",
+    "companies": [
+      "Unitree"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "quadruped",
+      "export controls",
+      "physical AI",
+      "robotics regulation"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFFabExyQVdBQ3ZnWlNaZnhub0F5Vm1iZlNLNjVNNWtxX3BIQzFkamZQa1lmU1A2SU9mdnZKdWh0VGp4WmRKeDBpZmhxTU01ZGh3dzJZUVdxVEtBb1VKSjZpWGt2bldlc2VpcThPeWJJQmNnenZsbTJCZmtBQ3F3eEFrQkp1Vl90aW5pdllZS2h1dzRY?oc=5",
+    "title": "Samsung's humanoid robot could self-swap its dual batteries",
+    "source": "SamMobile",
+    "published": "Wed, 02 Dec 2026 10:22:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Samsung's humanoid robot can swap its own batteries without human help, extending its working time between charges.",
+    "companies": [
+      "Samsung"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics",
+      "battery autonomy"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLV8tek1QeDhNWkxwY3VaZGd6NEE4bC01WENsQVlKdGpoNTBLVVYxVXVjZ21pbWNyb19Oekh3aXdtY3cxLWx4U3dZeGdORG02VnQxY0U1cldOY2tlNmZ3bTJKN05rS0psT2szOU96V0o1bjJJa2xIX1lHeWYzZ1NxeUNyeGpaaGx3MFZWOQ?oc=5",
+    "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+    "source": "The Robot Report",
+    "published": "Mon, 30 Nov 2026 22:26:04 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "MassRobotics, AWS, and NVIDIA have launched a joint initiative to identify and support physical AI startups, though specifics on funding or structure remain unclear.",
+    "companies": [
+      "MassRobotics",
+      "AWS",
+      "NVIDIA"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "startups",
+      "investment"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50eGQ1M21pVTRCMWczUTUwZWZKR2x4NElVMnN2ZHN0a0RaN01jcGZkY2NjSEtaUUh5czNfRm1tTmJGZ2hpbzRibDlTa2ZRSm9JNVVwNkpaaF9KY0VVZEhqTnI0eFZZdURqcTNvWGd5b1NIYVhJREE?oc=5",
+    "title": "Silicon Valley Humanoid Robot Summit Kicks Off; Japan AI Robotics Index Surges 10.32% in a Week to Lead the World",
+    "source": "BigGo Finance",
+    "published": "Tue, 01 Dec 2026 20:35:00 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "A humanoid robot summit convenes in Silicon Valley as Japan's AI robotics index climbs 10.32%, a market signal rather than a product development.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics index"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1keDhqajY4SDFxNU1OOU9jOWZTbVN5eTFBUy00N2FMY2NubExfajA3WUY3NW5zdXdaRzVxUlU1cVNvb1VKOTVtZDhpX0IzQnJTT0Iw?oc=5",
+    "title": "Humanoid Robot Startup Swan Robotics, Founded by a Kookmin University Professor, Raises USD 1.9M",
+    "source": "Wowtale",
+    "published": "Wed, 02 Dec 2026 07:39:25 GMT",
+    "topic": "Physical AI",
+    "category": "funding",
+    "one_line": "Swan Robotics, a humanoid robot startup founded by a Kookmin University professor, has raised $1.9 million in new funding.",
+    "companies": [
+      "Swan Robotics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93c015Z2RHbWRqVm9YTVQwY1h5NXU4SmtCR2xrVW5PMEFsM0xTV0FCcWZjalhuNDZkSDdGVzRDQUFoam1iaGg2MjIyYklQUzFZWTB1YVJ2Z05VYi1IOHQwbVc4enRFb2JWaFRwN1BoQXo5YjRyS0pJ?oc=5",
+    "title": "Tesla's Robotaxi Debut Meets a Business-Model Question",
+    "source": "San Antonio Report",
+    "published": "Tue, 01 Dec 2026 11:00:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla's driverless cars hit the streets of San Antonio in 2026 alongside Waymo's, marking a real-world arrival for the company's autonomous ambitions. But the splashy $29,990 Cybercab unveiling complicates the picture, forcing Tesla to answer whether individual owners or centralized fleet operators will actually run these robotaxis.",
+    "companies": [
+      "Waymo",
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "robotaxi",
+      "deployment",
+      "autonomous vehicle"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93c015Z2RHbWRqVm9YTVQwY1h5NXU4SmtCR2xrVW5PMEFsM0xTV0FCcWZjalhuNDZkSDdGVzRDQUFoam1iaGg2MjIyYklQUzFZWTB1YVJ2Z05VYi1IOHQwbVc4enRFb2JWaFRwN1BoQXo5YjRyS0pJ?oc=5",
+        "title": "Tesla's Robotaxi Debut Meets a Business-Model Question",
+        "source": "San Antonio Report"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbng1ZURjUDYzazhKem95aExVamRZaDZMbE9RS0diYzBrZkV0MTBMY1pxeENabFRxWTNpS05xSU5LZEptdlNwS2NySkp0NkI3bTBvdWxSSkt3R3BPT25NNFB5VmNpeW81elpuT3dPekZwb3YtY3dIZ2hGejN5WVppcnRRajZLRG9QMF8tYU54ajhtU1EzYkdUT3lCdFVpNHYzdG9nOUdSQzhUUEJmY3lnZ2JBY0tBYTBXVWFsLXM2TE0?oc=5",
+        "title": "Tesla's $29,990 Cybercab Raises a Big Question: Who Will Own the Robotaxi Fleet?",
+        "source": "The Motley Fool"
+      }
+    ],
+    "body": "<p>San Antonio got a preview of the future this year, and the future arrived in two different liveries. Waymo's white Jaguars, familiar by now from Phoenix and San Francisco, began picking up driverless fares on the city's streets in 2026. Tesla's vehicles followed, rolling into the same market and marking the clearest real-world test yet of Elon Musk's long-promised robotaxi ambitions. For a company that has spent a decade narrating a driverless future more than delivering one, actual cars on actual streets in a major Texas metro is, by itself, news.</p>\n\n<p>But the timing is awkward. Just as Tesla's vehicles were finding their footing in San Antonio traffic, the company was elsewhere unveiling the Cybercab, a stripped-down, steering-wheel-free vehicle priced at $29,990. The number was meant to dazzle — a robotaxi cheaper than a Model 3 — and it did, for about a news cycle. Then came the harder question, the one Tesla has conspicuously not answered: who, exactly, is supposed to own these things?</p>\n\n<p>Waymo's model is unambiguous. It owns and operates its fleet, manages the maintenance, the insurance, the cleaning, the software updates, the whole unglamorous apparatus of running a taxi company. Tesla, by contrast, has long sold a different dream: that ordinary owners would buy the car, let it earn money shuttling strangers around while they slept or worked, and pocket the difference, with Tesla taking a cut. The Cybercab's price tag seems built for that owner-operator fantasy. But a car with no steering wheel is a strange thing to imagine idling in someone's driveway between trips, waiting for its owner to decide whether tonight it's a family car or a fleet asset.</p>\n\n<p>This is not a trivial branding problem. It is a business-model problem, and it has consequences for how fast, and how safely, the technology scales. A centralized fleet operator can standardize maintenance, respond quickly to software issues, and take responsibility when something goes wrong — the Waymo approach, essentially, dressed up as caution but really just operational necessity. A diffuse network of individual owners renting out their Cybercabs introduces variability that regulators, insurers, and frankly pedestrians have reason to care about. Tesla has not said which path it will take, and the ambiguity reads less like strategic flexibility than unresolved thinking.</p>\n\n<p>The stakes extend beyond Tesla's balance sheet. Robotaxis are edging from novelty to infrastructure, reshaping how cities think about parking, congestion, and public transit budgets. San Antonio, a mid-sized city without San Francisco's tech saturation or Phoenix's open desert grids, is a more honest proving ground than either coast. Whichever company figures out not just the driving but the owning — the unglamorous plumbing of fleet logistics — will likely determine whose cars actually multiply on American streets, and whose remain, for now, a very expensive thought experiment.</p>",
+    "slug": "tesla-s-robotaxi-debut-meets-a-business-model-question-677166"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXpJV05zLTE4WUNSQWFfSGpNTHdhN1k1cXhIZnRYM1dXNVBaY0xHTlFSR3lFUlZQZjZFR3pReFUxbWlqOEQ2SW9zVmFCYm5CaWxDNDZKLVlJVW5WM3lNWmxYc2MtUmRiZEFaSjNhMWFDcW1uVkJobXhHZmp1QzR1TE9DUTEtVnZfZ1FfTEJfTHhXcWZGOGZ0YU16X2dTWFFMR2lVR3NR?oc=5",
+    "title": "AMD stock climbs on Waymo self-driving deal",
+    "source": "Yahoo Finance",
+    "published": "Tue, 01 Dec 2026 16:43:53 GMT",
+    "topic": "Driverless",
+    "category": "funding",
+    "one_line": "AMD's stock rises after Waymo, Google's self-driving unit, deepens its reliance on the chipmaker's processors for autonomous vehicle systems.",
+    "companies": [
+      "AMD",
+      "Waymo",
+      "Google"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "chip supply"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNmR4YnBXZ3ZlYkh5eHY1d1o4VW1GdlZUUnpnWWlJczlDUlg0Zk1wNmFqU2dmaGtMbWlVU19hV3JPU3dWNnVOQ2JEcVhrcXhjNDU2cUJtVGNPM1Z3aG9BRFN5czQ1MGlDRTc2VWtOVElWTUFaQWhLNnJfUVRmbEE3Qy1wb3VNMGZ2WTB6dWVpUkZORkJMX0lGMmxNNGVQTVFmbWpLT0NWWQ?oc=5",
+    "title": "Waymo Picks AMD Chips to Power Autonomous Ride-Hailing Fleet",
+    "source": "WSJ",
+    "published": "Tue, 01 Dec 2026 17:43:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo is switching to AMD chips to power its autonomous vehicle fleet, a significant hardware change for the company's commercial ride-hailing operations.",
+    "companies": [
+      "Waymo",
+      "AMD"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "hardware",
+      "ride-hailing"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV1BPRndfZnQ5d1dieVgyMS1YX0Y5RVRIUjYzNGl1c1RXSWJqNXdneFFnTFEteXRLNklQeC13LW5vM1gyTG5wd1RvSXJ6YjByUmo2eEVFZkoyTy1WWlVvOWxuU3Q2YnNjUmJXbHlNcE0xeXdfdm9MalZzbFF1V2VKNEs0MmNOSE00Vk11WDh3?oc=5",
+    "title": "AMD's Waymo Deal Is Bigger Than It Looks",
+    "source": "The Motley Fool",
+    "published": "Tue, 01 Dec 2026 18:07:12 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "AMD has secured a chip supply deal with Waymo, expanding its foothold in autonomous vehicle computing beyond gaming and data centers.",
+    "companies": [
+      "AMD",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "semiconductor",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjJfWTE1WE1uRG02S1lPTDcwaHk2R19PWUtoLVl4X3pGby1yaWpROGgzYXcwZXNBNU5adVNVaFpob21kRWd2ZWxOcnpFRFlselM2RGo0U3Q3eklfZk9vbGd0YlVZZ3IwYWhlZFRRcEhmZi13cm1YeFFWLVpEN1ZmM3o4NWJ1cGV1MTN0dXVwN1FhSGt1RW01b1VmRnRkMmRVRXBOQVZyV25IOTZ6Rlc4dTRUSQ?oc=5",
+    "title": "Waymo's Robotaxi Service Repeatedly Marred by California Storms",
+    "source": "Business Insider",
+    "published": "Wed, 02 Dec 2026 05:02:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's robotaxi service has struggled to operate during California storms, exposing vulnerabilities in autonomous vehicle performance during adverse weather.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "weather challenges"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOMEtvUEtCS2MtbHlpNm1fMlpCaUtXQ09jcDBpZEdPU2x1MkEtclZmaEJQdjJHT1VUT0VsX0RYYkg4ZmZDVHBZR29abkZxdzN2cWtjUkx5Z0ZvYU1JSmluWUxNM0NzZ2FWeUFxazRSallzZFlJT1ZUNE5EZTViQlBJQVJmQjgzNVhFWGtBZXdmQy0xeG9xVkc3UGlJSVlvOXNkV0tyTVVhQVlyZWVXNzlRLWJXLWpSZEtvREFLTmFaRC16b1RZYUdzMkg0a3VVOGxCZVQ0Z29SQm5DX2MtZmpKZmhlQTRWMlJGRjdnM0NTM0NjWjFnUmg3ZlpIUWpwWGRjRXh0T1RWc2Q5d3M3QlJONy1Zc0RvQWtqLVFDTzdvaTEyMVlxN29PXy1CelVwMGwzYXJRalRLOWZ5MG8?oc=5",
+    "title": "Firefighters warn self-driving cars could slow emergency response on Portland streets",
+    "source": "KATU",
+    "published": "Wed, 02 Dec 2026 03:05:06 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Portland firefighters raise concerns that autonomous vehicles may impede emergency response times in the city.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "emergency response",
+      "urban deployment"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yMUlKZ1piVkhjajR0bFJtbU9YSXlUaTZhZDdFZDExbFZwcVZPZjR2ZlRIalJxeXNldnpKTVZJWEpVYWowLTQ5dUJtS0J3TS10VkpRRm9udUZhaUwwLW1WbDRBekZMRHNtMjB1bFBmMm9SMFk?oc=5",
+    "title": "Waymo robotaxis hit by dozens of eggings in Denver",
+    "source": "Automotive News",
+    "published": "Wed, 02 Dec 2026 11:00:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's robotaxis in Denver have become targets for egg-throwing vandalism, a sign of local resistance to autonomous vehicles.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxis",
+      "autonomous vehicles",
+      "vandalism"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX09iUUdEV256cl9FRndXZjlsZzk4UGxQRWpSU3BjYkUybC16R1JxYVhVQVZMM0NmR2JhWVhYWHhQblNlaDBmcGE5dHFlY240UFhlZGQtZjRUOTFmZ1FrcTgxeUljdFhBdkNQdENiS3BhTFNvRndTWUZIZzRreko5dnFWZ1lzenRaWHU5QWxiWnVlYkRyaGItbXVfLU91NXBaNDBaZ0NrRE14bnUyakJz?oc=5",
+    "title": "Waymo Taps AMD Chips to Power Its Autonomous Driving System",
+    "source": "Bloomberg.com",
+    "published": "Tue, 01 Dec 2026 16:31:31 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo is replacing Intel processors with AMD chips in its self-driving vehicles, a hardware shift that signals changing priorities in autonomous-vehicle compute.",
+    "companies": [
+      "Waymo",
+      "AMD",
+      "Intel"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "hardware",
+      "chips",
+      "compute"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTRseEZjQjBVVGkxeGdmVTUxQ1lSVG1VYXFZaENSLU9GUXJuU1VkVTBxRE9ocHV1cmttZE9RYktOMHRHWngtMWRSZEhaUEJuUzRkVFVkX0xYZkJKbjZVT0pBdWJNYnFxWllmZFlXMmQ5M3dPQVEwazRYWXUxZXdGQ2xlYUZSZWNNMTZHNUdNM2dGUWFZZjFvOEJsdkg3U1NmRk9jemdB?oc=5",
+    "title": "Portland Firefighters Seek 5 Waymo Safeguards",
+    "source": "shattered.io",
+    "published": "Wed, 02 Dec 2026 01:00:32 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Portland firefighters have submitted five safety demands to Waymo, targeting the autonomous vehicle operator's local deployment.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "safety",
+      "regulation"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yZGQwcGNFVDdiNEkwWVZKTzJ5VkF1VEFVemthQkVZUGRHbFMwU0k5eEhseS1ZWUJiYXVMQm5rbzBTTmgtYnROLUFHcEN3YTFWU0Vr?oc=5",
+    "title": "Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale",
+    "source": "Waymo",
+    "published": "Tue, 01 Dec 2026 16:35:46 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo taps AMD to supply processors for its autonomous vehicle fleet at scale, betting on the chip maker's performance to handle real-time driving computation.",
+    "companies": [
+      "AMD"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "compute infrastructure"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbm9lZFBfQnJhT1hXUXlqYjlpbHlKdmZxYWRJWVl0aHh5el93WnJXTWY4VXlkX2oyZnZwYlpZMUhNTmplckM4aWNkR0lMdDZfRF9kSkU0c0gwTVBONDY3eWRtVWZ0ZWhlcW85ZW5ZY2Z1V1lYaDBOc0lHQWNQVjBMdWlBYWdSSFhvT3dVdmFXRUEyTDhKVWdPVldXN0sxWnlqbWhOdWd6LV9idmlGaVlkdmphdU9TWEo1eV9vWGFTM0hEZDE1eUg2WUVOOEVtdDRoa0d2czJLNUxyaTNjVlQwYmlNNjZaMFZPSXRkRWprSTBsb1hfemNKSlk3S0JCQ2dKbUFPekxYNHh3QmxBZWdj?oc=5",
+    "title": "N.C. A&T unveils wheelchair-accessible self-driving van for disability, rural transportation research",
+    "source": "wfmynews2.com",
+    "published": "Tue, 01 Dec 2026 23:03:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "North Carolina A&T has built a wheelchair-accessible autonomous van designed to study transportation solutions for disabled and rural populations.",
+    "companies": [
+      "North Carolina A&T"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "accessibility",
+      "autonomous vehicle"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYjd3bEhWVmxOZWNjaFJKVjZ0R0x6UlJSMHBqMDBKdVRaVlpzaDUyN0Z2R1N2alFoVk9oT1JHVVIzQWYyZlZieXhoTGlNS2tCLXBlRnR5NmxpOFVXemhoMHhSMXFaMTNKbVV5TktrUG5QU204WHZkZTZfUVV1NGZjSGRFc2ZrSzR5ZFZLZ2Jnakx0WmFuUFppMWxaeDFCV0E?oc=5",
+    "title": "Waymo selects AMD embedded processors to support autonomous driving expansion",
+    "source": "digitimes",
+    "published": "Wed, 02 Dec 2026 06:45:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo has chosen AMD embedded processors as a core component for scaling its autonomous driving fleet.",
+    "companies": [
+      "Waymo",
+      "AMD"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "hardware"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbng1ZURjUDYzazhKem95aExVamRZaDZMbE9RS0diYzBrZkV0MTBMY1pxeENabFRxWTNpS05xSU5LZEptdlNwS2NySkp0NkI3bTBvdWxSSkt3R3BPT25NNFB5VmNpeW81elpuT3dPekZwb3YtY3dIZ2hGejN5WVppcnRRajZLRG9QMF8tYU54ajhtU1EzYkdUT3lCdFVpNHYzdG9nOUdSQzhUUEJmY3lnZ2JBY0tBYTBXVWFsLXM2TE0?oc=5",
+    "title": "Tesla's $29,990 Cybercab Raises a Big Question: Who Will Own the Robotaxi Fleet?",
+    "source": "The Motley Fool",
+    "published": "Wed, 02 Dec 2026 11:45:02 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla unveiled the Cybercab, a $29,990 autonomous vehicle, forcing a reckoning over whether individual owners or fleet operators will control the robotaxi future.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicle"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUndHUkZtNjhZMXVOZFM5MlhzNW1neXIxa3BqSnExZ0U2TUstS1V4SE5Pd015VjVGSFdTS0pPd2x5dWdRNmtaZmYxd0dhcDhWeks4ejNKOWJDQkpQNU9vTXlHQVNucUV4ajE0bm9mXzVEcDlzNlQ5OGhld2FwN3pUVUlSa0pxSHA4T1FiNkM0Sk5uWlQzWkE?oc=5",
+    "title": "AMD Soars 9% on Multiyear Waymo Chip Deal in One of Physical AI’s “Most Transformative Applications”",
+    "source": "Yahoo Finance",
+    "published": "Tue, 01 Dec 2026 20:32:01 GMT",
+    "topic": "Driverless",
+    "category": "funding",
+    "one_line": "AMD secured a multiyear chip supply deal with Waymo, the autonomous-vehicle company, in a bet that driverless systems represent physical AI's most commercially viable front.",
+    "companies": [
+      "AMD",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "physical AI",
+      "chips"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGVTZThaVEdHXzN5MnRiT2dRNmJSb1F3V1lCTkotUDVYZDRGN0pxOHdKaHNQRHdfd0NEWWVrTDNrNkxDa1RSdWQ1T193ckFaazJPYkR5VFphZF8zbjdVRXZidUVqaWczN0VMc3FJdDBIWnhlcl8tRUs4WVFhbFMzOGZhendXeWNuc3h1TXV1Q0F3RGRRdExBZkpR?oc=5",
+    "title": "AMD Stock Soars After Waymo Chooses Advanced Micro’s Processors To Power Robotaxi Fleet",
+    "source": "Yahoo Finance",
+    "published": "Tue, 01 Dec 2026 18:18:05 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo selected AMD processors to power its robotaxi fleet, a significant validation of the chip maker's autonomous-vehicle ambitions.",
+    "companies": [
+      "Waymo",
+      "AMD"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "robotaxi",
+      "computing hardware"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTSXMyUGNjejlBcEZsX3hGVlZhWmlrWGtfR2FhLWxWVUd4Z3VVbDd3OG10R2V0UEUxTEoyZTFNSkFidThsTkI5b3ItcEtBTGRFU1RlOHZ5ejN3SVpYWlROdzBMNnVaV001Tl9lem43c1VjbHJPY1E?oc=5",
+    "title": "Waymo to Adopt AMD Embedded x86 Chips in Multi-Year Deal for Autonomous Driving Compute Platform",
+    "source": "BigGo Finance",
+    "published": "Wed, 02 Dec 2026 07:26:00 GMT",
+    "topic": "Driverless",
+    "category": "funding",
+    "one_line": "Waymo commits to AMD's embedded x86 processors in a multi-year supply deal for its autonomous vehicle compute systems.",
+    "companies": [
+      "Waymo",
+      "AMD"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous driving",
+      "compute platform"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNE1mVGNwOTl4RzBGODdZRHpMRzlfUjdRMjNjc1E3S05uNFAxN1lVX3lSSVZnVTM3RGQ3QjdNZW1lRE1NVm9ybWJVLXlpRDJkTUxLRVVtcXpIWVd3eEV4bDNUbHltekwyZVk5ME9uRUNtN2pfVkhCYVNnaWhqZWgzZWhjWUhuOHl0a2hyWEVHekhNZUZrcmhDbFdneTdrbW1LTzdGUzA2MkpRV3BxNTV4Mg?oc=5",
+    "title": "Tennessee bill would require registration, license plates for self-driving vehicles",
+    "source": "WSMV",
+    "published": "Tue, 01 Dec 2026 20:42:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tennessee lawmakers propose regulatory framework requiring registration and license plates for autonomous vehicles, a legislative step toward normalizing driverless cars on state roads.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "regulation",
+      "licensing"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVJ6NlBjYU13dTItNWdPdE1wZGFNNXRrSlNIRk1TRXZLMDk5S0hLV2t2MkhRUWVZdGQ1Y2JNWFZ3MHpad0gtc3BVWVlhbTlwR3lVUGpQejFHTHg1WDBMX0ZwZHNTNnA5VFEyNkhjMndvbS1EWWtsNWRUcWJnNHhYbW1DRGlBUFJ2UDB6XzgwcHRCMDlrWWFXa0xiV25wdHNfUk5vd2J3a0I3SzdzbVZ0X1o2Ykl0alNnUkE?oc=5",
+    "title": "XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships",
+    "source": "WSJ",
+    "published": "Tue, 01 Dec 2026 09:13:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "XPeng is pursuing partnerships to commercialize its self-driving technology through robotaxi services, moving beyond internal deployment.",
+    "companies": [
+      "XPeng"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "commercialization"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEhQbFUyR3p4MHJ6Q192UjNQRTZpdVVhYWlIVkNJbkxRTFBBWDhYbDBXRlBTQmJKZ3U0M1pERXc0aGxkUllxQ0QtTHhCMDJVWnN3dzE0YkN3cndiR3lhZkF4VXM4RDA0Nmx0N2RhekxfMl9OVXhPbHE3OGlVdUtxMEVIUEV6OTJYejlLcUtiVUMySmNmQmJISmhR?oc=5",
+    "title": "Thousands of Angry Drivers Forced Massachusetts to Abandon Permit for Driverless Cars",
+    "source": "Futurism",
+    "published": "Tue, 01 Dec 2026 14:53:22 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Massachusetts abandoned a permit allowing driverless car testing after thousands of angry drivers protested the program.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "regulatory"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1pOWUF2cnVrZHVwWEVxQVN3dG1Gck5yYUNPdnZfYk5WR21KNnRRMng0aEtqSl8tcFhpMlF1SG83WUZIT1J3bkNmaXQtOEdkMWhFZEczb29UNUlRX0VhVlFZMEJUUHJ1bmZwNjZNUjVZaXhnM2l1SnJoeksyRkFCbjc0WllrMTB2aHl0c2FUd2I?oc=5",
+    "title": "Waymo's Growing Pains: Storms, Firefighters, and a Chip Swap",
+    "source": "The Defiant",
+    "published": "Tue, 01 Dec 2026 17:23:20 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "As Waymo scales its robotaxi operations, the seams are showing. California storms have repeatedly tripped up the service, Portland firefighters have issued five safety demands over the company's local deployment, and Waymo itself is quietly overhauling its hardware, switching to AMD chips from its custom silicon to power its driving system.",
+    "companies": [
+      "Waymo",
+      "AMD"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "computing hardware",
+      "weather challenges",
+      "safety",
+      "regulation"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1pOWUF2cnVrZHVwWEVxQVN3dG1Gck5yYUNPdnZfYk5WR21KNnRRMng0aEtqSl8tcFhpMlF1SG83WUZIT1J3bkNmaXQtOEdkMWhFZEczb29UNUlRX0VhVlFZMEJUUHJ1bmZwNjZNUjVZaXhnM2l1SnJoeksyRkFCbjc0WllrMTB2aHl0c2FUd2I?oc=5",
+        "title": "Waymo's Growing Pains: Storms, Firefighters, and a Chip Swap",
+        "source": "The Defiant"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjJfWTE1WE1uRG02S1lPTDcwaHk2R19PWUtoLVl4X3pGby1yaWpROGgzYXcwZXNBNU5adVNVaFpob21kRWd2ZWxOcnpFRFlselM2RGo0U3Q3eklfZk9vbGd0YlVZZ3IwYWhlZFRRcEhmZi13cm1YeFFWLVpEN1ZmM3o4NWJ1cGV1MTN0dXVwN1FhSGt1RW01b1VmRnRkMmRVRXBOQVZyV25IOTZ6Rlc4dTRUSQ?oc=5",
+        "title": "Waymo's Robotaxi Service Repeatedly Marred by California Storms",
+        "source": "Business Insider"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTRseEZjQjBVVGkxeGdmVTUxQ1lSVG1VYXFZaENSLU9GUXJuU1VkVTBxRE9ocHV1cmttZE9RYktOMHRHWngtMWRSZEhaUEJuUzRkVFVkX0xYZkJKbjZVT0pBdWJNYnFxWllmZFlXMmQ5M3dPQVEwazRYWXUxZXdGQ2xlYUZSZWNNMTZHNUdNM2dGUWFZZjFvOEJsdkg3U1NmRk9jemdB?oc=5",
+        "title": "Portland Firefighters Seek 5 Waymo Safeguards",
+        "source": "shattered.io"
+      }
+    ],
+    "body": "<p>Waymo's robotaxis have had a rough few weeks, and the trouble isn't coming from the usual quarters of public skepticism about self-driving cars. It's coming from the sky over California, the firehouses of Portland, and, improbably, the circuit boards under the hood. In recent days, the Alphabet-owned company confirmed it is switching the chips that power its driving system to AMD silicon, moving away from the custom-built processors it had relied on, even as storms in California repeatedly knocked its service off balance and Portland firefighters delivered a list of five demands aimed at the company's local rollout.</p>\n\n<p>The storms were the most visible stumble. Waymo vehicles in California struggled to operate normally during periods of heavy rain, with service disruptions that exposed how much autonomous driving systems still depend on clear skies and dry pavement. Rain scatters lidar returns, pools water over lane markings, and generally makes the sensor fusion problem that underlies self-driving technology considerably harder. Waymo has logged millions of rider-only miles in sunny conditions; adverse weather is a different exam, and this month's storms suggest the company hasn't fully passed it yet.</p>\n\n<p>In Portland, the friction is less about physics than about trust. Firefighters there have asked Waymo to adopt five specific safeguards as the company expands its presence in the city, a sign that emergency responders are increasingly treating robotaxi deployments as something they need to negotiate with directly, not just react to. Fire departments elsewhere have raised similar concerns — autonomous vehicles blocking hydrants, idling at scenes, or failing to yield to responders — and Portland's formal list suggests those anxieties are hardening into procedure.</p>\n\n<p>Then there's the quieter, more structural news: Waymo is swapping its custom chip architecture for AMD processors to run its driving computer. This is the kind of change that rarely makes headlines but says more about the company's trajectory than any single weather event. Building and iterating custom silicon is expensive and slow; leaning on a merchant chipmaker like AMD suggests Waymo is prioritizing speed and scale over the kind of vertical integration Tesla and others have championed as a competitive moat.</p>\n\n<p>Taken together, these three threads describe a company in the uncomfortable middle of scaling up. The hardware shift is a bet that commercial expansion requires computing power Waymo can buy faster than it can build. The storm disruptions are a reminder that weather, not just software, remains an unsolved variable in autonomous driving's core promise. And the Portland demands show that robotaxi fleets are no longer abstract technology debates — they're logistical facts on the ground that fire departments, city councils, and residents expect a say in. None of this threatens Waymo's position as the industry's front-runner. But it does puncture the narrative that the hardest problems in robotaxis are mostly solved. The easy miles, it turns out, were the sunny ones.</p>",
+    "slug": "waymo-s-growing-pains-storms-firefighters-and-a-chip-swap-b3e3b2"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTTRaRDRleTdkQmVrT09UTnY1OW9UbnJ3Z254R2RMc2pacGJDdTM3UnAtdVU1TkRHak1SQzNvZ0ltZDBqbHJSSHoxWlVRV3doUDhnajktSXdKMkFpVGF5ZEZDWnRpZ1VTSmtXa0htTjBYbjVtdk0tSmlvcVBJblcyNXdjUGplLTktZ2pZc19fbldsT0ZOQVlKTDdCQ1lBak9qSUZ6S0ROY3JqVGVXb3FtdzlNSVBwQzdPUFZCU29uX29CLUVkTl9lX0hFTlZTT19fcGJpWlZINkJqcUlZeFg3MmU5ZHpDdlFVc0w3MVF1Rlh3UQ?oc=5",
+    "title": "Tesla's $29,990 Cybercab Raises a Big Question: Who Will Own the Robotaxi Fleet?",
+    "source": "The Globe and Mail",
+    "published": "Wed, 02 Dec 2026 12:29:58 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla unveiled the Cybercab, a $29,990 autonomous vehicle, forcing the industry to confront who will operate and profit from robotaxi fleets.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicle",
+      "fleet ownership"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GWnU4c0FfQXFnQXotTDhQUEg4VmpwQWJwNjRzNVBJOTJhQll2b3lsNEQzeHYzOXJtTWY1dmxMdzJuamhZNzVNcFNoekJaZUZqVTJSNXUzUTBmWkpjV19EN3RBVWRiYm9uYi1KRzZVbnIzUXVXVklN?oc=5",
+    "title": "Knoxville Police Dept. Launches Autonomous Drone Program",
+    "source": "Tennessee Bar Association",
+    "published": "Tue, 01 Dec 2026 16:42:00 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Knoxville Police Department has launched an autonomous drone program for law enforcement operations.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "drone",
+      "autonomous",
+      "law enforcement",
+      "public safety"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3I4RkptU3YxZHgzTmdTVlM4N240Mm9yWVpZVS1HZ1VpcGl3WlNzdk9CdEFycjRkZ0dSVXVxd05rYXowWmMxUm9NOV81Wm5JWTJhSWd1b3N2WjNBenZHZTZYSktxT3RZdFpoMUhmSzcyV0xmZXdUdnFKMXJ1anFMa0dLSFRYSXhoMHNKd3VQcVExb0ptZGJnZDI4bmJwNTdqT2VNVlVHZzJxYV9yOE9KTnFJSzdXTll5NWc?oc=5",
+    "title": "Higher speed, greater range, Nordic Air Defence unveils its K200 autonomous drone interceptor",
+    "source": "EDR Magazine - European Defence Review",
+    "published": "Tue, 01 Dec 2026 17:20:22 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Nordic Air Defence unveiled the K200, an autonomous drone interceptor engineered for military applications with improved speed and range capabilities.",
+    "companies": [
+      "Nordic Air Defence"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "drone interceptor",
+      "defense",
+      "military"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmtvYjZTbS1OMHFTVDFPQUZkQ1A2QWtqaGlrNVBSWmlaX2ZYaFJVdXhHNVhSTEQ5MUtyUGZQZ0UzRHpEaVJwTTZtYnFqRTBaLVkzRkFNcUstQXBoWU1aMmhZdU45OFRVeWVmQTNSTXZZM2xYV0F5ZXZ0VmEyMTVkTUt3T1IzOUNkSGpBN1NIODRGVmNvb0IwMFVJMnVnTTAxbEl3c0hZQ2pnOXh4cjNnLXlDU2hWcHU3ZHN5ZDgyaGVQRDQ?oc=5",
+    "title": "Autonomous Underwater Drone Inspections Across Six Offshore Oil & Gas Assets",
+    "source": "Unmanned Systems Technology",
+    "published": "Wed, 02 Dec 2026 07:13:05 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "An unnamed operator has deployed autonomous underwater drones for inspections across six offshore oil and gas platforms, marking a commercial expansion of subsea drone technology.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous underwater vehicle",
+      "offshore inspection",
+      "subsea drone",
+      "oil and gas"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSm83WFR4dXNDb3ZHV25ycF9CQ3lDOG9NN0xGeDdJRURvdVV4V1hTOTR2bllVZXdKeHE0Tm1ibXlDcXZfaG9wX25SNWFETmI0c182VWVRN2Ftci1XYnJNd0xfYnJFajV5RnU4YmFmSGg4MXRNMUJDVzFsM0xqUmx2SVlXeURtRVRQblFkdjV3RkdMclk3UUpEdGpaZ2RqamVVMzBBMU9SNXJnbkpSdE9RVzNLV2RuNHZNNkMzemFaZ0NfZHZiWE15ZFJ3YmJma3dISV9OTU9mem9JVEJES3BGWWhpYWR0bHpL?oc=5",
+    "title": "Two Ukrainian Defense Tech Giants Join Forces to Build a Global Leader in Drone Autonomy and Onboard Cameras",
+    "source": "UNITED24 Media",
+    "published": "Tue, 01 Dec 2026 17:44:48 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Two Ukrainian defense companies are merging to create a global drone autonomy and camera manufacturer.",
+    "companies": [
+      "Ukrainian Defense Tech Company 1",
+      "Ukrainian Defense Tech Company 2"
+    ],
+    "people": [],
+    "themes": [
+      "drone autonomy",
+      "onboard cameras",
+      "defense technology"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVhwYTljelJKWmppUDhFaVpRR1BTQjdoZDhfTVFPWGRHY01iZ25FUXA1Nm9uYlBFbzh6Y0t5WVp4NTB4MWFHRndVekRZQXQwNm1KQW8wNmdJTmt2ZGJ6TGMzYkp3ejlvNGc0dmZGM1dTMXFCRDY1UGJCRXUtUjVmallJUkJNM1phaVVmSDZCWV9FLVdHQWh1eXhndjRsQk8zLW9leXVrVXNaeTdJc1JiUnQxM0U1U0E?oc=5",
+    "title": "Quantum Cyber unveils GMUL 16 drone after preliminary tests | QUCY Stock News",
+    "source": "Stock Titan",
+    "published": "Wed, 02 Dec 2026 12:30:00 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Quantum Cyber has unveiled the GMUL 16 drone following initial testing.",
+    "companies": [
+      "Quantum Cyber"
+    ],
+    "people": [],
+    "themes": [
+      "drone",
+      "product launch"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NS3M1bm50aXhlakhjQ1FfN2JKWmhVVkowanNGTFIwUHp0LTZsakhNblRoeWU5bnFGMXhFVEh5dkprdFJPTDBTNDFkNGJHTmszRlBNcm51SGROWkxlUVozbkFZOVFVWXg1ZXZNRnJiMUxvb0NCV2ZBX0xB?oc=5",
+    "title": "MQ-28 Ghost Bat completes first precision strike test",
+    "source": "Defensehere",
+    "published": "Tue, 01 Dec 2026 17:07:23 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Australia's MQ-28 Ghost Bat autonomous combat drone completed its first precision strike test, advancing the military's shift toward unmanned aerial warfare.",
+    "companies": [
+      "Boeing",
+      "Royal Australian Air Force"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "military",
+      "precision strike",
+      "combat"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmdGM0VnSkhwLUtHRzhlSmhLcDhZS3AtTkl2dURxdnpvNy03RWpET3RZZ2RxZGZWQ29fSi1lenhMUkFUQ1AzWU4zdXByejNpSG1kR19NQXFOOUNoelltbGh0YndLdlZPTE9lRkMtWW5rbll2bzlreWtVdXZ4WkdZWUhPMVUxSlViQTQ1RVpRS2hwYTJTbWdJTmdVVTZzLTF6cGF6TjEtSldsQU92cjN3WGd0VmtyR0EtS0tMU0pB?oc=5",
+    "title": "Elbit Systems unveils Iron Hawk and shows Skyburst round in live counter-drone demonstration",
+    "source": "Defence Industry Europe",
+    "published": "Mon, 30 Nov 2026 23:50:59 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Elbit Systems demonstrated its Iron Hawk counter-drone system and new Skyburst ammunition in live trials, escalating the defense industry's arms race against aerial threats.",
+    "companies": [
+      "Elbit Systems"
+    ],
+    "people": [],
+    "themes": [
+      "counter-drone",
+      "defense",
+      "military",
+      "ammunition"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVo4YkRadzFEQXZnMVVITEYwcXNlZmhaZ0NRa21lMUpwOWxIZ3pnTjlkV2N2Sng2VXlSVFpWUlM4RTh3anBWdUxHUldzRGJYYVN4alFpbTJLYzh2WllWdXUyeHQ4SG92Umlwbk03N2VDUTdDUnAzMm1XOUpZMXlTdm5feGN3ZUd5VVJ4czFad0ZkTTIyeU1OYzBaQmlkZnQtVkdBZml6YUVLM1BIYWx1UGIzNnhLa0hvcEVYYmR5TFNNZEpDU3g0NEV3?oc=5",
+    "title": "Saab awarded Royal Navy radar contract for autonomous counter-drone capability",
+    "source": "Saab",
+    "published": "Wed, 11 Nov 2026 13:24:35 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Saab wins a Royal Navy contract to supply radar systems capable of autonomously detecting and countering drones.",
+    "companies": [
+      "Royal Navy"
+    ],
+    "people": [],
+    "themes": [
+      "counter-drone",
+      "autonomous",
+      "radar",
+      "defense"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGxaRjJfV1JvdHpZYmNLazY5Q2wxd25zRUxxOHRUOE9CT2pHeWVRbFhqZ0FkZEx5ZWFUcmZSaTFfMjAtdWdZYTdtQnNLU29kVW4zMTh4anhMV0tUVnVHc1J3REtCRkFaZTNUM2VxbjBlemR4ODJoTXBjN29HNU5SdDFDYWR2ZjE0OHd4UnFMdEozSEpaUGhVTXZWTDQxWjM5VFE?oc=5",
+    "title": "U.S. Firm Shield Expands Autonomous Flight, Drone Tie-Ups in Korea",
+    "source": "Seoul Economic Daily",
+    "published": "Mon, 30 Nov 2026 09:34:59 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Shield, a U.S. drone firm, is expanding autonomous flight capabilities and forming partnerships with Korean operators.",
+    "companies": [
+      "Shield"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous flight",
+      "drones",
+      "partnerships"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2szSlczeEg3bDQwd2paNlhmU0dIblpObEI0X0oxRDFyemNaWi1LSmNOLXBsd3g2SDI4N3VpdFM4MVVXQVFqc2lheXoxV2Jpd2pTVFAzWGlCUG15bm5CaGtvN2lDdzFrUFNkaEozTkVxbTFWc0JWdzJzZU54M01vb01TUzRQQ3RWTmc?oc=5",
+    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+    "source": "WIRED",
+    "published": "Tue, 01 Dec 2026 20:42:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "other",
+    "one_line": "Neuralink, Elon Musk's brain-implant company, has extended its competitive advantage in the nascent field of neural interfaces.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "neurotechnology"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QTThIOVhTbzJOMTl4SGFfS0x5VmtLclUzdkVXaENlLWtHSi1CbkQ1SGozZFk0c3V5RXJTXy04bDhkc0EzbmxMN0VMRHNBV2NGYVM1N3RGZzRnaW9NZDJmcTZ2c0NIYmJ5Zk5Gc0xR?oc=5",
+    "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+    "source": "Science Daily",
+    "published": "Wed, 02 Dec 2026 11:59:48 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Yale researchers have developed a brain-computer interface capable of enabling video game control through neural signals.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural control",
+      "BCI"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS3BwWlktTERldC1fbDhORDlubGVzcy1TamtLcGZ0WWJtY1hFb1BpRHhXNXNad1lwNTZzd1E0U01wUXpKM01FWjN4eEdmWi1MNHVTb2ctdHRvU3pxdDBYQXBhR2Juci1lblpvaWhJSjVJb2gtU01mVk9VaUlHdDl1MFhBUETSAYoBQVVfeXFMTU1VTmk1MkhiTFRjdWo5em9PQUFpYzF0MWQtMHhoRml6bjJaelhhR1N3R0Q4bmoySUp1MHhZcDNJM2FMUC13OVZkWEQzTGpaQ2NBeEI5RzdfNWVQa2dKVTZqMG8wa1FlU21OWUZHOXBoWjVMeWhSVDl5RDVlR0xfaEtaX01aTjlFSi1n?oc=5",
+    "title": "Woman who lost ability to speak finds voice with AI brain implant",
+    "source": "NewsNation",
+    "published": "Tue, 01 Dec 2026 02:16:24 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "A woman regained the ability to speak through an AI-powered brain implant that decoded her neural signals into synthesized speech.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural decoding",
+      "speech synthesis",
+      "medical AI"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzk5ZGRobHMzR1hhZ0l5VkliTko0MnFINGtaYnBLNms0aFRGMjAySFRXTXNObkg0TnFPV2RUQ2FYbGFNMzY4U05XSzhidHJTbzl1YlMzb1YtSElvdGx3RjJSelRTTi1MWWd5eUlIdEJnakE3cS1MaTZmcDN1TWtLYW94VQ?oc=5",
+    "title": "FDA lets Neuralink advance to pivotal trial of its brain implant",
+    "source": "Mezha.net",
+    "published": "Tue, 01 Dec 2026 20:53:35 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink won FDA approval to begin pivotal human trials of its brain-computer interface implant.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "FDA approval",
+      "clinical trial"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZHgyRGExOUJlaHVjWjUwZGhscy14RnhVcG1mUVcxRWREWVZLM0h6emlaSGpPeEIxMmo5R3FEN0ZDcGhfeFkzUXhQNEM5T0hWb3JzeEwtWE9Pa2lOZUxyN0t4VzhZbHBPQ2xBTXNWQnFpR1B2eFZhT2Rta1UzQTcyaUUzdWJrWUlmSjM4ak5NbUcycXdlMW9lRkhyV2VlSXNXVHc?oc=5",
+    "title": "Neuralink Moves From Lab Curiosity to Factory Line and Clinic",
+    "source": "BASENOR - Tesla Accessories",
+    "published": "Tue, 01 Dec 2026 19:05:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "other",
+    "one_line": "Neuralink is scaling up on two fronts at once: its Austin facility has shifted from building prototypes to manufacturing brain implants at production volume, while Elon Musk is touting clinical results suggesting the chips could restore movement to paralyzed patients. Together the items mark the company's pivot from demonstration project toward something resembling an actual medical device business.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interfaces",
+      "neural implants",
+      "manufacturing",
+      "medical devices",
+      "brain-computer interface",
+      "paralysis treatment",
+      "neural implant",
+      "neurotech"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZHgyRGExOUJlaHVjWjUwZGhscy14RnhVcG1mUVcxRWREWVZLM0h6emlaSGpPeEIxMmo5R3FEN0ZDcGhfeFkzUXhQNEM5T0hWb3JzeEwtWE9Pa2lOZUxyN0t4VzhZbHBPQ2xBTXNWQnFpR1B2eFZhT2Rta1UzQTcyaUUzdWJrWUlmSjM4ak5NbUcycXdlMW9lRkhyV2VlSXNXVHc?oc=5",
+        "title": "Neuralink Moves From Lab Curiosity to Factory Line and Clinic",
+        "source": "BASENOR - Tesla Accessories"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUNsajlpNGxrRjBzSjE2WXVHbDQ2SVV2ZjRlRFFxUkU5MjNtWGl5WVpIcmhBTTlOaUZIaU9DNldhR1lhZndONS1JZW9uZG42N2gxZk9kMWlDejlsQ1Yyam1BQ1NaUXhodGd2MzIyTFJmOWxtSzBScVhkRUVuUGtqVVl4NzB3a1dVWURIZDNuYV93VzVIdVRTRVFfczQtcXVXM09pU19oVFloRTA?oc=5",
+        "title": "Musk's Brain-Chip Breakthrough Puts the Future of Paralysis Care in Focus",
+        "source": "Distilled Post"
+      }
+    ],
+    "body": "<p>Neuralink has begun manufacturing its brain implants at production scale from a factory in Austin, Texas, the company said, moving beyond the hand-built prototypes that have defined its first several years of existence. At the same time, Elon Musk has been publicizing clinical results suggesting that the chip can restore movement to patients with paralysis, a claim that, if it holds up, would mark the company's first real argument that it is building a medical device rather than a demonstration project.</p>\n\n<p>The two developments are, in effect, the same story told from opposite ends of a production line. One end is industrial: a facility that has shifted from fabricating one-off devices for a handful of trial participants to churning out implants in volume, the kind of operational change that separates a lab from a supplier. The other end is clinical: patients with limited or no voluntary movement reportedly regaining some control, via a chip threaded into the brain by a surgical robot, over a cursor, a device, perhaps eventually a limb.</p>\n\n<p>Neither claim has been independently adjudicated in the detail that regulators or peer reviewers would require, and Musk's own history of timelines — robotaxis, Mars, full self-driving — counsels against treating \"breakthrough\" as a settled fact. But the pairing matters regardless of how the specific numbers shake out, because it addresses the two hardest problems in implantable neurotechnology: can you make the thing reliably and repeatedly, and does it actually work for the people who need it. Academic labs have shown flickers of both for years. What they have rarely shown is both at once, backed by a company with the capital and manufacturing ambition to scale.</p>\n\n<p>For the robotics and medical-device industry, the Austin shift is the more durable signal. Brain-computer interfaces have mostly lived as bespoke research tools, each one custom-fit to a single patient in a single trial. A factory implies something else: standardized components, quality control, a supply chain, the unglamorous infrastructure of an actual product. That infrastructure is what turns a compelling case study into something an insurer might one day reimburse or an FDA panel might approve for broader use.</p>\n\n<p>For patients with spinal cord injuries, ALS, or other conditions that sever the brain's signals from the body, the stakes are more immediate than quarterly manufacturing figures. A device that restores even partial, imperfect control over a computer or a prosthetic changes what independence looks like day to day — email, communication, basic agency over one's environment. That promise has been dangled before, by Neuralink and by rivals like Synchron and academic programs at Pittsburgh and elsewhere, without yet reaching the people who might benefit most.</p>\n\n<p>What's changed is that Neuralink is now making a bet that production and proof can advance together — that a company can learn to build thousands of implants while still learning, patient by patient, whether the implant does what it's supposed to. It is a harder trick than either problem alone, and the clinic, not the factory floor, will ultimately decide whether it worked.</p>",
+    "slug": "neuralink-moves-from-lab-curiosity-to-factory-line-and-clini-860c5f"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUNsajlpNGxrRjBzSjE2WXVHbDQ2SVV2ZjRlRFFxUkU5MjNtWGl5WVpIcmhBTTlOaUZIaU9DNldhR1lhZndONS1JZW9uZG42N2gxZk9kMWlDejlsQ1Yyam1BQ1NaUXhodGd2MzIyTFJmOWxtSzBScVhkRUVuUGtqVVl4NzB3a1dVWURIZDNuYV93VzVIdVRTRVFfczQtcXVXM09pU19oVFloRTA?oc=5",
+    "title": "Musk's Brain-Chip Breakthrough Puts the Future of Paralysis Care in Focus",
+    "source": "Distilled Post",
+    "published": "Tue, 01 Dec 2026 11:22:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Elon Musk's Neuralink has demonstrated a brain-computer interface that may restore movement to paralyzed patients, shifting focus to the clinical applications of implanted chips.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "paralysis treatment",
+      "neural implant",
+      "neurotech"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNTThZeEpkQXEzMTVPZ2VLUl9pZ3UtSW0wVEtqWm42bHN4T1JxaXU1ODJDVkdxdXhqQW8zM2w2VG1GZlRqQ1BteGJHMTl1ZU1EWGwtRVdydEtJTnJVM09EQjNTX3BJWnhvSk1WLQ?oc=5",
+    "title": "🇺🇸 Neuralink is hiring a manufacturing lead in Austin to scale Telepathy and Blindsight beyond early patients! The role focuses on expanding production for more than 10,000 people already on the waiting list and potentially millions more who could use the i",
+    "source": "X",
+    "published": "Wed, 02 Dec 2026 01:40:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "other",
+    "one_line": "Neuralink is advertising a manufacturing-lead position in Austin to scale production of its Telepathy and Blindsight implants.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "manufacturing",
+      "Telepathy",
+      "Blindsight"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://waymo.com/blog/2026/12/waymoxamd/",
+    "title": "Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale",
+    "source": "Waymo",
+    "published": "",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo selects AMD processors to handle the real-time computing demands of its autonomous vehicles as the ride-hailing service scales across more cities.",
+    "companies": [
+      "Waymo",
+      "AMD"
+    ],
+    "people": [
+      "Satish Jeyachandran"
+    ],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "compute infrastructure",
+      "vehicle scalability"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://pony.ai/news/ponyai-secures-regulatory-approval-to-begin-robotaxi-on-road-testing-in-chinas-changsha?lang=en",
+    "title": "Pony.ai Secures Regulatory Approval to Begin Robotaxi On-Road Testing in China's Changsha",
+    "source": "Pony.ai",
+    "published": "",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Pony.ai has secured regulatory approval to begin testing its seventh-generation robotaxis on Changsha's streets, extending its driverless footprint beyond China's four largest cities.",
+    "companies": [
+      "Pony.ai"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous driving",
+      "China",
+      "geographic expansion"
+    ],
+    "first_seen": "2026-12-02T12:50:03",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
