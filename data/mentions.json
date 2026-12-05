@@ -132616,7 +132616,7 @@
     "first_seen": "2026-11-28T21:59:59",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -132753,7 +132753,7 @@
     "first_seen": "2026-11-28T21:59:59",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -132872,7 +132872,7 @@
     "first_seen": "2026-11-28T21:59:59",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -133099,7 +133099,7 @@
     "first_seen": "2026-11-28T21:59:59",
     "week": "2026-W48",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -133541,7 +133541,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -134319,7 +134319,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -134528,7 +134528,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -134659,7 +134659,7 @@
     "first_seen": "2026-12-02T12:50:03",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -135420,7 +135420,7 @@
     "first_seen": "2026-12-02T12:50:03",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [
       {
@@ -135877,7 +135877,7 @@
     "first_seen": "2026-12-02T12:50:03",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -136122,7 +136122,7 @@
     "first_seen": "2026-12-03T16:59:25",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -136697,7 +136697,7 @@
     "first_seen": "2026-12-03T16:59:25",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -137253,7 +137253,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -137334,7 +137334,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -137371,7 +137371,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -137891,7 +137891,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -138360,7 +138360,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -138413,7 +138413,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -138467,5 +138467,767 @@
     ],
     "body": "<p>This week Waymo is running three experiments at once, in three very different climates, literal and political. In Denver, engineers have spent recent weeks putting the company's autonomous fleet through cold-weather trials ahead of the city's first winter with driverless cars sharing the road — testing how the cars' sensors read snow-dusted lane lines and how their software handles the particular hazard of black ice, a problem that no amount of California sunshine prepares a robot for. In London, Waymo has launched something called the Accessibility Network UK, a standing group of disability advocates brought in to help shape how the company's vehicles serve riders who use wheelchairs or have other mobility needs, before the cars are a familiar sight on British streets. And in Cincinnati, a local columnist has asked the question that tends to follow Waymo into new cities lately: if regulators in its own home state won't let these cars onto California freeways, why should Ohio welcome them onto its streets at all?</p>\n\n<p>None of these are small questions, and none of them have easy answers, which is rather the point. Waymo built its reputation — and its safety data — in the forgiving weather of Phoenix and San Francisco, cities where rain is rare and snow is theoretical. Denver is the kind of place where that reputation gets tested against physics: a robotaxi that can parallel park flawlessly in Palo Alto is not automatically a robotaxi that can read a slushy intersection in a March whiteout. How Waymo's vehicles perform this winter will matter well beyond Colorado, because every city considering a Waymo contract is quietly watching to see whether the technology that works in sunbelt suburbs can survive a real winter.</p>\n\n<p>The Cincinnati critique points to a tension the company hasn't fully resolved as it expands: a patchwork of state and local rules means a technology can be judged too risky for a California freeway and simultaneously welcomed into a Midwestern downtown, with ordinary riders left to sort out what that discrepancy actually means for their safety. It's a fair question, and one Waymo will keep encountering as it tries to standardize a service across a regulatory landscape that is anything but standardized.</p>\n\n<p>The London initiative is a different kind of hedge — an attempt to get ahead of a criticism that has dogged the broader rideshare and transit industries for years, namely that accessibility gets bolted on after launch rather than designed in from the start. Inviting advocates to help shape vehicle design and pickup protocols before wide rollout is, in effect, a bet that goodwill built early is cheaper than lawsuits and bad press built later. Taken together, the three stories describe a company no longer coasting on novelty, but doing the slower, less glamorous work of proving that autonomous driving can hold up in weather it wasn't born in, under scrutiny it can't spin away, and for riders it hasn't always been built for.</p>",
     "slug": "waymo-pushes-into-new-territory-snow-skeptics-and-wheelchair-a55bb9"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ1lubHExWGljT2sxQzVuQTNDNXBvV0hHUUY5SHoyZnlwSnNmdjItV0J3Wjd0SXBXWFRUSTNTaElpTkNJNGY4bHFuMmdaTnpBYWVzUmk2ZXF0VXBRQnY3OXFJRG1sZjJwZ2tnckhzY3pVZlZfZVVfWktQWUpVb1hiMkh3MGFyajlVZmo0THdnQ0RUT1BiUXdCSDFUYnFUMGV1TDhEeHAxUjZfTDVSeGNr?oc=5",
+    "title": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "published": "Sat, 05 Dec 2026 18:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "China has unveiled a humanoid robot soldier, escalating the US-China competition in physical AI to military applications.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "military robotics",
+      "US-China competition"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGU0ZDRWY1JBM1ZzUEllbFNmWnh0ZUt4dWJmQzQtaWVYa0VVTEIwUlg5SkhxdzBfT1F3ZTczdHFxdXZ0ZHBqQkpMellScHRQc0pWXzdLNzVtSmJTczgzdzRlNGxoWGoxbERaNTFqb0dTeDJZS1hiREZ6Vlk0a3V0alZUdE9wdFhybk81RnlRMDllcmdjWDIxQng0YlR4TnVlZE41UjFCM1BDVV8zeWNFM2k3RWlRZw?oc=5",
+    "title": "China releases video of new humanoid robot soldier as rivalry with U.S. tech expands",
+    "source": "NBC News",
+    "published": "Sat, 05 Dec 2026 01:13:33 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "China unveiled a humanoid combat robot in a video release, escalating military robotics competition with the United States.",
+    "companies": [
+      "China (government/military)"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "military robotics",
+      "physical AI",
+      "autonomous systems"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaXFoWkxWbzVLWU9XUVdaZEdLMkRiWTZHellTRy1uXzlCeWxlWG1mdk1nbl91SDFYQWpGR0RhWnlaQmtpRFNjeTgtaFh4Z0xXdGdMSXJKUXI0clR2UFVQeFByVVoyQ045eUJURG9pZ3d4bDUyOFNqLUtNdHkzUC1qLS12cWlOSjhCeEFDczIybVM4d1FmOWIxREpQazZDTExkR0pLZ0xmNWFVaFZLR2hPTjdMcUtVZzREQjdqQnlNX0ptZmdVdHRaYlc4eTdnLWtvZ0piMlVR0gHqAUFVX3lxTFBqQkdyQVlXYnBQRWRGYlI2MXI1R2xrQXB5NngyZjU5NGlQMGpoVHE1eXNYYnVpSk1rbGdWTzJVdEE1LXZDNzZybU9xemtaRDl0a24xNndYaUZJTEFDc01ITVU4dllNdERjS3hveWdxVjVZa015emUtOXR4VjltODVfTTdDcXdMRnpMQjdTaWloUkk5YkhnMW96RTQ5RmlDRGhCVDB5cGpzSURYS1g0ZWp3Q3lFR0N2US1HWENXbFdTUlFWWnVOOGNOSllLX3dDZTZwU1dFWEh2WXM2TlBfbWNYb3NXcDZFaVRBUQ?oc=5",
+    "title": "A flood of Chinese humanoid robots seek jobs doing laundry, ironing, or cooking a steak",
+    "source": "EL PAÍS English",
+    "published": "Sat, 05 Dec 2026 04:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Chinese manufacturers are flooding the market with humanoid robots designed for domestic tasks like laundry and cooking, signaling a shift from industrial to household labor.",
+    "companies": [
+      "Chinese humanoid robot manufacturers"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "domestic robots",
+      "China manufacturing"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE96YmtEWHIxazc1UVgwR2VHMG5sMDg1aWM1NXZERWZUc25SZFNZdFhLeEVvUk05SU5ybTg3akgwS2kzMElM?oc=5",
+    "title": "China wants humanoid robots to have boundaries—and an emotional-mode off switch",
+    "source": "Digg",
+    "published": "Sat, 05 Dec 2026 19:47:21 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "China's government proposed draft guidelines requiring humanoid robots to include kill-switches for emotional modes and clear operational boundaries.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "regulation",
+      "safety"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREtHaFV1X3ptMmt2dl85SkpzdDRZcXQ3aTFZZUR2bnNXSGFQdTBkZkExT1VQUlJ3UU13MUZMVk5mdklkanNGZE92b2l3X2VveDB3ZVVpUmdHUU9RTkx3THlCbWtMZkdmUHQ5WF82R2dKT0J5T1hoMmYtWFpIa0VRamxNVlJhQkZ6d0FXb054Z1gtUQ?oc=5",
+    "title": "Samsung reportedly gives robots 'human-like' hands using foldable phone techniques",
+    "source": "The Cool Down",
+    "published": "Sat, 05 Dec 2026 16:06:00 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "Samsung is applying its foldable-display engineering to build dexterous robot hands with articulation closer to human anatomy.",
+    "companies": [
+      "Samsung"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "dexterous manipulation",
+      "manufacturing"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEV3alc4ZzFJaFFqeWVha3BWT3hQUXZMb2VpY0pFU2x0ZzhpSEhsci16cVJQOTJyb1F0QlNkejdsUlktUXRQc28wLXpNb2g1V2hHektQVmpwZjhCVEQ0MF9XSUFrbm1LUV8ycHdCbDZER1Bxb1BSRkdfai1udmFnRU1GZjdJTTRlV1paaTIxbW9xYmtDN1Z6LU9renViVjdnN3k4?oc=5",
+    "title": "Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections",
+    "source": "Air & Space Forces Magazine",
+    "published": "Fri, 04 Dec 2026 23:14:14 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Robins Air Force Depot is deploying humanoid robots to inspect aircraft, speeding up maintenance work that has historically tied up human technicians.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "aircraft inspection",
+      "military deployment"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXZvVVlTR3ZNd2FiU0p2US1QN3J6QW8zY0lVeGxJSGdNWWduQnBJc1VZMFRNQ21OYWRuRlBGRl9zUWllYUJVeXdUdFV6NE1QRlBELVhfa01KT3hoZElnQ3FpLTJqemFFcjZpOE9GR09hXzB3U2x4cWZZRGcwZC1NbUFMYlBpd1o2bl9yaUc5RnNEcTRDa3c?oc=5",
+    "title": "China wants humanoid robots to have a one-click off switch for emotions",
+    "source": "The Next Web",
+    "published": "Sat, 05 Dec 2026 17:08:13 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "China's government is proposing emotional regulation controls for humanoid robots, a policy position that conflates AI expressiveness with actual sentience.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "regulation",
+      "emotional expression"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZzFxSDIzZDJTblJhSHdSMTdzNkIxUGR4SGlyOWVvTnBoNUY1Vm82RWlzd1BRTXdma1NwaDZvaUdZdXBRa3pjZXd1WlFwV1JMRkNybnVicTd4eWtyVE1wSUxCdEpfT3JmQjQxZXBtVXl5U1dWbW42NF9aakhpUkY1d2NvTDZKMFFqVDhaNVlnMk5TeHlOTUJQeWRwcFRCRkk?oc=5",
+    "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+    "source": "CleanTechnica",
+    "published": "Sat, 05 Dec 2026 13:45:18 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Motional has begun operating fully autonomous robotaxis on Uber's Las Vegas platform, removing the safety driver from the vehicle for the first time.",
+    "companies": [
+      "Motional",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ3ZacVkxQnAzcWxQc3NFZE9FMmozUUdHLVJEUFVfZ2pERS0weGF6a09DRGF0a1JIRnd6RmUxaDIxNnRXU2ZiaHhKT0NUUExCQ3QtYWJxbmhtY1REWTRBbGNlWXVGcDBqekhvUXJ3VXUyVXUydGU0N0tnZ2NxWkNNbUNSeUhMSXJJclcxVjBJYTRFdkpjeGEwRDZTMlUwOFdOckdBZ2RyVnJJR0tzeEVnbHZGakpqY1M0?oc=5",
+    "title": "Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote",
+    "source": "Teslarati",
+    "published": "Sat, 05 Dec 2026 20:48:45 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "California regulators vote to let Tesla, Zoox, and Waymo operate autonomous taxis at airports, removing a major operational constraint.",
+    "companies": [
+      "Tesla",
+      "Zoox",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmhVcC1LSWVVeERCQVhyUHhaZFZtT3JLN29JLWttM1ZfOEhVeW91UU9fWkhUZFA4dFhVX21VclFiVWYtd1BMNWpNcDhjVmhiMlBvM01NQy1FaXpCZkpDQm9VUExBNXhTTGVub085YXctM0xkU1BKOVVwVHBvYTA2Qnl1UzV1UE9NUnVmaUlKRUFURUJKOG9Bd0FXczJtNWF3V3c?oc=5",
+    "title": "Tesla robotaxis now available in Round Rock, Cedar Park and Leander",
+    "source": "Austin American-Statesman",
+    "published": "Sat, 05 Dec 2026 21:57:16 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla has expanded its Cybercab robotaxi service to three additional towns in the Austin area, marking a widening rollout of its driverless vehicle program beyond San Francisco.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd3VGcFNIWUFCRDJxMGNJOFN2THJoSVdBdHBRT0dkYjZVU0NvQWRRTzNVbkNKaTdxSUx6V2tZejIyME14aVcwWnJtUHg3WHROSTZEUGZvZWtmbzdyWXZJQXJ3LTNwbnRhSzRjWGlXNHpEYXluaWgza2tMOFRJbUtqcXZwbXQwUzNNMWpTVW9NZ2tjZUU2ZlgteDdrLXdnWWlpc3l6a0wyd3E4ampGQnlrVQ?oc=5",
+    "title": "Tesla Testing Driverless Robotaxi on Austin Highways Days After Musk’s Tease",
+    "source": "eletric-vehicles.com",
+    "published": "Sat, 05 Dec 2026 17:04:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla is testing its driverless robotaxi on Austin highways, following Elon Musk's public teaser about the autonomous vehicle program.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1drbFVZQW5ZeTFWcnBJa3FGSERoaEFELTdMWkExSmpqTjBlSVQxRTBVUDNSRlczNHl1c2xUeC1neFBtTzkxMjF2ZUhyRi1ubmdlYjJfeGtJZlJ5N0NIYjY2dHE3ZlNqYWEwUjJGN2MxMDF5ZnlTMnNKUzJDTnNLZzF2aWx5VDlrNUtaaTJYZmQxNUYycVdr?oc=5",
+    "title": "Motional launches its first robotaxi service in Las Vegas with Uber",
+    "source": "Las Vegas Sun",
+    "published": "Sat, 05 Dec 2026 10:00:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Motional launched its first robotaxi service in Las Vegas through a partnership with Uber, marking the company's entry into commercial driverless operations.",
+    "companies": [
+      "Motional",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYS1tRUxpU2stSE9CaWNZOVlXMFk3clBrTlVuR0RsUE5QWDRUWjJSMmFzSUxNSnlpeTNQWDh6cHhHSDZ3cDFic0VSMlF6Mzhxb3VlYzNSNVhjbU8tMkRzclpGZi1WN3RlTng1UXlpZGJWSzhGS2JQU0FZTFhCZ0V5TkFQOGdrdGszdVdGNnEtclNpbGxsXzlIT2swNGdDOVFtazlaV3dsRQ?oc=5",
+    "title": "Tesla's Robotaxi expansion in WilCo positively impacts blind teen in Round Rock",
+    "source": "FOX 7 Austin",
+    "published": "Sat, 05 Dec 2026 03:21:33 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla's Robotaxi service in Williamson County gives a blind teenager in Round Rock a measure of independent mobility, in a human-interest account of expanded driverless access.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "accessibility"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRDJiZUQ0dkY5bTI2WW1DbFp6RnlwbjhRWWtBZFpJQ1Y3UXlydVlWQW45UUZmdzMwdlZVU3JURWhrZXFhNFJLblhVZXoxX3RXeFh5Tk00NERPZWJ4Z0FhckR2dFpWMVlKdU5wVzM4c3Z6dFg5RDdBd3AtczU2Q2x3UWMzUEhvRVZBYXE1emVxZHZzaDRlUmJIU0lnZWtyOFAtYnhmNlQxMnB2LTFXNV9Sb1IwU25JNTVoUmUtY19VOXJXbGQwdGMtS21NYW5vdWpU0gHkAUFVX3lxTE1CcU9oRnYxSE56WlZQbVA5NV9jM1RVOUtaYzhXelFvd2MxVlN5OG13TUVjOXpWa2c0VFY4MkU1MDVhQlNoeUw0UjVZSGhXQ01uRzRmV2s5MTlWRjlPbnNFQ0ZLc0duczNDTTFvMU00SHQ5OWhYQWRwVzVZS3p6UWFPdGxCQ3RNaHphc2Y4XzJrbk9WeXJjaDRoVk9rMEtKOVpuNDl0Wng2UmliWXZDS1FiM3NjWnVvd1BhWWJ3eVZHSlBzU0VPeVZkTUl5RUxoaW5SYnVlUHM3LVhkaC1XMFdpTG1vMQ?oc=5",
+    "title": "As Waymo tests continue in STL, lawmakers and researchers weigh potential benefits and risks for self-driving cars",
+    "source": "KMOV",
+    "published": "Sat, 05 Dec 2026 02:12:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Waymo's ongoing tests in St. Louis have prompted local lawmakers and researchers to deliberate on the promise and peril of autonomous vehicles.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory risk"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYU84aU5kdjB1Q2JDWU83b19lY3NiN2JWOVU4aElqWWlTaDRBZzN6TDhXcUprZGJHNV93cUx4TnppREtRWDNfb0JRU25yemNpamNUM01XY1N1N3o2UDVScnV1elZycmFNWkVfekl4S0dsZDk2X3NWYTF0VFRlV21VYTVGMTVyakhVXy1zR3dXOTFrSk43R2didVl4aGUtY3UwZzJ0anc0SkpKTTlyZ2tVa2xId0I0bTNDcVlkRlhMWUZnT0xLZ21MRmVB0gHPAUFVX3lxTE9NR2Rtdlptd0pUUk5sU2wtUlJWem9iWTZsbmNUaUktWWZqZlc1UllIU1pSMUxETVl6NmZ4eC1yb28ySFNuaHQ5b3RWV09Va1MyODNzcXVWOHZMdGd1Q1ZXdk5faGJ6dnR4Nk5TVVBHZHVUbERwUW01M0ROeGVJa2FVYTlZZTJ6Rmxna0t6cGI1SVE5WF91VjctcnduaTJZSk53MVM2UzhkVVJiQ3kzR2RFazZfRHh0ODItSF9YeUYwS1ZMc0puX1drTXpUVWN5SQ?oc=5",
+    "title": "‘Put safety first’: Local firefighters want Portland to hold driverless car companies accountable",
+    "source": "KOIN.com",
+    "published": "Fri, 04 Dec 2026 23:07:11 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Portland firefighters call for stricter safety oversight of driverless car operations in the city, citing concerns about emergency response complications.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "regulation"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybVdCZ1EwVThVaElMMm9RaUFkMnRWMTFtM1JCMUREd25MbWhHaVczWUNUeWQ3XzZKS3lzNGIyVTZ1T190d1doaTlxdTRKd0FDRnVGOVhVaDBLaUNrS2MzQmM1RldrYk5HQXlJMFdTWQ?oc=5",
+    "title": "Waymo is exploring a tender offer that would value it at about $140 billion",
+    "source": "Quartz",
+    "published": "Thu, 03 Dec 2026 21:02:23 GMT",
+    "topic": "Driverless",
+    "category": "funding",
+    "one_line": "Waymo is exploring a tender offer that would value the autonomous-vehicle company at approximately $140 billion.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "valuation"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbG9FOURzMWh5Tlo3LXNBLW01TmFHMllvNkxYN19RZ1d1bXZyeUk3X0JoRHcxSndOWkkzSzNFbEFobHNKdDFyZm1OUjc5WkRrS0RpeW5xT3k2d2ZtMnJ3WEppbmRuM2Zqb2Q3eWtmSS1CSUtJc295UGlOUW42RXRpMkNDdU1MYk1DNXhaZTAwX0hMdzNCdmhoOTdyTQ?oc=5",
+    "title": "Tesla’s Robotaxi Is “Coming Next” to Las Vegas, Where Uber Already Runs Driverless Rivals",
+    "source": "Yahoo Finance",
+    "published": "Sat, 05 Dec 2026 13:36:14 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla is bringing its robotaxi service to Las Vegas, where Uber's driverless vehicles are already operating.",
+    "companies": [
+      "Tesla",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hWV9DZWZtUjFkOHhRcW9hVjBiMmtNU0dNTTh3c2I4eF9GeFVqekVyNEJQRFhkYlpGbWNZZWpoZFVfaUJoQ09Xd0xXZHJsWUJZZWxQUVJZS2ZXTmtOcHI4eTYzQUczazBsQno3TlVOYkpFRmxEei1r?oc=5",
+    "title": "Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months",
+    "source": "InsideEVs",
+    "published": "Thu, 03 Dec 2026 18:12:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Denver resident has spent months pelting Waymo robotaxis with eggs, a low-grade harassment campaign that underscores public resistance to driverless deployment.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "public opposition"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUpRNEtJdk5MVHRVYmVWRFljMTA4NVJnLWVuUjhnTm5hcmw2TGlWanRmcDZZSDVXS25xcllDRTJFM1M3VW14LXk5ckxPeUxPbGg5aUZJLVJyNTMtc0JCcTZFamk3SnZNS1BJakNZTWtiVnlqZkxqamNFUjU4RTVzMEozNWJkbkFxdW9KZmVOdEphaEJhbmxKUE83VHhna2tLVHlEcmRUc1Zuell5MU1V?oc=5",
+    "title": "Waymo Pushes Outward: St. Louis Debate, Spanish Robotaxi Boom",
+    "source": "Electric Vehicles",
+    "published": "Sat, 05 Dec 2026 13:52:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo's driverless cars are multiplying on two fronts. In St. Louis, ongoing test runs have local lawmakers and researchers weighing the technology's risks and rewards. In Spain, Waymo has deployed 62 robotaxis in Madrid and Barcelona, while Uber and WeRide added another 35 vehicles, making the country Europe's largest autonomous-taxi market.",
+    "companies": [
+      "Waymo",
+      "Uber",
+      "WeRide"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "Europe",
+      "regulatory risk"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUpRNEtJdk5MVHRVYmVWRFljMTA4NVJnLWVuUjhnTm5hcmw2TGlWanRmcDZZSDVXS25xcllDRTJFM1M3VW14LXk5ckxPeUxPbGg5aUZJLVJyNTMtc0JCcTZFamk3SnZNS1BJakNZTWtiVnlqZkxqamNFUjU4RTVzMEozNWJkbkFxdW9KZmVOdEphaEJhbmxKUE83VHhna2tLVHlEcmRUc1Zuell5MU1V?oc=5",
+        "title": "Waymo Pushes Outward: St. Louis Debate, Spanish Robotaxi Boom",
+        "source": "Electric Vehicles"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRDJiZUQ0dkY5bTI2WW1DbFp6RnlwbjhRWWtBZFpJQ1Y3UXlydVlWQW45UUZmdzMwdlZVU3JURWhrZXFhNFJLblhVZXoxX3RXeFh5Tk00NERPZWJ4Z0FhckR2dFpWMVlKdU5wVzM4c3Z6dFg5RDdBd3AtczU2Q2x3UWMzUEhvRVZBYXE1emVxZHZzaDRlUmJIU0lnZWtyOFAtYnhmNlQxMnB2LTFXNV9Sb1IwU25JNTVoUmUtY19VOXJXbGQwdGMtS21NYW5vdWpU0gHkAUFVX3lxTE1CcU9oRnYxSE56WlZQbVA5NV9jM1RVOUtaYzhXelFvd2MxVlN5OG13TUVjOXpWa2c0VFY4MkU1MDVhQlNoeUw0UjVZSGhXQ01uRzRmV2s5MTlWRjlPbnNFQ0ZLc0duczNDTTFvMU00SHQ5OWhYQWRwVzVZS3p6UWFPdGxCQ3RNaHphc2Y4XzJrbk9WeXJjaDRoVk9rMEtKOVpuNDl0Wng2UmliWXZDS1FiM3NjWnVvd1BhWWJ3eVZHSlBzU0VPeVZkTUl5RUxoaW5SYnVlUHM3LVhkaC1XMFdpTG1vMQ?oc=5",
+        "title": "As Waymo tests continue in STL, lawmakers and researchers weigh potential benefits and risks for self-driving cars",
+        "source": "KMOV"
+      }
+    ],
+    "body": "<p>Waymo's driverless Jaguars have been threading through St. Louis traffic for weeks now, a fact that has not escaped the notice of Missouri lawmakers and university researchers, who gathered recently to hash out what the technology means for a Midwestern city not usually first in line for Silicon Valley's experiments. The testing, confirmed by local station KMOV, is part of Waymo's slow, deliberate crawl into mid-sized American markets — a strategy that trades the glamour of San Francisco and Phoenix for the unglamorous data of ordinary streets, left turns, and school zones.</p>\n\n<p>Meanwhile, five time zones east, Waymo has stopped testing and started operating. The company has put 62 robotaxis on the roads of Madrid and Barcelona, and with Uber and WeRide contributing another 35 vehicles between them, Spain has, almost overnight, become Europe's largest robotaxi market. It is a modest number by the standards of American ride-hailing, but a significant one for a continent that has largely watched autonomous vehicles from the sidelines, hemmed in by stricter regulation and a public less enamored of Silicon Valley disruption than its American counterparts.</p>\n\n<p>The contrast between the two stories is the story. In St. Louis, the question is still whether driverless cars belong on public roads at all — a debate conducted in city council chambers and academic papers, weighing the promise of fewer accidents against the risk of a technology that occasionally cannot tell a plastic bag from a pedestrian. In Spain, the debate has already been settled, at least provisionally, in the affirmative: the cars are simply there, picking up fares in two of Europe's densest cities.</p>\n\n<p>That gap matters because it illustrates how unevenly the autonomous-vehicle rollout is proceeding, even within a single company's rollout map. Waymo's willingness to run pilot tests in a place like St. Louis — a city with none of the regulatory tailwinds of California or Arizona — suggests the company is hunting for data in traffic patterns that look more like the American mainstream than like Phoenix's wide, forgiving boulevards. Spain, for its part, offers Waymo a foothold in a European market that has been cautious to the point of stasis, and a chance to test whether its technology, honed on American roads, can navigate the roundabouts and narrow lanes of Madrid.</p>\n\n<p>For the robotics industry, the message is that commercialization is no longer a single, linear march but a series of parallel experiments, each calibrated to the political and infrastructural tolerance of its host city. For riders and commuters, it means the driverless car is becoming less a novelty and more a feature of daily life — in Barcelona, at least, if not yet in St. Louis. For the broader economy, 97 robotaxis in Spain is not a labor-market event yet, but it is a marker: the autonomous-vehicle industry's center of gravity is beginning, however tentatively, to tilt outward from the places that invented it.</p>",
+    "slug": "waymo-pushes-outward-st-louis-debate-spanish-robotaxi-boom-90fd60"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41VmlFdW9qMVZNN1AwVS0zSFRRWnEwTVg5NGs5YnNhRG54cmVhN1dST0Y0V1dtTEpVV0N4TThTQWpGWGI0R2ZXSXYxMDRUb290dzFuRGRvVFVVMnRRaEVuRzZwUdIBaEFVX3lxTE1Hdm55al9RS1hqQWR4Tzh4by1URmtJbTlQb1QyNFk4cGU5ZVN3VnhMOVNMbE42R2Npc3pkbTNMRnA4Y1pYbjRaY2xtTUhaREVmYnhpUVAzdmExeV9UWWpoY0ZUc3I4aWlV?oc=5",
+    "title": "Tesla's Robotaxi Footprint Widens: Airport Pickups Cleared, Austin Riders Feel the Difference",
+    "source": "FOX 7 Austin",
+    "published": "Sat, 05 Dec 2026 03:18:35 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "California regulators voted to let Tesla, along with Zoox and Waymo, pick up and drop off passengers at the state's airports, clearing a major operational hurdle for robotaxi services. In Austin, meanwhile, Tesla's expanding Robotaxi service is already changing daily life for riders like a blind teenager, who described newfound independence getting around the city without a human driver.",
+    "companies": [
+      "Tesla",
+      "Zoox",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "accessibility",
+      "robotaxi",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41VmlFdW9qMVZNN1AwVS0zSFRRWnEwTVg5NGs5YnNhRG54cmVhN1dST0Y0V1dtTEpVV0N4TThTQWpGWGI0R2ZXSXYxMDRUb290dzFuRGRvVFVVMnRRaEVuRzZwUdIBaEFVX3lxTE1Hdm55al9RS1hqQWR4Tzh4by1URmtJbTlQb1QyNFk4cGU5ZVN3VnhMOVNMbE42R2Npc3pkbTNMRnA4Y1pYbjRaY2xtTUhaREVmYnhpUVAzdmExeV9UWWpoY0ZUc3I4aWlV?oc=5",
+        "title": "Tesla's Robotaxi Footprint Widens: Airport Pickups Cleared, Austin Riders Feel the Difference",
+        "source": "FOX 7 Austin"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ3ZacVkxQnAzcWxQc3NFZE9FMmozUUdHLVJEUFVfZ2pERS0weGF6a09DRGF0a1JIRnd6RmUxaDIxNnRXU2ZiaHhKT0NUUExCQ3QtYWJxbmhtY1REWTRBbGNlWXVGcDBqekhvUXJ3VXUyVXUydGU0N0tnZ2NxWkNNbUNSeUhMSXJJclcxVjBJYTRFdkpjeGEwRDZTMlUwOFdOckdBZ2RyVnJJR0tzeEVnbHZGakpqY1M0?oc=5",
+        "title": "Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote",
+        "source": "Teslarati"
+      }
+    ],
+    "body": "<p>The California Public Utilities Commission voted this week to let Tesla, Zoox, and Waymo pick up and drop off passengers at the state's airports, a long-withheld permission that had kept robotaxi fleets circling the curb of American aviation's most lucrative pickup zone. The decision removes one of the last major regulatory barriers to full-scale autonomous ride-hailing in California, and it arrives just as Tesla's Robotaxi service, still confined to Austin, is quietly reshaping how some riders move through that city.</p>\n\n<p>In Austin, FOX 7 reported on a blind teenager who has started using Tesla's Robotaxi to get around without a human driver behind the wheel. For a rider who cannot drive and has historically depended on others' schedules and goodwill, the ability to summon a car that needs no explanation, no small talk, no negotiation over directions, is not a convenience so much as a recalibration of what independence looks like. It's a small story, but it's the kind of anecdote the industry has been waiting for: proof that the technology's promise isn't just about replacing drivers, but about serving people drivers have often underserved.</p>\n\n<p>The California vote is the bigger structural shift. Airports are dense, high-value, logistically finicky environments — curb space is contested, security protocols are strict, and the economics of ride-hailing are unusually good, since travelers tend to be less price-sensitive and more likely to need a lift at odd hours. Keeping autonomous vehicles out of that market meant ceding one of the most profitable corridors in ride-hailing to human-driven Uber and Lyft drivers and taxi fleets. Clearing Tesla, Zoox, and Waymo for airport runs effectively tells three of the best-funded players in autonomous transport that California, the industry's home turf and its most scrutinized regulatory environment, is ready to let them compete on equal footing with incumbents.</p>\n\n<p>For Tesla specifically, the timing matters. The company's Robotaxi ambitions have been judged against Waymo's years-long head start and its already-operational airport service in markets like Phoenix. California's approval doesn't instantly hand Tesla equivalent infrastructure or a fleet ready to serve LAX or SFO, but it removes the legal uncertainty that would have delayed any attempt to do so. Combined with the Austin expansion, it suggests a company trying to prove two things simultaneously: that its technology works in the unglamorous, everyday errands of a mid-sized city, and that it can clear the bureaucratic hurdles required to operate in the country's largest, most regulation-heavy market.</p>\n\n<p>Neither development guarantees Tesla's robotaxi business becomes profitable or ubiquitous. But together they chip away at the two biggest obstacles facing autonomous ride-hailing: public trust, built one rider's testimonial at a time, and regulatory access, won one commission vote at a time. For an industry that has spent a decade promising a driverless future, the incremental nature of this week's news is itself the story — not a leap, but the slow accumulation of permissions and converts that eventually adds up to one.</p>",
+    "slug": "tesla-s-robotaxi-footprint-widens-airport-pickups-cleared-au-393bb1"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeURPbTRTdVZwLWhBVEdsZzJJZnlLSWgwWW1MUkNjdUpHMmQ0UEF6ZHJoU2VUanJZUzB0NUhwM1RHY1ljSy1CeXRLWmhKZi1SZ09XaHVsSmNXYzJxUmFDMHROMGtDQ1Jlb3JkcVdkcGRMVW5LV0Z3a2hWY1ZBUy0zUm5KRFI4U1VTQVQ0?oc=5",
+    "title": "IRGC Navy Captures US Autonomous Drone Boat in Strait of Hormuz",
+    "source": "WANA News Agency",
+    "published": "Sat, 05 Dec 2026 13:29:46 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "Iran's Islamic Revolutionary Guard Corps Navy captured a U.S. autonomous drone boat in the Strait of Hormuz, escalating tensions over unmanned maritime operations in contested waters.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous",
+      "drone boat",
+      "maritime",
+      "military"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMXlJR3JHYjFLRHR5bkVMUHZWUGt4d2RrR1drakdNR2FnOTdVV2M1c1JCR2c0blYwU1JaNXBmNG9wXzExXzVQbnJ6OHNnOXoxcGNxWDZ4NW02d3JZLTM1MVQzNTEweDBKV1RqZTU2VWlzN21xcTdEWExZNUFUTWhBV3JuREwxRG1nN1NaOWROVmlIdHp5VVQ1S1lSMjF1bkFkX1g2Q3lrNnh2U1N1eTEwdlhsZFRkSEVQWFhoMDR1UQ?oc=5",
+    "title": "Caddis Tech closes $1 million seed round to advance its autonomous water management technology",
+    "source": "Teknovation.biz",
+    "published": "Sat, 05 Dec 2026 17:27:20 GMT",
+    "topic": "Drones",
+    "category": "funding",
+    "one_line": "Caddis Tech raised $1 million in seed funding to scale autonomous drones that monitor and manage water systems.",
+    "companies": [
+      "Caddis Tech"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drones",
+      "water management",
+      "robotics",
+      "autonomous systems"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWxZUTFnVDFZOThKY213UEVTMUdIeUpYbkg0SnQwNGFUdUJqVmU3cHRRS01UNHFyLTlfUGpHZ1FEc0lnMmdHazJ0RzdfZEtMbmJIYjVrVHV2MXcwM0JXN291ZmZfc05Bd0tDMTRPNncxZVhraERrSUZjbWRSeUpLb19TQ1ZuampXSG0xcWZCOUdLUmgyVnFMckNjVHV4SFhzSzJtcERhUWVYOHVINlVr0gHDAUFVX3lxTE5uWlY2V3gzd1NSRy1Xa3RaRmo3aHl6UGo2dFlZSWZqZkx0ZHBmNzdFMXpsVXd5cDgySzRGbzQxT3VhY0hhQkVBSFJjLXVnc0NSRlJZdThlWTR0OFBxUUpHOHMyWDJUQzM2NlprT0tfc3o2c1dyM1VON0lNWlh2THNJNlVMYXJlYnJ1cUZlTUxwS1VfTDNpeW1Nczg0MEVGdHJGRlFpd3FtdHdtV0ZKU0YyREhOX2xWSHlwMUI1QlYzZUgzTQ?oc=5",
+    "title": "South Carolina company showcases AI-powered drones, proposes manufacturing hub",
+    "source": "WRDW",
+    "published": "Fri, 04 Dec 2026 00:15:12 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "A South Carolina drone company is showcasing AI-powered models and pitching state officials on building a manufacturing hub.",
+    "companies": [
+      "South Carolina drone company"
+    ],
+    "people": [],
+    "themes": [
+      "AI-powered drones",
+      "manufacturing",
+      "drone technology"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYmllZFRXSHBNS0JhMmpma0w5LUFzTDRTWHhLa0JSc2tmNVE1QmNxZGdGMXpDdzk3TG5Td3dxRHZCZTRIMmtuRmZXc3BrR2puSklLRmJURXVaVDFsV2JzNE91M1lsejRZVktSdUJWVHFVMWZxcHl4ZFRHeGY3MDNxUjNuY1VUUExBbmJhTEktUVhGOG93ZTl5cFdtZFdoLWU4Q2NIRnJYVDFuS05qamIyb003bnZOdW10LWlRRzdkUDYzLUtuZjhUM25pYVZhSm1qZk5VN3diUVkyWVhEWWxGOHkzNE9EckRoaEEwN29RQUJXMkdyM1g1aUxNTU1xazYwbnYyQTdvdjI0UklE0gGSAkFVX3lxTE9CQzlZV1M1dzVyeVY1TURDaG90a2pDNnk5SFc4VnNrWUhWcXlHX25zWkdKMlBJaEFoUmJjTjc3LV9XM2MySVJsTmNkRE5BLXp6R2dqYi1DLW9Oa1R0RjI4c2wyZnN6ZkVaVDl0VFA0MFpxVG5hQ3RycWxTTVNsY3MtTDBNYlRfNjhXblFFMWowcl9KZjc4TTJpc2pCZDFqUk1TRVNuNVEwNHBQckdlbVNNclBJSi1aZXEzeFVjc0FyUnNkODJKY09YejNlbi1zbHBDWjlvbS13ZnRScUdGb2ZaQ2JFanYtcE4xVzg2NnZEdzNpdk5MakdjVHlBc2hfQXJWaTN4Q194am52U0JiRWVnX1E?oc=5",
+    "title": "What is Saronic Corsair drone boat? Unmanned vessel that rescued US F-16 pilot after Hormuz crash",
+    "source": "The Times of India",
+    "published": "Sat, 05 Dec 2026 05:13:00 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "Saronic's Corsair unmanned vessel conducted a real-world rescue of a U.S. F-16 pilot in the Strait of Hormuz, demonstrating autonomous maritime capabilities under operational pressure.",
+    "companies": [
+      "Saronic"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous vessels",
+      "maritime drone",
+      "military application",
+      "rescue operations"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWlBoSndfUG5naW5tX0VyZjdqZzdMSmVzS1VORmwxbFE4RUktQ0pqTTRaT1JfZUxlV0EyZnJDN21COEZPNEJ2c3M3MjQ1TWpjVndMUkxzM1Y5TWJDbkRTYXJuYlI5V3IyLUZSTUtiMmZqRmdGa3plNWd2amZaeDlmT0lZN2FLbmtILTRFbEtBOA?oc=5",
+    "title": "China’s DeepAxtiv brain implant achieves 100% response in early trial",
+    "source": "Interesting Engineering",
+    "published": "Sat, 05 Dec 2026 16:01:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "DeepAxtiv's brain implant demonstrated 100% response rate in an early-stage human trial, marking progress in China's BCI research.",
+    "companies": [
+      "DeepAxtiv"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "clinical trial"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1lidGlPeXVlYUtvdHlUR0ExdkN6Z3ZEbjNYTWlBZ29CWWRXNW9UZ1RxdTBEcDhnclVZZzJ0aC1GTnBCcVhsRDhEVHZRMHV6ejUyeWVoYk81NVdoejd0aUZWNVBvSkYwanNRTmt6azlPckhmX3JLR2hMZTlKOFh0UXpROFBOZw?oc=5",
+    "title": "Neuralink just got its biggest FDA green light yet. Here's how the brain chip actually works",
+    "source": "Yahoo",
+    "published": "Sat, 05 Dec 2026 07:39:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink secured expanded FDA approval for its brain-computer interface implant, clearing the way for broader human trials of the neural device.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "FDA approval",
+      "neural implant",
+      "medical device"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JVDdKMmRaUHoxTUVBTFZyMVNIem9GMXcyd19kYnNZakRrT05LakNXeHdNVzlqUHRwU0ZZTGtORTI1YTZQZmhxSUx5YlNOYzlQWVk2Rk85eFVxM1hQaWlxWVJsOWxjVzBGN252MTk5eVB0ZllQMFE?oc=5",
+    "title": "China Launches Preparations for National Brain-Computer Interface Data Center as Industry Commercialization Accelerates",
+    "source": "BigGo Finance",
+    "published": "Sat, 05 Dec 2026 13:25:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "China is preparing a national brain-computer interface data center as the country moves to industrialize BCI technology.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "data infrastructure",
+      "commercialization"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNDFnVE1MZ2hmMHVBOWFVSWt6YV9mblp3cEhydjFKZ1VxUF9BRDZhZTdFLWpNUUVWRW5NZkxOWlR2dkwxZGxwcFg3Qk1WTWpLaEF2S1J2MlJfQ2lMXy1WNFdwMjhJdGZQME9XbnZMV09tUHY2Z0pCMFVITV9lSS0tWHg3ZnlPay1oUmlMalloWVVtSjc5U05KWVkzaDNqSHlGVE1Fb2JCOUlUVlRqUjdpeDh0Qno4Nkk5czBmM3pjUnhhZElCdXlIZWdTWmVNbFRYNUtqN1J3?oc=5",
+    "title": "Washington Post. . Ten years ago, this Michigan woman was diagnosed with a progressive motor neuron disease that can make speaking incredibly difficult.\n\nNew technology is turning attempts at speech into understandable words. https://wapo.st/4g3YXMf",
+    "source": "Facebook",
+    "published": "Thu, 03 Dec 2026 14:00:27 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "A Michigan woman with progressive motor neuron disease is using brain-computer interface technology to convert her speech attempts into understandable words.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "speech restoration",
+      "motor neuron disease",
+      "assistive technology"
+    ],
+    "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
   }
 ]
