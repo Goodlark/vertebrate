@@ -133305,7 +133305,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -133437,7 +133437,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -133649,7 +133649,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -133700,7 +133700,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -134055,7 +134055,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -134473,7 +134473,7 @@
     "first_seen": "2026-12-01T05:27:30",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -134633,7 +134633,7 @@
     "first_seen": "2026-12-02T12:50:03",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -135905,7 +135905,7 @@
     "first_seen": "2026-12-02T12:50:03",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -138541,7 +138541,7 @@
     "first_seen": "2026-12-05T22:07:50",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -138699,7 +138699,7 @@
     "first_seen": "2026-12-05T22:07:50",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -138753,7 +138753,7 @@
     "first_seen": "2026-12-05T22:07:50",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -138832,7 +138832,7 @@
     "first_seen": "2026-12-05T22:07:50",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -139222,6 +139222,418 @@
       "assistive technology"
     ],
     "first_seen": "2026-12-05T22:07:50",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ldmUzQTVfcy1IRDQ4aE1iY21mMGQ5UHZyYnZsRTlTQzVVc1Z0cmxzWkxXMUttX2pGN0w4T0Fqb2d0aDJjaU9ZUHRSUExGaVl1MXl2LXZkMnZfTXFTajkyeG9rUQ?oc=5",
+    "title": "Xpeng’s Iron Humanoid Robot Will Cost More Than $44,000",
+    "source": "www.trendingtopics.eu",
+    "published": "Sun, 06 Dec 2026 11:55:02 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Xpeng priced its Iron humanoid robot at over $44,000, signaling the company's bet that general-purpose robots will enter the consumer market at premium automotive price points.",
+    "companies": [
+      "Xpeng"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics",
+      "consumer robotics"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rbURtNE1fQVNjWFl6YV9jYlo2eUljMnJlcXM0QlVyTGt6bW51dENva3ZFWHpfSlUzQzkxWGpubkVBalFvQ2doanlvdFdwdlZmMmkzb2FYNi10YTh5YW5pNnZZa3RkZTBiR0FFRlJ1anZYRC0wQ21QTXpJMzY?oc=5",
+    "title": "Elon Musk’s robot army would be his most ambitious plan yet. And maybe his biggest mistake",
+    "source": "CNN",
+    "published": "Sun, 06 Dec 2026 11:00:16 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "CNN publishes opinion piece speculating that Elon Musk's stated ambitions for humanoid robots represent both his most audacious plan and a potential strategic miscalculation.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ldEQ3dHRFWG93bEJxWUdmaGZhRXNWd29aMjVreDFCd2lsRWpfSGFSdGtxdDJzcnVMMTRQQUxPbVJ0am1oMjNwWkN6QTItT2lxMjVOLQ?oc=5",
+    "title": "China unveils Humanoid 'robot soldiers' working alongside four-legged robotic wolves",
+    "source": "AzerNews",
+    "published": "Sun, 06 Dec 2026 04:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "China has unveiled humanoid and quadrupedal robots designed for military deployment, marking an escalation in the country's physical AI development.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "military robotics",
+      "quadrupedal robots"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTVFUzFOZHJEMUFGZ3hJVmpLQW1CQ0RHYXgwcXBNSUxSVHI2UkQ2WEhuRHh3RUVGSkNRWGhReFRJSXBrb0N5SHVySlMzMzFmNXR5T0paVmFCNmVJY011cGJtb1N4TjVxQ0V2aWpXMnFwak12Q0RRZ0dGR2xpMldNaE9sRUtMdmxnMENvZ1BkaE5YZG5iRm1BbjhiWFR2Zm9MMGZmZXNib1dBMmxuaEE?oc=5",
+    "title": "Tesla's Robotaxi Push Gains Ground in China, Faces Scrutiny at Home",
+    "source": "CleanTechnica",
+    "published": "Sun, 06 Dec 2026 21:29:19 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla won approval to roll out Full Self-Driving in China and extended support to owners of its older Hardware 3 hardware, moves CleanTechnica frames as vindication for early adopters. But The Motley Fool is less sanguine, laying out the string of assumptions—regulatory, technical, and financial—that must all hold true before Tesla's robotaxi bet actually turns a profit.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "FSD",
+      "China market",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTVFUzFOZHJEMUFGZ3hJVmpLQW1CQ0RHYXgwcXBNSUxSVHI2UkQ2WEhuRHh3RUVGSkNRWGhReFRJSXBrb0N5SHVySlMzMzFmNXR5T0paVmFCNmVJY011cGJtb1N4TjVxQ0V2aWpXMnFwak12Q0RRZ0dGR2xpMldNaE9sRUtMdmxnMENvZ1BkaE5YZG5iRm1BbjhiWFR2Zm9MMGZmZXNib1dBMmxuaEE?oc=5",
+        "title": "Tesla's Robotaxi Push Gains Ground in China, Faces Scrutiny at Home",
+        "source": "CleanTechnica"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYmRfT1VXbmwxeWZlOE54QW1UcUc0UGhieTJpUi1vb3pTaWlmRWNNZ2tEcnFYVkw3c1BKd0Q3bHZKeVZTZE92UjVDYWxqRlRFWUplazBPT0hvZE5zSlZmVHVQQVdWX0xyNXI0c3Rwc0MxZWQyeGU4RFdtQjNfUnBoZUoyOHNZX2thMmZWcFdJTVBGcVI3ZmVSRS1fR3lxMlR3dThmZw?oc=5",
+        "title": "Tesla's Robotaxi Bet Only Pays Off if These Things Are True",
+        "source": "The Motley Fool"
+      }
+    ],
+    "body": "<p>Tesla has secured regulatory approval to deploy its Full Self-Driving software in China, the company confirmed this week, a milestone that has eluded it for years in the world's largest auto market. Alongside that approval, Tesla said it would extend software support to owners of vehicles built with its older Hardware 3 computer, a reversal that CleanTechnica cast as overdue vindication for early buyers who had worried their cars would be left behind as Tesla's autonomy ambitions marched on to newer chips.</p>\n\n<p>The twin announcements land at a pivotal moment for Tesla's robotaxi strategy, which chief executive Elon Musk has repeatedly described as the company's most valuable long-term bet. China's blessing matters enormously: it is Tesla's second-largest market and one where domestic rivals, from BYD to Nio, have been racing ahead on driver-assistance features. Clearing a regulatory hurdle there signals that Beijing, which has been cautious about foreign companies collecting and processing driving data, is willing to let Tesla compete on autonomy inside its borders.</p>\n\n<p>But the celebratory mood in parts of the Tesla enthusiast press is not universally shared. The Motley Fool, in a separate analysis, laid out the chain of assumptions that must hold before the robotaxi bet translates into actual profit rather than press releases. Regulatory approval in one country, the outlet noted, is not the same as approval everywhere Tesla wants to operate; the technology must perform reliably enough to satisfy regulators and insurers in each new jurisdiction; and the economics of running a driverless fleet — vehicle costs, liability, maintenance, utilization rates — have to pencil out at scale, not just in demonstration cities.</p>\n\n<p>That tension gets at something important about where the robotics and autonomous-vehicle industry stands right now. Years of promises about self-driving cars have given way to a more sober reckoning: the hard part was never just building the software, it was proving that software works consistently enough, in enough places, for enough people, to make money. Tesla's China approval is a genuine step forward, and extending Hardware 3 support is a goodwill gesture that may blunt criticism from owners who felt stranded by the company's hardware upgrades. Neither, on its own, answers the harder question of whether robotaxis become a mass-market business or remain a narrower, city-by-city experiment.</p>\n\n<p>For the broader industry, Tesla's progress in China will be watched closely by competitors and regulators alike, since it suggests a path — however narrow — for foreign autonomous-vehicle technology to operate in a market that has largely favored homegrown players. For ordinary drivers and investors, the lesson is less about any single approval and more about patience: the gap between a regulatory green light and a profitable fleet of robotaxis on the street remains, as the skeptics point out, filled with assumptions still waiting to be tested.</p>",
+    "slug": "tesla-s-robotaxi-push-gains-ground-in-china-faces-scrutiny-a-9756c0"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMDl6bm9hYjNmQ3dORE9Ma2lfX0lwUm45aWlaZGhuYThfTmdpTkRGY1V0TjlGU0NmWkYyNE5BN1ctUFZ1NHNicHJqSHhRZG01bEpKSnlDVlluYlFfc3FUZzFHMmh6XzBKdW9YaHZGdEhBUXlNTWp6RXJGVGpUMzN6MERrcHcwem1XbzIySXQ5WndtREZ1RWdqNkRmNVBLY3ZVVk1MVnFtdWlLb054Q0Z6dU1rNVNkb3J2aHZlYXQ0WjEweHpqbElWTWRhVDIwWmZ4MlQtT0QxWDZSWjJD?oc=5",
+    "title": "Tesla expands the Austin, Texas, Robotaxi/Cybercab geofence by ~56%, highway operations coming soon, says Musk",
+    "source": "Tesla Oracle",
+    "published": "Sun, 06 Dec 2026 18:35:23 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla is expanding its driverless taxi operating zone in Austin by more than half and moving toward highway autonomy, according to Elon Musk.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "geofencing"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0RHYnA2cTZXaFNtNmNIVGFVcXVJQkZuQy12Z2tLeHpndGM3NEh3N3dnM3lwZGc1SkZ1cEkzZkhFRzJHcmdTNUpLTGNsVzlwZEZqQ0N3MGcxaWRQSnRfUHlpOElsQXVaZzV2VGJJTFNoN2VucVBIUHlfLWdSZVFnZEEtRE43eFB0T2tkODhEZUpSX3hOSVlXcmxPcjFUOXh4S0NfXzMzc2ZmQQ?oc=5",
+    "title": "Tesla, Waymo and Zoox Get Path to Driverless Airport Rides in California",
+    "source": "Electric Vehicles",
+    "published": "Sun, 06 Dec 2026 15:14:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "California regulators have cleared Tesla, Waymo, and Zoox to operate driverless ride-hailing services at airports, marking the first time autonomous vehicles can legally pick up and drop off passengers at major transit hubs.",
+    "companies": [
+      "Tesla",
+      "Waymo",
+      "Zoox"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "ride-hailing",
+      "airport deployment",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2NTc2pDNFRKTmo2T2Vhb2ljSGFYaDNDUDR3elFtMXhxVnU4TmpJVkNCNXYtNmRCYnhFUkNUaE9wR3NGTHhiSVlQdmlqMDZnWEhVN2V1bm1DRjE3Y3lZWWRaRV9uRjBjTVRXWi0zWGJkNlhsQmdTNUU5NlBoZGxxWUItMVc1ZG1ETjdOZFBJS2pMdTNVZUtOVkxnQVpQZWlndWhv?oc=5",
+    "title": "CPUC Votes 5-0 to Open Airport Robotaxi Pickups to All AV Programs",
+    "source": "BASENOR - Tesla Accessories",
+    "published": "Sun, 06 Dec 2026 06:03:32 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "California's Public Utilities Commission unanimously approved airport robotaxi pickups for all autonomous vehicle programs, opening a previously restricted market segment beyond individual operators.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "regulation"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaHEyeWxLQ2dtaUhUTEg4cHJVOTJSdFRTSWQtUzZtZjhnbWh5Z2MzU2c4cVE1ZlRMSGZKc0YteVBWWHZiNzdJTU53QjFjLU96eG9EY0pUT3EtSnBlR1RyLVExR09nWXd5ZjFpWGxFY3Zpbzk3S1ZFSjdoTTFmeldQeFJTcThoQWsyTGY4NWNjVQ?oc=5",
+    "title": "Tesla Robotaxi Las Vegas: Musk Gives 0 Launch Dates",
+    "source": "shattered.io",
+    "published": "Sun, 06 Dec 2026 05:09:03 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Elon Musk continues to avoid committing to a launch timeline for Tesla's Las Vegas robotaxi service.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "driverless",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNFBMNWNodHdMWDZvTmdFdDY0MFVJZzBRWGV4eHB3QXhFekJWS0MxV1VxLUc1aXF5VjZLMy1rU1ZsVlpiRlVvVGd2R1hMRV9EVFVmcG5CVUFsWDFxdkRtNEVacnFWdFM5OEpSd3ZrZXYycnRoUDc1TGV2OVVWYnByWU9BZ0VWdmxkRFpSZnRjWGg1dkJ2ZUU5NW53?oc=5",
+    "title": "Robotaxi Airport Pickups: Waymo's 4 CPUC Airports",
+    "source": "shattered.io",
+    "published": "Sun, 06 Dec 2026 02:58:58 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo has expanded its robotaxi service to airport pickups at four California airports under CPUC approval.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "robotaxi",
+      "driverless",
+      "airport",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYmRfT1VXbmwxeWZlOE54QW1UcUc0UGhieTJpUi1vb3pTaWlmRWNNZ2tEcnFYVkw3c1BKd0Q3bHZKeVZTZE92UjVDYWxqRlRFWUplazBPT0hvZE5zSlZmVHVQQVdWX0xyNXI0c3Rwc0MxZWQyeGU4RFdtQjNfUnBoZUoyOHNZX2thMmZWcFdJTVBGcVI3ZmVSRS1fR3lxMlR3dThmZw?oc=5",
+    "title": "Tesla's Robotaxi Bet Only Pays Off if These Things Are True",
+    "source": "The Motley Fool",
+    "published": "Fri, 04 Dec 2026 20:54:08 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "The Motley Fool examines the preconditions for Tesla's robotaxi gamble to become profitable.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmxIa1RXMlUtRzc4SmFpYkhiRmxuVUl6R210Wk5xenNKWVFORndJTVpzN2Z0OXpzU3M0ZVpvQlg0ZFJjbTB0VTQwb0xWSS1qVEthdlNJU0dka3hxeVVUd0pXM3RTdWQ3TkVNZmREZ3M5WEpORUlPY2NESWNFZUdHQVhNRUFqYk11UUFnMTI2SjFreWd6NTMxdnZlQ0ZSMDgy?oc=5",
+    "title": "Tesla Robotaxi Austin expansion: suburbs and map",
+    "source": "NeoTeo",
+    "published": "Sun, 06 Dec 2026 21:40:41 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla is expanding its Robotaxi service into Austin suburbs, extending driverless operations beyond the initial urban footprint.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "geographic expansion"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbHJZZVQtTEtfdEhsUF9uZGk3WTNrVFRhN05JcHM4SHItUk9oM2dURGkzR2FFS2xjY1loLThlb2tyaTB1U040NUJ0MEttTW80cU9WQVE4S2ZOWGNBUFFTd09xYVJCdzNlc2k2aVhGVk1hd2R4MG93U20xZkZzb3IxNl9ldTg1QVJP?oc=5",
+    "title": "Drones, Air Taxis and Defense: Archer Acquisition Highlights a Converging Industry",
+    "source": "Dronelife",
+    "published": "Fri, 04 Dec 2026 17:42:38 GMT",
+    "topic": "Drones",
+    "category": "opinion",
+    "one_line": "Dronelife examines how Archer's acquisition strategy reflects broader industry convergence between commercial drones, urban air mobility, and defense applications.",
+    "companies": [
+      "Archer"
+    ],
+    "people": [],
+    "themes": [
+      "air taxis",
+      "drones",
+      "defense",
+      "industry consolidation"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ueHNPZTNRS2JrVG5saWRtYjJvTTFhYjJKLVl6UUlJMEUteWFGeC01UDdLN0NDVTZucFRMMjNxSWpzQ25CVjk0QUFHb0hjeENBN3YtVjBreHI?oc=5",
+    "title": "UAE's EDGE Unveils SHAHEEN Autonomous Drone Interceptor",
+    "source": "Israel Defense",
+    "published": "Sun, 06 Dec 2026 05:53:00 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "UAE defense contractor EDGE has unveiled SHAHEEN, an autonomous drone interceptor designed to neutralize airborne threats.",
+    "companies": [
+      "EDGE"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "drone interception",
+      "defense technology"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPWjZqVG1hN3ZDMXJLcmxOMVcyRjV5S084RTNoaExSTURjdkJrOVNaRWtCWEtodVNROHJ4RGNFem1nVHVzREVoRXFhc2dNaGIza1ljOEFJWV92ZGlwM0ZmZjBOZWVuLS1LcW84WGJnWHZMWGZhTFl1ejBwV3RMOXhUeGFuLThxYUpFRUVJOXhEbHJoOEh0aHRBWUFNNFU0NkR1aUZVMzZsWXgtNVFJazNkQm5FMGUzbVBYX0RKSzFUS3Z2ZFloUU1nT1llcklyaW1Ya3dCaDR2WjJxWnpwRThJVm85SjVXcEpOWmYxRlRhc0tKdWhuRUJHb25nQ3ViM2xQU3kxN1FKd2pBWG5zQXhzSHVscjhkc3NrZnRMUnZ6THVCOUk?oc=5",
+    "title": "Securing India’s Skies: How India's First AI Commander For Autonomous Air Defence Against Drones Advances Autonomous Airspace Defence And Self-Reliance - Analysis",
+    "source": "Eurasia Review",
+    "published": "Sun, 06 Dec 2026 03:06:54 GMT",
+    "topic": "Drones",
+    "category": "opinion",
+    "one_line": "An analysis piece examines India's development of an AI-powered autonomous air defense system designed to counter drone threats without naming the specific company or system behind it.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous defense",
+      "counter-drone",
+      "AI command system",
+      "airspace security"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
+    "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtWWFBbC1nQkxLcUtkc1dkQXU3X1EzM290NWZuNHJFOWo5SGw4T3ZsNERXRmJXOE8telpJVzByNTVsaDVwTVB5MDIwaVdSc080bGl3?oc=5",
+    "title": "Synchron, the Minimally Invasive Brain-Computer Interface Developer That Secured $345M Financing, Faces Lead Trial Roadblocks",
+    "source": "36Kr",
+    "published": "Sun, 06 Dec 2026 01:21:06 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "funding",
+    "one_line": "Synchron, which raised $345 million for its minimally invasive brain-computer interface technology, encounters setbacks in its lead clinical trial.",
+    "companies": [
+      "Synchron"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "minimally invasive",
+      "clinical trial"
+    ],
+    "first_seen": "2026-12-06T22:13:51",
     "week": "2026-W49",
     "why": null,
     "duplicate": false,
