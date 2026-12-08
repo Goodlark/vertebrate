@@ -138541,7 +138541,7 @@
     "first_seen": "2026-12-05T22:07:50",
     "week": "2026-W49",
     "why": "Chinese manufacturers are racing to the household humanoid market before anyone else establishes a price floor, undercutting Western rivals still focused on factories. The pressure now falls on companies like Figure and Tesla to justify premium pricing, and on regulators to decide how much scrutiny a robot folding your laundry deserves.",
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -139332,7 +139332,7 @@
     "first_seen": "2026-12-06T22:13:51",
     "week": "2026-W49",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -139635,6 +139635,1308 @@
     ],
     "first_seen": "2026-12-06T22:13:51",
     "week": "2026-W49",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmRPSzdvbzZuaTE4bl9reVFwbUVDNnNxOFMySmJLQ0x1QUtvZzliV0Vxalp3WTgyaHRiZkRla3FSZjBlUFJfZTJSWjNaZzkyRFRHaFFQYS01Zk5JM085OUM1Y2ZWN0xET3NlRlVBdHRyLWMxYldVNkhwZ0VzeGpHZVNLN3NMejRuX0tlMzZjQ1RHOGdESXpPSkE0cEdSNjh6MmktR1ZLUExVQ0xGYWt0bg?oc=5",
+    "title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+    "source": "SiliconANGLE",
+    "published": "Tue, 08 Dec 2026 01:42:00 GMT",
+    "topic": "Physical AI",
+    "category": "funding",
+    "one_line": "AMD acquires Robotec.ai, a robot testing startup, to deepen its push into physical AI and expand its footprint beyond chips.",
+    "companies": [
+      "AMD",
+      "Robotec.ai"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics",
+      "testing",
+      "acquisition"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWlqVlY3VF9tMnlUMTg1YkZvekF4MDNkZk9NcXpJLThmM3VxM3VHTVgyMEdmWHBkamZnQ3RiMVB0c3FuRGVnMmR2S3FLTlN4eVY3dC1vLXBBSWxwWF9WSFpyUlNRalgtWXVEWVh1cl9YNDBmU2FlM0JMLVBBa0xCQnRKLXBPRUZURUotTDhpMUJOcmt4aW5MOUg1OWRwNWJudFZxcGt3?oc=5",
+    "title": "How California’s robot-building boom depends on China for parts",
+    "source": "Los Angeles Times",
+    "published": "Mon, 07 Dec 2026 23:49:00 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "California's robot makers rely on Chinese suppliers for critical components, exposing the domestic robotics industry to geopolitical and supply-chain vulnerabilities.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "supply chain",
+      "manufacturing",
+      "robotics",
+      "geopolitics"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWV5M3h1eDJ3bnBzRDJjQ3VDeWExekpiQW5oZjRIWG92bEwxV21TZDJ0RUdXaTd4TklTU3Z1M3VnNTRham5ndS1rYlN1ZC1mS3AxVUE0Ylg2czV0LV96Y3l0eUJvVlhXc1U1dGI4Nk1jNS1RUFNNNzREcldaUU5HbGd5Zlh0VERSaXBrODRoQ0MtVTdZZE1jcF82aHFtUEQtWFpWYllSekllTFFuV0JF?oc=5",
+    "title": "Ex-NASA robotics chief: Keep safety-critical physical AI on the robot, not the network",
+    "source": "Fierce Network",
+    "published": "Mon, 07 Dec 2026 22:20:25 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "A former NASA robotics leader argues for edge computing in safety-critical robots, citing network latency and reliability risks.",
+    "companies": [],
+    "people": [
+      "Ex-NASA robotics chief"
+    ],
+    "themes": [
+      "physical AI",
+      "edge computing",
+      "safety-critical systems",
+      "robotics"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQczhUa1FJRkJNLW9vX0FkendmdVE5MWtsOEZnaVFWUWtZTDUydnFndmlyLVJoYUhLTnNwU2p3RkRla3J6ejFIVzZ3QjVfLWVzV0kwWFB3ZTE5OW9Ua3A3d0RMWVVHczdVOWhXYUFURzlhVGpZZjR5VGM2VkJHWm5JUEVsbHppQmI0V3doV1JuMVE3UGNEYzFsd0JMU2JrU0lfa2dDams5alRpWXZnWlNzbWdzMWg0RDdKa0tLLTBMNnRRakpGS1M1V0QwY2ljaU5fQ0xCS05WZ3ZBS0N4N2pUVHA1Z01uQVJZ?oc=5",
+    "title": "China Unveils Dasheng Humanoid Robot Soldier and Robot Wolves at Zhuhai Airshow: how 6 outlets framed it",
+    "source": "NewsCord",
+    "published": "Mon, 07 Dec 2026 17:23:54 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "China displayed the Dasheng humanoid robot and robot wolves at the Zhuhai Airshow, marking a public debut of military-oriented physical AI systems.",
+    "companies": [
+      "Dasheng"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "military robotics",
+      "quadruped robots"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DejBPXzBaem9fYWJneHhHTXZFNXY2WWtva3k1MjZsXzRSWXY0cmhWdGFscnNMY0tENXVUZmVjLTNiRm0tT00yc0t1Vi1RUXBVd25xdENoeTB6UUpITmd5SWJqbWc0MVZKWnZpSTJ5NFd0c3owX2cxTTRyNjZJZ2s?oc=5",
+    "title": "Humanoid Robot Shipments Pass 16,000 as Service Deployments Lead Growth",
+    "source": "Unite.AI",
+    "published": "Mon, 07 Dec 2026 16:44:42 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "Global humanoid robot shipments have crossed 16,000 units, with service deployments now driving growth beyond manufacturing.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "service robotics",
+      "deployment"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb3Nyd2x6aG9vT2I5U1N3QnJ5OWVyZzhVN2YtZmdsRkw5U1lYUU1JbjBYZl93c3BTRElTbktsWC1ZZFU3Z3lTV3k1S0JpM1RtRXI3UXJNV1Jka29FRFBrVUQ1VDNkVHlYdlVSVDFaSnZQT2JGSDBEaUl4MS1QRFYzX29NQ3pKSEllTW50aUotOExNOTc4RlNTZWNBeFkwLURMMW5pQ1Q1Y2VyRFZyU2pqbE9xSXlPSFhPUS1tMlRrRnI1elJ5LW5DSkdtT1ZTMG9XdXc?oc=5",
+    "title": "Citi favours China machine vision, robotics stocks as physical AI gains traction",
+    "source": "Investing.com",
+    "published": "Tue, 08 Dec 2026 01:42:28 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Citi analysts recommend Chinese machine vision and robotics stocks as physical AI adoption accelerates.",
+    "companies": [
+      "Citi"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "machine vision",
+      "robotics",
+      "China"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR0N0Ym5BdC14Z1YwYjhjYUtjX1owWVBUcFUzWUVyMlNiOVZYeDlwZ3Fqa29yVXFOenFoUG82cS1ZWUpFUGRkS0VYcHNSRFU4aXBiX2lWa3dOYjRaR3BCRlkySGxCaVZDcFNZTjk0ZE1Nemdkd2I2ZmxSN0RPU2o2aGRWUFo4THF6eDF3?oc=5",
+    "title": "XPeng's CEO Says the IRON Humanoid Robot Will Cost Over $45,000 USD",
+    "source": "Hypebeast",
+    "published": "Mon, 07 Dec 2026 08:19:18 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "XPeng CEO He Xiaopeng says the company's IRON humanoid robot will retail for over $45,000, pricing it well above current consumer robotics offerings.",
+    "companies": [
+      "XPeng"
+    ],
+    "people": [
+      "He Xiaopeng"
+    ],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics pricing"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMk1QQlRjcjh3bXdpRGdRUkdaUENvY3FvUEhxVG1uREhmejBXN3J1eTZfZm9OXzJqMTRHbGVmY2lOWldBXzVxRVkwcFZ1dDBvMTFqQkM2ajZ0blo0aE9wWjUyNWN6UmZXX3pUU3F4c0VLNDU2UzdqdTNLQWtwSlpkTXNlckdaaFZuX2lqM3NYUFltbzRaa1BXS3lTeVBjZE94ZjdLMmhFWkduWUxTbElLWVh0SdIBswFBVV95cUxNWjJJYk9DS0pvdGdaVnFfN1lPUXFQVUdhYTV5OHJpOG1JVzlLU05YcXZEMkFzQVM4Q3ZJSm9wVHdJVUV5VHRfdFpnSEVBcVJKUGVMYVlyam5fc0J5MERmejhfOXdqRzlOQkxLUVk1SWxNOTFqUmRMNmdkUTRsSlBaeV8tR0hBQ3NaUTB5MFBvMDI4aEV1d0RySjJQaEJJbkp2NVFjbDRDandNYTd5UlpwVEF0RQ?oc=5",
+    "title": "The US has a kill switch for Chinese robots. Is it a self-destruct button?",
+    "source": "South China Morning Post",
+    "published": "Tue, 08 Dec 2026 01:00:08 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "The U.S. government's regulatory leverage over Chinese robotics imports raises questions about enforcement mechanisms and unintended consequences.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics",
+      "geopolitics",
+      "regulation"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YNmNzOXhOQ3FleDJPZVVDTHA0ZXFMS3JDUWUwYTRTUWMxV0h1Z25VRWs0bDE5Qk14LXQ1WGVZd3JvTzBPZGRqUEFleGdPMmIwbTZ3TGdxRVRob0tzZTVOUEQ1a1VSSHlTQmRZa1hJeDJRZ0VhNVE?oc=5",
+    "title": "South Korea's Big Wave Robotics Hits Daily Limit Up on Samsung Heavy Industries Humanoid Supply Deal",
+    "source": "BigGo Finance",
+    "published": "Tue, 08 Dec 2026 01:06:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Big Wave Robotics surged to its daily trading limit after securing a humanoid robot supply deal with Samsung Heavy Industries.",
+    "companies": [
+      "Big Wave Robotics",
+      "Samsung Heavy Industries"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01eG5DYWhabUdDazNNMXM2dzY5YUsxR2NUYWpRZlRHS2dFM1FpaVlqNFEtbFVYSk1ma2Vkb05wdTJKaE5LaGtyS21qVFdCTHN0SzFfZDNGc2xNQ1NLTWpOQWdmREI2UEpjR2VCR9IBbEFVX3lxTE5GS2tDYWoxVVhIUTI0U1dWc0RiYlFxX0JsdmpsbWdOWEhnMlZHMDMtYWZ2RXY0UXdfSDI2OHFURzFHNnVTS3JLeVFRMXdOMGdSZVhQanJhRmdBRkRCMUdwajhLRjdLcUh3Sk9HMQ?oc=5",
+    "title": "Waymo Robotaxis Involved in Two Separate California Highway Incidents",
+    "source": "Sacramento Bee",
+    "published": "Mon, 07 Dec 2026 22:30:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Within days of each other, Waymo vehicles were involved in two incidents on Sacramento-area roads: one crashed on a freeway just weeks after the DMV tightened restrictions on the company's operations, and another was struck in a hit-and-run on the Yolo Causeway that left its safety driver injured, according to the CHP. The back-to-back incidents add fresh scrutiny to Waymo's driving record in the region.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "regulation",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01eG5DYWhabUdDazNNMXM2dzY5YUsxR2NUYWpRZlRHS2dFM1FpaVlqNFEtbFVYSk1ma2Vkb05wdTJKaE5LaGtyS21qVFdCTHN0SzFfZDNGc2xNQ1NLTWpOQWdmREI2UEpjR2VCR9IBbEFVX3lxTE5GS2tDYWoxVVhIUTI0U1dWc0RiYlFxX0JsdmpsbWdOWEhnMlZHMDMtYWZ2RXY0UXdfSDI2OHFURzFHNnVTS3JLeVFRMXdOMGdSZVhQanJhRmdBRkRCMUdwajhLRjdLcUh3Sk9HMQ?oc=5",
+        "title": "Waymo Robotaxis Involved in Two Separate California Highway Incidents",
+        "source": "Sacramento Bee"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSjZ0dE5FcG90S2tVSDRWUmc4SS01QWNfZ2pldjdhdEQ0cG0wV05NNG9KZEl0ckdwU3RuRjh6WjNxZFphcGtYWHhBMnlqS0lEb0w1TmVnTUhRYXhJTjFEbkhqMXAyeUJFazQ2SG1iTS1odF9kcmdyWlBRdGRaZjRESThmZzRSM2lGREE?oc=5",
+        "title": "Waymo vehicle struck in hit-and-run on Yolo Causeway, CHP says. Driver injured",
+        "source": "Yahoo"
+      }
+    ],
+    "body": "<p>Two Waymo vehicles were involved in separate incidents on Sacramento-area roadways within days of each other this month, according to the California Highway Patrol and local reports. In the first, a Waymo autonomous vehicle crashed on a freeway in the Sacramento region, just weeks after the California Department of Motor Vehicles imposed new restrictions on the company's operations there. In the second, a Waymo vehicle with a human safety driver behind the wheel was struck by a hit-and-run driver on the Yolo Causeway, the elevated stretch of highway that carries traffic across the wetlands between Sacramento and Davis. The safety driver was injured, CHP said.</p>\n\n<p>Neither incident has been fully explained in public filings, and it remains unclear, based on available reporting, whether the freeway crash was caused by the Waymo vehicle's software or by another driver. The causeway collision, by CHP's account, was the fault of a driver who fled the scene — not the robotaxi. But sequence matters in a story like this one, and the optics are not kind: two crashes, days apart, on the same stretch of Northern California highway system, arriving just after regulators had already decided Waymo needed tighter oversight.</p>\n\n<p>That regulatory context is the real story here. The DMV's decision to restrict Waymo's Sacramento-area operations suggests the agency already had concerns before either crash occurred — concerns serious enough to act on. Autonomous vehicle companies operate under a patchwork of state permits that can be narrowed or revoked, and California's DMV has shown in the past that it will use that leverage, most notably when it suspended Cruise's driverless permit in 2023 after a pedestrian-dragging incident in San Francisco. Waymo has largely avoided that fate, building a reputation as the industry's most cautious operator. Two incidents in quick succession, even if neither turns out to be Waymo's fault, complicate that reputation at a moment when the company is trying to expand beyond its stronghold markets of San Francisco, Phoenix, and Los Angeles into new cities and highway corridors.</p>\n\n<p>For the robotaxi industry more broadly, the episodes are a reminder of how fragile public and regulatory trust remains. Waymo has leaned on a safety record it says outperforms human drivers on a per-mile basis, an argument it needs regulators and the public to accept if it wants to keep adding highway miles, new metro areas, and eventually a larger fleet. But trust built on statistics can erode quickly on the strength of a single viral video or local news item, regardless of fault. A safety driver hurt by someone else's hit-and-run doesn't indict the self-driving system, but it does feed a narrative, increasingly common in Sacramento, Phoenix, and San Francisco alike, that these vehicles are still somehow out of place on public roads. Whether that narrative hardens into further regulatory restriction, or fades as isolated incidents, will shape how fast the entire autonomous vehicle industry is allowed to scale in the years ahead.</p>",
+    "slug": "waymo-robotaxis-involved-in-two-separate-california-highway--7ca6c4"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbjA0d25KSUlPY2NvOEhuSTBvY1dYTFJ4ZXU5c1R5R1dqc3Job1hDRzJta1Q5enltZlVSUlpEOUNMaWJVNzlKeTBXMVQwVnV4a1liRnhESXpVbGxzSTBCdnZtVWVZYXp2WkZOaUFGd1hSWXdrV29uSW4xZEpJT0NFc3ZvRlpDcXBRYnhB?oc=5",
+    "title": "Nearly 30 self-driving Waymo vehicles line up outside NW Miami-Dade home; homeowner seeks answers",
+    "source": "WSVN",
+    "published": "Mon, 07 Dec 2026 18:10:24 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's autonomous vehicles clogged a Miami residential street after a navigation error sent dozens of the robotaxis to the same address.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1c2TFFwM0EwYWFKMHBCNkJYbXlCM24wbmxBSmJjeEtRY1lTWVA1bDQ5UUZGaENsRDFpdWJOWWxqNUpWLW5TNHJQUFY4TGdCSkhZQmZQNE8xRnM1X0JsZTEzM25UMWJJa3dVb0lCSmZDZjV1V09Yb2FqdGxxdmN5ZjRUYnZHMXJ3Yi1BbkJCYw?oc=5",
+    "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
+    "source": "WSJ",
+    "published": "Mon, 07 Dec 2026 01:00:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's robotaxi expansion has begun to stall, raising questions about the pace of autonomous vehicle deployment.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdXBzUHRsSnQ1MzFXdmF6RXVHeGxLamtmc2xtckEyMlFtNlhUV1VFUTZ3R3JKZE5TOUkwOXMtNU9xYzJWWVBsQXcyWnhIMy1MaHR2ZF9ya19xRFlQLUZTRFJoVVZYcTJqWmRPU191MUcwWXBLWnpfSHd3cnJkcG5QLWFQLUc1ZWRldklKU1hZWm5fZGV6ZEQ5bjlfdFZCakZTSHlpT25Sc25qZUpsNTI4MnVRNFdmT0VEQThWQ1RTN09Pa0hzd3c?oc=5",
+    "title": "Waymo's Driverless Cars Keep Clustering Mysteriously on Residential Streets",
+    "source": "CBS News",
+    "published": "Mon, 07 Dec 2026 23:56:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo vehicles have been puzzling residents by congregating in unexpected spots: dozens lined up on a northwest Miami-Dade street in what looked like a software glitch, stranding passengers and baffling neighbors, while in Warren, Michigan, locals are asking why the cars keep parking on their block. Neither city nor Waymo has fully explained the behavior.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "incident",
+      "neighborhood impact"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdXBzUHRsSnQ1MzFXdmF6RXVHeGxLamtmc2xtckEyMlFtNlhUV1VFUTZ3R3JKZE5TOUkwOXMtNU9xYzJWWVBsQXcyWnhIMy1MaHR2ZF9ya19xRFlQLUZTRFJoVVZYcTJqWmRPU191MUcwWXBLWnpfSHd3cnJkcG5QLWFQLUc1ZWRldklKU1hZWm5fZGV6ZEQ5bjlfdFZCakZTSHlpT25Sc25qZUpsNTI4MnVRNFdmT0VEQThWQ1RTN09Pa0hzd3c?oc=5",
+        "title": "Waymo's Driverless Cars Keep Clustering Mysteriously on Residential Streets",
+        "source": "CBS News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFBNQ2VOTkRsUGhsWkNHaFhYbnFubE1heFNCZ2s4UkNCN2djSDgyWTBkM0VQNTlTTnJCMEtZWnhxZXdmX3dTR1dwT012ZEk5WWJrUHRTdi1Db0ZtVGhsX0VhbXFiRFJmSWJqSm9sTl9CUUVJUGdXTFVKWVlJQTItZkxUSHVSd1Y3UVY0cjNHM0RZVjFfRkdTNlVIU2RUWXZya2oxV0hNamlEMWZQcThCMWZpS1BPaEd4SjZnbkVEbFYzUQ?oc=5",
+        "title": "Waymo vehicles keep parking on this Warren street, and some neighbors want to know why they're there",
+        "source": "WXYZ Channel 7"
+      }
+    ],
+    "body": "<p>In the past two weeks, Waymo's driverless cars have developed an odd habit of gathering in places they weren't invited. On a residential street in northwest Miami-Dade, dozens of the company's white Jaguar I-Paces lined up nose to tail, idling in what residents and local reporters described as an apparent software glitch, leaving passengers stuck inside and neighbors stepping around them on the sidewalk. Nine hundred miles north, in Warren, Michigan, a different kind of clustering has been unfolding more quietly: Waymo vehicles keep returning to park on the same residential block, with no passengers and no obvious reason, prompting residents to start asking the local news station, and presumably Waymo, what exactly their street has become.</p>\n\n<p>Neither Waymo nor the cities involved have offered a full explanation for either phenomenon. CBS News, which first reported the Miami gridlock, described it as looking like a glitch rather than a deliberate maneuver. In Warren, WXYZ's reporting suggests something more like a routine the cars have fallen into, though why this particular stretch of pavement has become a magnet for autonomous idling remains unclear.</p>\n\n<p>The mystery matters more than its mildly comic surface suggests. Waymo has spent the better part of a decade trying to convince regulators, insurers, and skeptical pedestrians that its vehicles are not just safe in the abstract — fewer crashes than human drivers, per the company's own safety data — but predictable in the way that matters most to the people who share streets with them: you can guess what they'll do next. A car that gridlocks a block in Miami or loiters without explanation in a Michigan suburb undercuts that pitch in a way no statistic can fix, because it reads as a system behaving strangely in public, with no human driver to shrug and explain.</p>\n\n<p>These are not safety failures in the way a crash is a safety failure. Nobody was hurt in Miami; nothing in Warren suggests danger. But the incidents land at an awkward moment for the robotaxi industry, which is trying to expand beyond its strongholds in Phoenix and San Francisco into cities with less tolerance for experimentation and less appetite for giving autonomous vehicle companies the benefit of the doubt. Every unexplained clustering becomes a local news segment, and every local news segment becomes ammunition for city councils weighing whether to welcome the next fleet or table the permit.</p>\n\n<p>For residents of these two streets, the inconvenience is mundane — a stranded passenger, a parking spot taken by a car going nowhere — but the pattern is the story. Autonomous vehicles are sold on the promise of software that has reasons for everything it does. When the reasons aren't forthcoming, even from the company that wrote the code, the public is left to do what it has always done with machines it doesn't understand: watch, wonder, and wait for someone to explain the joke.</p>",
+    "slug": "waymo-s-driverless-cars-keep-clustering-mysteriously-on-resi-1d9f9a"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLThRTDJZTzFNYndkM3RLeFF3akNmbHc0Q25kX0g0Q0FrTG1IY3Azd2gyeUt0ekJ0RzlIYXRmZXhRYTI1dGRTVWR3NEY2SHFrR1JNZWZJdzFYWUg0QzhSRkJIM1o0SGI4czhLQm9sVk5RektmcHpYSXJld1g5Z1o3QkNZczhjRzBpTVVsWXlBa0kwVm9lLVNLR2RPRDNQVjRtZnhXcVpfZjVZYXhjTkw4YS1aeHEwMjA?oc=5",
+    "title": "Colorado lawmakers push for new safety rules for Waymo robotaxis, driverless cars",
+    "source": "Sentinel Colorado",
+    "published": "Mon, 07 Dec 2026 21:13:35 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Colorado legislators are drafting new safety regulations for autonomous vehicles, specifically citing Waymo's robotaxis as a catalyst.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "regulatory",
+      "safety",
+      "robotaxis"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbHpHM0NkR2JScWJnSlRfS0lBU2lPYXNpRk9LdXZ1SjV1VWg0dEtnQUNlSjFMYXQ0NDgzWEFzUTZ1TlRnZ0w4a1V5UjJiM01YbHdsdGxCNE84ZUZ6RE10UjBTRVpxMFRJSDlqOWU1QVJWN29ZdFo4OGVxWW9aZy1GNlQyejQ4SFNLQjltT1h0UUxnNFJlQUNqaHM4REw5QdIBowFBVV95cUxPZGo5d2tEMDVpOEdsMkp0OUZoZ2JaNkM4VVVveU1sd2lkUWYyTXljclZwNXF6ZFlIX0JpYTJodHo5Smo2dTU1aU5IZ1FfckdTN25PQkxJV0FDQW83TEJ1SzU3Wlptb2VyR3NZcHNqUGdYVHFJZUYxWHJsakhETXBIcmFacFZ5NkwybUJTNmRfTm53eWFkRHp4dE03VlBYTFFzUThn?oc=5",
+    "title": "Waymo robotaxi involved in Woodland hit-and-run crash",
+    "source": "FOX40",
+    "published": "Tue, 08 Dec 2026 03:43:39 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Waymo robotaxi was struck and left at the scene in Woodland, California, raising questions about autonomous vehicle vulnerability to hit-and-run incidents.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "incident"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEdERXVtZXB1b1RIclZvUzZENWtpNDRtRWtZYWtZQVJNVVEtQ04yNFhCeUJUaEhIajQ3NThIM0VVamllR3hTdnQ2WkpEUWl3eE1GT2RkU3VhSmE4OVVMN00yY1E5a3JtR3B2WTlaUkUzekZuSW84RVY0bHZLM1BZeTdKMXpuSldpU0tvWFFFMzY?oc=5",
+    "title": "Inside Motional’s road to driverless robotaxis with Uber",
+    "source": "The Robot Report",
+    "published": "Mon, 07 Dec 2026 19:01:55 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Motional outlines its partnership with Uber to deploy driverless robotaxis, offering a behind-the-scenes look at the operational and technical challenges ahead.",
+    "companies": [
+      "Motional",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxis",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbHBrYVhrZF8yUC1pYlczZEdkVmZ5MVc3Q3NTSVN1NjFSZlZZNUtSV1hUNjVPUnJ0VWx3bFVtaFZpbzdlY01OZGlkdkc5XzNqcFNVS1lwUkpNSXZmWjJqOFdweGpCN1BuUVBHeE9NbGlGRnRwbG1jNno0RVVTb1dtRnFtT28yVjhmMG1FWk9Nekh3MXI0OWxQbHpRUlRsWFpIVTRJbDQxMGh4eldIV2toa1BSR3FoYm95cENHX0ZzNFZmRkh4YXl5NGt2RWtfd1HSAdcBQVVfeXFMTkhDcGNYWVVfUFdDLVpxX0FtcGRWRXgzYWE3M19qUnVXODZFSGhNcWdJTWFMVWk5azYxY3FSTmo2TU1DUUtiWXZ3dTA0Rm9UcUJfNEt3QnpzZUhwaDJ4OHVnTGNRMUVWbUFPdFQ2bkR2aldFOUVNVVp1Z0QyNEtDYXNYZEk3WWk0MWhFNUNlaE9KcXo1a0Z2a1VVRXh2OEZJUmhmVE1RbGxfcE9FQTIwTG9vTXhwbEZrSTNsbWhnVUd3WTVNRUwzbjlxdDM3dnFXX1plTkJNenc?oc=5",
+    "title": "A parade of driverless cars took over their street. Neighbors say they couldn't leave",
+    "source": "NBC 6 South Florida",
+    "published": "Tue, 08 Dec 2026 00:47:29 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Driverless vehicles congested a residential street in South Florida, trapping neighbors in their homes.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "urban deployment"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWjJJQ09qeDlrbXpyNWwtYVk3bkZaU0FMaldPbDgxRzBRVlZsLWw2QUR4MGUzSVNBeFZKd1lLMUh2dXRzTnY0dmtHR3luLVNRMk1GaGdlTUE1U1B4N1pnWHNIZHlYVW1nQ25UY29mY0xjd0ZDVlA4RGJENU1tdU1QTVdDeXlEN1l0VFFpMEFtUXRRdFI4aVI2Y0RkQVlpTkxzMUZ5RFZXZnJzaWg4d1MtRTN6aU1sX09pRWFCREt5dmYtUERpTF9PbHdvR0ZzbDhXa0oweGNVQWwwamNs?oc=5",
+    "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+    "source": "Reuters",
+    "published": "Mon, 07 Dec 2026 06:17:09 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Reuters surveys the geopolitical landscape as American and Chinese autonomous-vehicle companies consolidate global dominance, leaving smaller nations scrambling for a foothold.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "geopolitics",
+      "market consolidation"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOamNsZjVNeVVkVFJ4Q1EtekxnLTBZTE5XQ3NwNWVYZWVSZ1FBVU82Wm50VXI3QmctVDhKZEhLUndnanBhdnZUNFRJeFN6NFpWVHpFOHZoRGkxaHE4ekFXeWdqT0tIZm1LWk1ZV2kzQndnRER5ZjhWSmEyZTYweHh6Q25CTkxBR1JXdGY5MDh1Q3RqMngwRkxpMw?oc=5",
+    "title": "Amazon-Owned Zoox Expands Robotaxi Service Across San Francisco",
+    "source": "SFist",
+    "published": "Mon, 07 Dec 2026 19:04:07 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Zoox, Amazon's autonomous vehicle subsidiary, is expanding its robotaxi service to new neighborhoods across San Francisco.",
+    "companies": [
+      "Zoox",
+      "Amazon"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFBNQ2VOTkRsUGhsWkNHaFhYbnFubE1heFNCZ2s4UkNCN2djSDgyWTBkM0VQNTlTTnJCMEtZWnhxZXdmX3dTR1dwT012ZEk5WWJrUHRTdi1Db0ZtVGhsX0VhbXFiRFJmSWJqSm9sTl9CUUVJUGdXTFVKWVlJQTItZkxUSHVSd1Y3UVY0cjNHM0RZVjFfRkdTNlVIU2RUWXZya2oxV0hNamlEMWZQcThCMWZpS1BPaEd4SjZnbkVEbFYzUQ?oc=5",
+    "title": "Waymo vehicles keep parking on this Warren street, and some neighbors want to know why they're there",
+    "source": "WXYZ Channel 7",
+    "published": "Mon, 07 Dec 2026 18:34:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's autonomous vehicles are accumulating on a Warren street, drawing local scrutiny about their purpose and parking patterns.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "neighborhood impact"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkxNZlQwaHRLV2dyYmJ4TGJlUGQ0bDNLZHo1Sl9ka1FHY183SWtZVzNZRHMwVHJqN3paUUZRbDNfaG8zV0NvS0t3bURLZEVOTGljQnRTMTVqNnpEUi01NkVuNGtkNTdESS1xbGlqUG5VelJnbC0ydHhfZ2hWZHBGRFdmYVpPaWV5ZFd2S0JxcGdVXzRKdFJDR0ZVMVlxaVBXZmxJVXphVQ?oc=5",
+    "title": "Tesla Robotaxi Expands in Miami Even as Wrong-Way Turn Snarls Traffic",
+    "source": "Electric Vehicles",
+    "published": "Mon, 07 Dec 2026 19:53:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla pushed its Robotaxi service deeper into South Florida this week, more than doubling its coverage area and crossing the causeway into Miami Beach. The expansion came the same day a video surfaced of one of its robotaxis making an illegal wrong-way turn that backed up traffic, a reminder that Tesla's driverless ambitions are outpacing its driving manners.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "geographic expansion",
+      "safety",
+      "autonomous driving"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkxNZlQwaHRLV2dyYmJ4TGJlUGQ0bDNLZHo1Sl9ka1FHY183SWtZVzNZRHMwVHJqN3paUUZRbDNfaG8zV0NvS0t3bURLZEVOTGljQnRTMTVqNnpEUi01NkVuNGtkNTdESS1xbGlqUG5VelJnbC0ydHhfZ2hWZHBGRFdmYVpPaWV5ZFd2S0JxcGdVXzRKdFJDR0ZVMVlxaVBXZmxJVXphVQ?oc=5",
+        "title": "Tesla Robotaxi Expands in Miami Even as Wrong-Way Turn Snarls Traffic",
+        "source": "Electric Vehicles"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOTlXQTExZ2YySktaSjlFOUVHcmJVS2EzbVBsZmIzeGU3Q2dnTUxSOUZyWUNaSU16V3dMSUo2YlpjR2Z3SDNIRzBYLVUtRTlDWlBGSWNSb3AzSlNMSy1mS0VSNjBZbE5MZjktckZWOTFJWnpLMTRPWFJqODBlZTdGVHpBc1FOdzRxTHd4V0dKMjNNSnlnNFJvdVpIRVVOQlo0aXBDUldWZHBtWmdzdC1OUHRnYnF1TzVuWlVDZlZhZy1rUVdfemx0czJRWmJ5c2FHa1RoTG04TF9JWmc?oc=5",
+        "title": "Watch Tesla Robotaxi cause traffic jam with wrong-way turn",
+        "source": "USA Today"
+      }
+    ],
+    "body": "<p>Tesla this week more than doubled the footprint of its Robotaxi service in South Florida, pushing east across Biscayne Bay and onto the streets of Miami Beach for the first time. The expansion, confirmed in the company's app coverage maps, extends the service well beyond its original Miami launch zone, giving riders access to a stretch of barrier-island traffic, tourists, and causeway merges that is a different animal entirely from the grid streets the cars had been running on.</p>\n\n<p>The timing was awkward. On the same day Tesla was crowing about its broadened Miami footprint, a video began circulating showing one of its Robotaxis making an illegal wrong-way turn, nosing into oncoming traffic and triggering a backup of honking cars behind it. The clip, first reported by USA Today, offered a blunt counterpoint to the expansion news: a fleet growing faster than its judgment.</p>\n\n<p>Neither episode is catastrophic on its own. Nobody was hurt in the wrong-way incident, and Tesla has weathered driving-footage controversies before without pulling vehicles from the road. But the juxtaposition is the story. Tesla's entire pitch for Robotaxi — unlike Waymo's, which leans on lidar, extensive mapping, and a famously cautious, incremental city-by-city rollout — is that camera-based, Autopilot-derived software can scale quickly and cheaply. Expanding into Miami Beach before year's end, so soon after launching in Austin and Miami proper, is Tesla showing its hand: speed first, caution second.</p>\n\n<p>That matters because robotaxis live or die on public trust, and trust is a slow-accumulating asset that one bad video can dent overnight. Regulators in Florida, Texas, and California are all watching how these systems behave in the unglamorous moments — a confusing intersection, a construction detour, a tourist jaywalking off South Beach — rather than in the smooth highway miles companies like to showcase. A wrong-way turn is exactly the kind of error that invites a second look from the National Highway Traffic Safety Administration, which has already opened inquiries into Tesla's driver-assistance systems multiple times.</p>\n\n<p>For the robotaxi industry more broadly, the episode underscores a widening split in strategy. Waymo has spent years restricting itself to meticulously geofenced zones before expanding. Tesla, by contrast, is treating expansion itself as a kind of proof of concept, betting that broader deployment and more miles driven will generate the real-world data needed to fix edge cases like Miami Beach's merges. Investors seem willing to extend Elon Musk that patience for now. But for the Miami Beach driver stuck behind a confused Tesla facing the wrong way on a one-way street, the argument that software will get better eventually is cold comfort in the moment — and a reminder that the industry's boldest growth plans still run through very ordinary, very human traffic.</p>",
+    "slug": "tesla-robotaxi-expands-in-miami-even-as-wrong-way-turn-snarl-459eb0"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdlhvU0U4ZEFubXRrYlB3dlJ2NE1aaGVKR2FVaTRRM3lra2dZOEc5MWZZWWZiM0U3VTFPc3dPRUR0aG5HQW8tNnVCNzhhVFJMX1VzdmpySXBBNnVOOUZBZkpfSE1lV0x1N1ZKSVNfLVB4eDZzUi05REQxTWI2OTRqRGd5eTlkeENldUticjRCdmtNSWJaZ1ZjeQ?oc=5",
+    "title": "Tesla to Launch Robotaxi in Las Vegas and Arizona Soon",
+    "source": "Not a Tesla App",
+    "published": "Mon, 07 Dec 2026 19:56:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla is preparing to deploy its robotaxi service in Las Vegas and Arizona, expanding beyond its limited San Francisco operations.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGFfZTNBaGVaZzdzZ3BGa000Mi0yYTFtc2ZBSUVGZ01yblBVQ2I0SXh4bFh3cDlQX0JLbnNpcTA0eHBsNlB2ZF9ZMlNjLXY1RS1fYWxhMWRsR1MyLS1Fb0RZRExyTVdONGk2RnQ5anV6S2k5RWxTT0xvUldIQXJPM3Y2QkdqcmFnbTlZb1ZFNnI0RGFrWVdZYzlyamN5dWdwZU8tcDhBRzRlSWVJbF9teXVQRmRTSXIwcUE?oc=5",
+    "title": "Cracks Appear in Waymo's Growth Story",
+    "source": "TIKR.com",
+    "published": "Mon, 07 Dec 2026 23:39:06 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Waymo's robotaxi expansion is showing signs of losing momentum, the Wall Street Journal reports, just as veteran venture capitalist Steve Jurvetson warns that the company's costly, sensor-heavy hardware approach is becoming \"an albatross\" as rivals' systems get cheaper. Together the reports suggest Alphabet's self-driving unit may be facing both operational and competitive headwinds.",
+    "companies": [
+      "Waymo",
+      "Alphabet"
+    ],
+    "people": [
+      "Steve Jurvetson"
+    ],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "sensor technology",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGFfZTNBaGVaZzdzZ3BGa000Mi0yYTFtc2ZBSUVGZ01yblBVQ2I0SXh4bFh3cDlQX0JLbnNpcTA0eHBsNlB2ZF9ZMlNjLXY1RS1fYWxhMWRsR1MyLS1Fb0RZRExyTVdONGk2RnQ5anV6S2k5RWxTT0xvUldIQXJPM3Y2QkdqcmFnbTlZb1ZFNnI0RGFrWVdZYzlyamN5dWdwZU8tcDhBRzRlSWVJbF9teXVQRmRTSXIwcUE?oc=5",
+        "title": "Cracks Appear in Waymo's Growth Story",
+        "source": "TIKR.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1c2TFFwM0EwYWFKMHBCNkJYbXlCM24wbmxBSmJjeEtRY1lTWVA1bDQ5UUZGaENsRDFpdWJOWWxqNUpWLW5TNHJQUFY4TGdCSkhZQmZQNE8xRnM1X0JsZTEzM25UMWJJa3dVb0lCSmZDZjV1V09Yb2FqdGxxdmN5ZjRUYnZHMXJ3Yi1BbkJCYw?oc=5",
+        "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
+        "source": "WSJ"
+      }
+    ],
+    "body": "<p>Waymo's robotaxi expansion, long treated as the industry's pacesetter, is showing signs of strain. The Wall Street Journal reported this week that the Alphabet subsidiary's rollout of driverless rides has begun to stall, a notable shift for a company that has spent the past two years expanding briskly through Phoenix, San Francisco, Los Angeles and Austin. The report doesn't pin the slowdown on a single cause, but it arrives alongside a pointed critique from Steve Jurvetson, the veteran venture capitalist and early investor in autonomous-vehicle technology, who told TIKR.com that Waymo's elaborate sensor suite — the roof-mounted array of lidar, radar and cameras that has defined its cars since the Google self-driving project's earliest days — is turning into \"an albatross\" as rivals find cheaper ways to get cars to drive themselves.</p>\n\n<p>The two threads, operational and technological, point in the same uncomfortable direction. Waymo built its lead on the premise that redundancy and precision were worth the cost: better to over-sense the road than risk a fatal blind spot. That logic underwrote years of expensive engineering and slow, methodical city-by-city rollouts, each requiring painstaking mapping before a single paying rider climbed in. It was a strategy built for safety and defensibility, not speed. Now, with competitors — most notably Tesla, which bets on camera-only systems, and a cluster of Chinese autonomous-vehicle makers — pushing toward similar capability at a fraction of the hardware cost, Jurvetson's warning lands as more than a contrarian jab. If sensors that once cost tens of thousands of dollars per vehicle become table stakes at a tenth the price, Waymo's engineering moat starts to look like a toll booth on a road everyone else can bypass.</p>\n\n<p>For the robotaxi industry, the stakes are less about one company's roadmap than about whether the entire category can scale into something resembling a real transportation business rather than a perpetual demonstration project. Waymo has been the industry's proof of concept — the entity regulators, city planners and skeptical commuters pointed to when asked whether driverless cars actually worked. A visible stall in its expansion, paired with doubts about its cost structure, could slow the broader march of autonomous vehicles into American daily life, from how cities plan curb space to how delivery and ride-hailing economics evolve.</p>\n\n<p>It also matters to Alphabet's own balance sheet. Waymo has operated for years as a capital-intensive bet, subsidized by a parent company patient enough to absorb losses while the technology matured. If cheaper, lidar-light rivals can match Waymo's safety record using less exotic hardware, the calculus for continued investment changes — not because the cars stop working, but because the economics around them do. The company that proved driverless cars were possible may now have to prove they can also be cheap.</p>",
+    "slug": "cracks-appear-in-waymo-s-growth-story-d535a8"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOTlXQTExZ2YySktaSjlFOUVHcmJVS2EzbVBsZmIzeGU3Q2dnTUxSOUZyWUNaSU16V3dMSUo2YlpjR2Z3SDNIRzBYLVUtRTlDWlBGSWNSb3AzSlNMSy1mS0VSNjBZbE5MZjktckZWOTFJWnpLMTRPWFJqODBlZTdGVHpBc1FOdzRxTHd4V0dKMjNNSnlnNFJvdVpIRVVOQlo0aXBDUldWZHBtWmdzdC1OUHRnYnF1TzVuWlVDZlZhZy1rUVdfemx0czJRWmJ5c2FHa1RoTG04TF9JWmc?oc=5",
+    "title": "Watch Tesla Robotaxi cause traffic jam with wrong-way turn",
+    "source": "USA Today",
+    "published": "Mon, 07 Dec 2026 20:52:21 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla's Robotaxi made an illegal wrong-way turn that snarled traffic, raising fresh questions about the system's real-world safety.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "safety",
+      "autonomous driving"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0Jvb1VVbHBEcnlzY0llWmhEa2Z1djMtUHlkQUM4QVE4Smw0cDc4c0Vnd3QydEdvQS1tMnQzMl9OSWUxQWRia0xVcHpzZ2ZYcEV6T3BSbE02SHM5Vm1vWkRkN21BZml3LVRUeERZM0tuWjNadnBGVHYwd24yTElaeE1RMmZxcVlHYU02dGtXRVRDb1o1N1JFeHFVTGY2UjVlNFNZWnFhSWZ1UDVGZldLb1JUdF8yRTBVajhuR2gyLXYxVDR1VkptdmJKWQ?oc=5",
+    "title": "Waymo said they are investigating after dozens of driverless cars line up on Miami-Dade street",
+    "source": "CBS News",
+    "published": "Mon, 07 Dec 2026 23:52:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo is investigating why dozens of its driverless vehicles became gridlocked on a Miami-Dade street, raising questions about fleet coordination and safety protocols.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "fleet management",
+      "incident"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVZCcDh5Y1ZPN0lmcnptVDFGRWdWekQ3a00xRngyOTYyZmIxcUtsQXF0MkY2WU40QTBHQ2lBVVAxUWdzME9uY0JIbW80MUVXLUxrbzJuQlNzZXk4UnowSTNMM2lEVG5aOFlBME5tTkZsQy1jVXN2WFRGQ2x0OXp6T3dGa2hmNjRuMHpycVhtVnpxaXNSX1hWVlRRUHVuQlFJYkhDQw?oc=5",
+    "title": "Waymo Robotaxis’ No-Passenger Miles Hit 49%, Highest Since Early 2025",
+    "source": "Electric Vehicles",
+    "published": "Mon, 07 Dec 2026 17:47:00 GMT",
+    "topic": "Driverless",
+    "category": "research",
+    "one_line": "Waymo's autonomous vehicles are spending nearly half their miles without passengers, suggesting the company is expanding empty-vehicle repositioning or testing phases.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "fleet operations"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDNjaWJrNWhnMVpQRHp4Tk55RUJSMGRtTl9GNzhScGt2QkhCaXItRmlEdnZRRmF4a25tano1SDZhTlVzMkIxNjFXb2hMYlNHQTRrajBNdTNrZkFaY0ZHQVBDQmhiY2tPbzlwcmhEelZna0xZMmJUal9rXy13U195UTFCYlNPSHA2SkNEaFFLWmRGZ1lBNmxEeE0ycmhpQQ?oc=5",
+    "title": "Zoox expands robotaxi service into more areas of San Francisco",
+    "source": "CBS News",
+    "published": "Tue, 08 Dec 2026 02:14:20 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Zoox is expanding its driverless robotaxi service to new neighborhoods in San Francisco, pushing deeper into the autonomous vehicle market.",
+    "companies": [
+      "Zoox"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSjZ0dE5FcG90S2tVSDRWUmc4SS01QWNfZ2pldjdhdEQ0cG0wV05NNG9KZEl0ckdwU3RuRjh6WjNxZFphcGtYWHhBMnlqS0lEb0w1TmVnTUhRYXhJTjFEbkhqMXAyeUJFazQ2SG1iTS1odF9kcmdyWlBRdGRaZjRESThmZzRSM2lGREE?oc=5",
+    "title": "Waymo vehicle struck in hit-and-run on Yolo Causeway, CHP says. Driver injured",
+    "source": "Yahoo",
+    "published": "Mon, 07 Dec 2026 22:30:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Waymo driverless vehicle was hit in a hit-and-run incident on California's Yolo Causeway, injuring the safety driver inside.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3JDQmFKeEM4UENDY1BSOGR4VnRDQ1Zrc1U3NkxZV3FSTUp6ZzNXcXRvU25NZGY1dUV3Q2JhdXJTVE5ubzhuV2dYV3k4Q01NSGRmMEpkbXE2WTdQcEVwLXljcV93ZGQtaDBkT2R1aXJXa2ZtNGFDMElNZ2x3NUtZbmZsNGdCWGprMFQ3bkNLVktHYTFlUkt3WEhmSFJoaFlqZExtb1JB?oc=5",
+    "title": "Fresh setbacks challenge Waymo's bid to bring robotaxis mainstream",
+    "source": "Seeking Alpha",
+    "published": "Mon, 07 Dec 2026 12:21:46 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo faces new operational hurdles in its effort to scale robotaxi service beyond limited markets.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbWJHZWpKYXc1dEIyd3NjdDBYSEFTakgwa3N4Z0JaQkNzbXBZQjVlSkliQmZMaXI2NmlkcVE2SW9GcnhJVjFPbExQb0tfMWtvWFRsazZvLWQxQnZqaEY1dHZfanlNSFVwbmxPYzI4cVk3RXBTbExEYWF4T2pIYkhQMEhYdFhWYS03cDRyc2d3SG9JbF95ZEd5Tlh4Ylh4MzF1T1I4?oc=5",
+    "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+    "source": "TechCrunch",
+    "published": "Wed, 02 Dec 2026 21:41:32 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo is expanding its driverless robotaxi service to teenagers across six additional cities, broadening its addressable market beyond adult riders.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY1B2eTBMejJaQzdrUEhVZmI5cWpQcVpLOXNqUnlHenlUbEtaQnplT2llaFMyQ1Z3TkY2OTdOdGpubWNkQk01MnVkVVhJNlFyYjhqbEliZFNNUzFraGpQYkl4ZWZucERtM2I0VVpYakxtaG1rSHNucGVOcE9pVEdLMnJoSG03YTBzMy1nYU5zSTV2a3lQbHdCN0VWR2Y?oc=5",
+    "title": "Tesla Robotaxi Expands to Miami Beach Ahead of Cybercab Debut",
+    "source": "TeslaNorth.com",
+    "published": "Mon, 07 Dec 2026 19:03:08 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla is expanding its Robotaxi service to Miami Beach as it prepares to debut the purpose-built Cybercab.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNekVsZ2J1blhvZzRFUUlGUFIzRVBWaFFXV1hyRlF2alpZVGM4bTBsU1AxZEh0ZHYtVndMR1VHV0l4ekc1bUtpY05DTFVVeGxyZ09heFBOZUlWdzdFS3I1czlUY1g2RUhEZFA2YzlfTTM1S21qWEk4TWI1cjdzYWJRWlRYLTZ1dEtoOFplSVppUjk4Vl9xQTFNVURLbUROOG8?oc=5",
+    "title": "DoorDash Soars 5% on Expanded Wing Drone Deal: “Autonomous Delivery Is Here”",
+    "source": "TIKR.com",
+    "published": "Mon, 07 Dec 2026 15:27:29 GMT",
+    "topic": "Drones",
+    "category": "funding",
+    "one_line": "DoorDash expands its partnership with Wing to broaden autonomous drone delivery across more markets.",
+    "companies": [
+      "DoorDash",
+      "Wing"
+    ],
+    "people": [],
+    "themes": [
+      "drones",
+      "autonomous delivery",
+      "logistics"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZXZOT0V3MlQxc3lVVTB0WjFvNnE4TTZlODVhaXhCOFd4YVdYeXJFQTZDcWpFWDVybllKbXRqLW11cHZMdHB6SzhfU05ZTEZlS3czYlhkSVpLVk5lTTlMdWtEdmtiU1RYLTNmSE1OY2ViMW41Z3pRcFE0aHQ0d0pEVDVmNEtWaFNUdGNjM1l6N2dQTlNhOGlJZmIyLWxQa1ZaaXVwQXo3OVhHT1pabExn?oc=5",
+    "title": "FlytBase supports Shell to self-authorise BVLOS drone flights",
+    "source": "Unmanned airspace",
+    "published": "Mon, 07 Dec 2026 15:57:07 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "FlytBase has equipped Shell with software to authorize its own beyond-visual-line-of-sight drone flights, cutting out regulatory middlemen.",
+    "companies": [
+      "FlytBase",
+      "Shell"
+    ],
+    "people": [],
+    "themes": [
+      "BVLOS",
+      "drone autonomy",
+      "regulatory approval",
+      "industrial operations"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWTBEUWRRei1FQlkxVFo1VFZ0QVdGSHdqZFF4QmRPeUdKLVdGMVVkRVo1ek16VTNiOVBRTnpYR2FJRC16ZlFFYVRDajdEX2JCaHBBTm9CWFJSX3RtZnBfMUJzTDRfRmh3MDgxS1BzSjMxWEVFRDk3SFpxM3l1S01xTEtNUkRaUDZFZ0ZhX0FKU1BPZzlrS294aVFaX0xiWHZFNHBPRllndFA1dUNIQVg2M0NIMXZWVjhaVlFWNXl1ZGRoQ01MNW5xVmFhRVZFUWYtclROTGFIVFFPd2d3cVFUa1B3?oc=5",
+    "title": "Exyn Technologies Wins Argentine Army Contract for Autonomous Drone Mapping System for Search and Rescue Operations",
+    "source": "Quiver Quantitative",
+    "published": "Mon, 07 Dec 2026 13:44:00 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Exyn Technologies has won a contract with the Argentine Army to deploy autonomous drones for search-and-rescue mapping operations.",
+    "companies": [
+      "Exyn Technologies",
+      "Argentine Army"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drones",
+      "search and rescue",
+      "mapping",
+      "defense"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS25idjJXZlRZTWcyeDhRLTFydXhEdU9aSm5hS3F4SnpQNW9fc0FWWUE2T042TE9BeXNCaHVQU2RleDRnT29BX1YyWmVUaUlUdWU2dTRyTlBGaVFIUXBFSEtieVQ1LW1ET1pGemZGQ1BpT1lCRU5oYjA0cUVQcENyMTVDY0pzTDVDbmswbXA0TGFMdXQxSzZfVlF6RVdSeUtEWUhyRE40LUg5QUlaSG13?oc=5",
+    "title": "FAA Accepts Nation’s First Citywide Drone Airspace Awareness System in Tulsa",
+    "source": "Oklahoma Energy Today",
+    "published": "Thu, 03 Dec 2026 19:35:07 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "The FAA has approved Tulsa's citywide drone airspace awareness system, the first of its kind in the nation, marking a step toward autonomous drone operations in urban environments.",
+    "companies": [
+      "FAA"
+    ],
+    "people": [],
+    "themes": [
+      "drones",
+      "urban airspace",
+      "autonomous systems",
+      "airspace management"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMndvbVIyYmdJaEdOZUJPcXk3UG1aWmlUZ3BsVTNuU2x3QkktRUkxMmd4Nm1ENjRLT2pDTGhsRUwxRlZEX1dhVE1rOFM1S2U5RWl0T0JYTjM5RS1ZNC1rR3diTV9kZGlfbzF0N2lzMVJ5aGZpeU1ZOUtFbjNCejAzajhESlRjcTVOQ0ZfUDZFanlwYmpNZ0NCZXFzUzFZaFZydzNOWjVrY2pmQQ?oc=5",
+    "title": "NATO plans autonomous counter-drone zone on eastern flank in 2027",
+    "source": "Военное дело",
+    "published": "Sat, 05 Dec 2026 21:22:02 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "NATO plans to deploy an autonomous counter-drone system along its eastern flank by 2027, a defensive infrastructure move amid escalating drone threats from Russia.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous systems",
+      "counter-drone",
+      "military defense",
+      "NATO",
+      "eastern Europe"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDJ2QnNfRUFRZDBaNEROYUJudjhRMDNFcmdqTHpoLXZ4UkliQVBiWElHV2RFZlpHYVVtME9TXzEwN2s1NFNNa0Q5eUZPcGJ2eldnemdQV0hHMWNkLTNyYXp2akFsNlIyNVZnUktLYkJsNlRfMWhnVUpZX3htdEVvQmt4dGNiR1k?oc=5",
+    "title": "Heavy-Cargo Drones Attract New Investment as Elroy Air Goes Public",
+    "source": "Dronelife",
+    "published": "Fri, 04 Dec 2026 16:38:51 GMT",
+    "topic": "Drones",
+    "category": "funding",
+    "one_line": "Elroy Air, a heavy-cargo drone maker, is going public, betting that autonomous aircraft can move freight where trucks can't reach.",
+    "companies": [
+      "Elroy Air"
+    ],
+    "people": [],
+    "themes": [
+      "heavy-cargo drones",
+      "VTOL",
+      "autonomous delivery",
+      "logistics"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lbmNSdDhNZXZySE9NUjVqR2d5cHk3eGgzMVdEcUF3X2dNNTE5eW9lZ1pzTDhKT3BfckJIdkQwNlNEM1JXQTNuTGREZ2M5b0pfV1hMeEJDTS1HU19yeG9EcC13a09CUzR4MjRwQWdFWVItN3V4c0E?oc=5",
+    "title": "Iran’s $1.5 Million Catch in the Strait of Hormuz",
+    "source": "WANA News Agency",
+    "published": "Sun, 06 Dec 2026 06:39:50 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "Iran captured a U.S. surveillance drone in the Strait of Hormuz, claiming a $1.5 million prize for the military hardware.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "drone",
+      "surveillance",
+      "military"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkpNWjFqZFZvMzdpUVpyUWZtUFdOeGJwQlJES1RoaEN0Uk5tSG9sbWp2NHM4UDFEemFtX3I1Mks5cUdYNEpPTDgwUXlzcDEydFlFckdJc0JhdlI0ak12SFpZcFpvUkJVUjExR093ektxdWRKazZVRDVjZm1fa21GTGJWel9kZ3hfR2tKb04zejdTSldaMHRuTkgxTUNGY1F1MS1lMjNYZjhMUU02MWgwc0plRUc?oc=5",
+    "title": "FDA Approves Pivotal Clinical Trial for Neuralink’s Brain-Computer Interface",
+    "source": "SingularityHub",
+    "published": "Mon, 07 Dec 2026 22:28:29 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Neuralink won FDA clearance to begin a pivotal trial of its brain-computer interface, moving the technology closer to clinical deployment.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "clinical trial",
+      "FDA approval"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0RlUmNpN0NRcU91bXQ3QjBscENPejVPUktGc1RIYmp0VndXLUd6bExBOVFJcUhOSW5WY1JhN2NJNTVxUGFLRmFKRGFYUXh6dGlwbXZNNlpKa3BqVmVheUQ3N1NNYWt4VjdFaVhHb1VrTEFIZkVyRHVWVHJXTFEtOGVabDZLOE15ZUhCeWR0bG5PcEh6N081VTBZdUFMeFd6QlRSX2tNNFE?oc=5",
+    "title": "Miniature brain implant uses heat and cold to control brain activity",
+    "source": "Advanced Science News",
+    "published": "Mon, 07 Dec 2026 11:11:36 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Researchers develop a miniature implant that modulates brain activity through thermal stimulation, advancing the technical toolkit for neural interfaces.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural modulation",
+      "implantable technology"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN0JMSmtZbnZKaWVaRHhsbmlFcm5zeTI3TWFSZHhhRlY1RWx1M19JZWVFOFIwQkpiRWZORnBTV2VmcU1ELWFwUXlFaF9CNy1WY1RoQUZwd2pESmZ6T3hPZGVWMkQ2ZHNOLXI3SDg5aktqV1RYT0dPbGQxM01jU2JRNTVkWEc5Tms5czdxdGY2WVg0a0twVWQ4ZGZsTUF2eEVaMjVlZmJ0cUlNQWtOZVZ1YmFlalg?oc=5",
+    "title": "China’s Brain-Chip Industry Gains Momentum as 120 Patients Live With Implants for Over a Month",
+    "source": "Yicai Global",
+    "published": "Mon, 07 Dec 2026 11:52:05 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "China reports 120 patients have been living with brain-computer implants for over a month, marking a significant real-world trial milestone for the emerging BCI sector.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "clinical trial",
+      "China"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU18xYjVGTEJ4NVlweWVQN0ZzOGZvc3RCanJfbk9MOTB3V2U3VUJUTkJUY1dONWRhTk1VV3VKVlJ4eTZEeDUxTGQyN1lXeUg3N1JxUEJnWmhxZzhfU3VEdVBJNDBwcF9BekMtTkkyeU4tOXR3bnlEdmJ4Y1Z3cXFwbG1fQjRpa09rRUdOVWtBVElvWFlEc1VteUpBQmtlV1llVzFWcHlMd0Ntakh4UlgyeHlabw?oc=5",
+    "title": "Neuralink Advances Toward Pivotal ALS Trial, Spurring China's BCI Ambitions",
+    "source": "Medical Product Outsourcing",
+    "published": "Mon, 07 Dec 2026 15:04:24 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Neuralink is moving into a pivotal trial aimed at letting ALS patients control digital devices through brain signals alone, a milestone that underscores how far its implant program has come. The advance is also rattling nerves in Beijing: the South China Morning Post frames Neuralink's progress as a challenge China must answer if it hopes to compete in the global brain-computer interface race.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "thought control",
+      "ALS",
+      "clinical trial",
+      "neurotechnology",
+      "China",
+      "competition"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU18xYjVGTEJ4NVlweWVQN0ZzOGZvc3RCanJfbk9MOTB3V2U3VUJUTkJUY1dONWRhTk1VV3VKVlJ4eTZEeDUxTGQyN1lXeUg3N1JxUEJnWmhxZzhfU3VEdVBJNDBwcF9BekMtTkkyeU4tOXR3bnlEdmJ4Y1Z3cXFwbG1fQjRpa09rRUdOVWtBVElvWFlEc1VteUpBQmtlV1llVzFWcHlMd0Ntakh4UlgyeHlabw?oc=5",
+        "title": "Neuralink Advances Toward Pivotal ALS Trial, Spurring China's BCI Ambitions",
+        "source": "Medical Product Outsourcing"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbi1rakViTXZIenZlVk5BRXZoazVTVS1BWHlzOXRVOHk4WmlnRVRxdFlTTDA1UWxpbHpaUTBWQnZZV285WDVmcFFYcFotU0xRT3ppaDhVTVYtMVN0U0xyX0UxX0hDNkU3a2MweTFQcDJ5blloMUhpdWkzSUxsdGVGNjJ0QTUxMGJRNFZRX2ZCUWlYUWo2RXJJMzF3UFNKTkRfNEZBTk45MkVqdHpQRnFHb25yM3Q1WW8tV1NBckczQkpfR1gyeGlyOTBENlNVLTcxdWkxZGtDdTI4aFFMSm1F0gHfAUFVX3lxTE1TaDVkWkFYanEtb2NCR2I1bmgwODRxUGtrV01sYkhBVFJvVWJRNzlxQ0ctQmQwbnRHUEE5bExjMzZ0UG5vd0hUNHhMTUVJLUFPaHdvRldfVWtSNnpKYmJGdF9rcXRMNHRnd1l3anFxYTQxTUp2OF9Kb1JSdVRXMGREekdWRi1WaExLRUl0anpnV3BoelJXbjNvR3lQLURGMkk5dHNmX0lrNGxUZWhDNHZRQkZ0ZnQyX1BUeXRjMjdvdUxTTUJJMzU5NmJVQWoxZGgxV0dpTk1oTnNmdTZlUDg?oc=5",
+        "title": "Can China gain an edge in brain-computer interface race? Neuralink raises stakes",
+        "source": "South China Morning Post"
+      }
+    ],
+    "body": "<p>Neuralink is advancing into a pivotal clinical trial designed to let patients with amyotrophic lateral sclerosis control digital devices using brain signals alone, the company confirmed this week, a step that moves its brain-computer interface implant closer to the regulatory threshold required for broader use. The trial, reported by Medical Product Outsourcing, represents the next phase for a program that began with early feasibility studies in a small number of implanted patients and is now scaling toward the kind of rigorous testing the FDA expects before any device reaches the market in earnest.</p>\n\n<p>For ALS patients, whose disease progressively severs the connection between intention and muscle, the stakes of such a trial are not abstract. The promise is blunt and enormous: a person who can no longer speak or type might still compose an email, browse a webpage, or steer a cursor by thought. That Neuralink has reached the pivotal-trial stage, rather than remaining in small early-feasibility studies, signals that the company's surgical approach and signal-decoding software have cleared enough early hurdles to justify a larger, more statistically meaningful test population.</p>\n\n<p>The milestone has not gone unnoticed in Beijing. The South China Morning Post, in an assessment of China's position in the global brain-computer interface race, frames Neuralink's progress as a kind of starting gun — evidence that the United States has opened a lead in a technology category China's planners have identified as strategically vital. The question the Post poses is not whether China has BCI ambitions, but whether its research institutions, hospitals, and companies can convert government backing and domestic patient populations into the kind of clinical momentum Neuralink has built.</p>\n\n<p>That framing matters beyond national pride. Brain-computer interfaces sit at an unusual intersection of neuroscience, silicon fabrication, and surgical robotics, and whoever sets the early clinical and manufacturing playbook is likely to shape the regulatory norms, implant standards, and surgical techniques that follow. A pivotal trial that succeeds gives Neuralink not just a product but a template — for trial design, for the robotic surgical systems used to place electrode threads, for the software stack that turns neural noise into usable commands. Competitors, whether in Shanghai or Silicon Valley, would be building against that template rather than inventing their own.</p>\n\n<p>There is also a quieter economic story here. A device that restores digital agency to paralyzed patients opens a market far larger than the rare-disease population it's first tested on — stroke survivors, spinal cord injury patients, eventually perhaps a broader class of assistive technology users. Investors and governments alike understand that whoever clears the clinical and manufacturing bottlenecks first captures outsized advantage in a field still too young to have settled winners. Neuralink's trial is one data point. But it's the kind that tends to reorder a race.</p>",
+    "slug": "neuralink-advances-toward-pivotal-als-trial-spurring-china-s-0c4703"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXZmRTV2OW1Bek9nOWt3UUZBMEp1dDB0X3ZPLTlncVhCQ01KMGl0Y0l3R2xnaWJTZVVVdlh6dThaenl6cHhSXzFtdUZtQldXd01aRUV6am55ZnAxbnA0UURNaC1lTzZwZ0cwSTlLMm5zcGpUTVdEVXUxckx4elh0SzFEWldCTTF0T2g1TTJJNWpQWUE3ci1YQ01jNVNHN2JuNllvZG1ieUs2czVRYTExTg?oc=5",
+    "title": "CNIPA Releases Patent Application Guidance for Brain-Computer Interface Technology",
+    "source": "The National Law Review",
+    "published": "Mon, 07 Dec 2026 15:20:54 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "other",
+    "one_line": "China's patent office issues guidance on how to file brain-computer interface applications, clarifying examination standards for a nascent field.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "patent guidance",
+      "regulatory framework"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGk4YXVOTUpaT1ZvVFZ4SmNZbWhTTjloWnlEdm9XeTRKMjBzZi1NaWNXcXpxcGd5aGZrY1lfSmtzZWdvSWVtc1RSLVFtU3lEVkJqN0x0Mk5MMUpRREhQMWk1bGlETThzc2lnRU9BSjk1LUs1SHNBTk9TOTd2SjZHNnlRX3g3UQ?oc=5",
+    "title": "Neuralink reports FDA approval for ALS study",
+    "source": "Denkstrom",
+    "published": "Sun, 06 Dec 2026 08:00:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Neuralink won FDA approval to begin a clinical trial implanting brain-computer interfaces in ALS patients.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neurotechnology",
+      "clinical trial",
+      "ALS",
+      "FDA approval"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2E4QjFWM1N3V1Y4YXNEYjJROGJ5Tkk5NkZjTS1aQ25adXd0akZZZDZ3dVFzRGRSVHhYZXM0eS1abTFvWjBBdVRhTmVid2FVWk53dXd2YllzSXJFYjRGMkhvWjVySVlaSm9Ma2N4NWJXRE92MFhoOHpKWDI3LVNZUnhNRjY0dGRMbDlNMVg0aDE1bDNVNmk4Ti1UU0Vxdw?oc=5",
+    "title": "China Launches Preparations for National Brain-Computer Interface Data Center",
+    "source": "Yahoo Tech",
+    "published": "Mon, 07 Dec 2026 18:37:09 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "China is building a national data center to standardize and pool brain-computer interface research across the country.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "data infrastructure",
+      "China"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbi1rakViTXZIenZlVk5BRXZoazVTVS1BWHlzOXRVOHk4WmlnRVRxdFlTTDA1UWxpbHpaUTBWQnZZV285WDVmcFFYcFotU0xRT3ppaDhVTVYtMVN0U0xyX0UxX0hDNkU3a2MweTFQcDJ5blloMUhpdWkzSUxsdGVGNjJ0QTUxMGJRNFZRX2ZCUWlYUWo2RXJJMzF3UFNKTkRfNEZBTk45MkVqdHpQRnFHb25yM3Q1WW8tV1NBckczQkpfR1gyeGlyOTBENlNVLTcxdWkxZGtDdTI4aFFMSm1F0gHfAUFVX3lxTE1TaDVkWkFYanEtb2NCR2I1bmgwODRxUGtrV01sYkhBVFJvVWJRNzlxQ0ctQmQwbnRHUEE5bExjMzZ0UG5vd0hUNHhMTUVJLUFPaHdvRldfVWtSNnpKYmJGdF9rcXRMNHRnd1l3anFxYTQxTUp2OF9Kb1JSdVRXMGREekdWRi1WaExLRUl0anpnV3BoelJXbjNvR3lQLURGMkk5dHNmX0lrNGxUZWhDNHZRQkZ0ZnQyX1BUeXRjMjdvdUxTTUJJMzU5NmJVQWoxZGgxV0dpTk1oTnNmdTZlUDg?oc=5",
+    "title": "Can China gain an edge in brain-computer interface race? Neuralink raises stakes",
+    "source": "South China Morning Post",
+    "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "opinion",
+    "one_line": "South China Morning Post weighs China's position in the brain-computer interface competition as Neuralink's progress forces a strategic reckoning.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neurotechnology",
+      "China",
+      "competition"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://wing.com/news/wing-doordash-expand-across-country-2027",
+    "title": "Wing and DoorDash set to expand ultra-fast daily drone delivery across the country in 2027",
+    "source": "Wing",
+    "published": "",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Wing and DoorDash are expanding drone delivery to 50 communities across ten major U.S. cities in 2027, more than doubling their existing service footprint.",
+    "companies": [
+      "Wing",
+      "DoorDash"
+    ],
+    "people": [
+      "Adam Woodworth"
+    ],
+    "themes": [
+      "drone delivery",
+      "logistics",
+      "autonomous delivery",
+      "commerce"
+    ],
+    "first_seen": "2026-12-08T03:57:40",
+    "week": "2026-W50",
     "why": null,
     "duplicate": false,
     "folded": false,
