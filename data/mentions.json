@@ -136122,7 +136122,7 @@
     "first_seen": "2026-12-03T16:59:25",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -136512,7 +136512,7 @@
     "first_seen": "2026-12-03T16:59:25",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -137371,7 +137371,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -137997,7 +137997,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -138153,7 +138153,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -138178,7 +138178,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -138309,7 +138309,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -138385,7 +138385,7 @@
     "first_seen": "2026-12-04T22:17:34",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -138935,7 +138935,7 @@
     "first_seen": "2026-12-05T22:07:50",
     "week": "2026-W49",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -140213,7 +140213,7 @@
     "first_seen": "2026-12-08T03:57:40",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [
       {
@@ -140371,7 +140371,7 @@
     "first_seen": "2026-12-08T03:57:40",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -140857,7 +140857,7 @@
     "first_seen": "2026-12-08T03:57:40",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -141193,7 +141193,7 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -141354,7 +141354,7 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -141723,7 +141723,7 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -141750,7 +141750,7 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -142094,7 +142094,7 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -142384,7 +142384,7 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -142445,7 +142445,7 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -142607,8 +142607,1591 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
+    "duplicate": true,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc=5",
+    "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+    "source": "Reuters",
+    "published": "Thu, 10 Dec 2026 01:57:19 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "China displayed a humanoid combat robot at an air show, though military deployment remains distant.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "military robotics",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMG15eEROUXAyZnVoNEZaaHNLUDlPa0xSa25ab1F4cndCcnN3SlJoZU93WEJKSEsyRk4tS1oyVTNGQTNtOFFacTdZd1AwdFZKalJ4LUxySmZDcG51a0hzSEtoblJsSzRkalpOdHBwVHpEMUdHVVlWNTJSWXBpRWIyanAteWQ?oc=5",
+    "title": "Safety standards remain hurdle for humanoid robot adoption beyond factories, says NXP",
+    "source": "digitimes",
+    "published": "Thu, 10 Dec 2026 02:49:21 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "NXP identifies safety standards as the primary barrier preventing humanoid robots from moving out of industrial settings into commercial and consumer markets.",
+    "companies": [
+      "NXP"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "safety standards",
+      "physical AI",
+      "market adoption"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlh5MTE4SWUtN0JBTklidWIzd2RBZkE2R3Q2b0pxdGxHM0Q2cVNFZWxBUWNLU0ZfczU4UGEzY0JKY28wa1RJcVN4bUxvakhvX2R6MF9wZ2FKN2s4WkF6bUFaTmo4ODVVZjRTRUVhc2xGdHc3UGVJbDgzU0RrOXZDaUk0YkpsRy1ERHhZclRPU2QwX2t5ckNCWlVmNU8ydk1rZklaRThvbw?oc=5",
+    "title": "Turkish engineers build world's tallest AI-driven humanoid robot",
+    "source": "Anadolu Ajansı",
+    "published": "Thu, 10 Dec 2026 02:08:59 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Turkish engineers have built what they claim is the world's tallest AI-driven humanoid robot, a feat that marks an emerging engineering capability outside the traditional robotics powerhouses.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0ZsdlhZZ1d4M3VmbHJ2UzJ1WDNPMHd0TVpOVWFrUnFSX2ZoLXQtWUdPaWR4UkxPN2FoVVVtcjRoT1AzSFpKak9faEY3YUJpX0VPMFN0VHk0YmxRMmpVekpBT29oNlU5QmpRODRpdHlRUEJSWXFENTdQWXRlZWl1bWY3ZXVPMFhPWE5PejRxc0dWM1lEQVhQWGlfaHkzUWtJ?oc=5",
+    "title": "China’s PUDU D9 humanoid shows off its agile all-terrain mobility",
+    "source": "Interesting Engineering",
+    "published": "Thu, 10 Dec 2026 03:20:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "PUDU's D9 humanoid demonstrates off-road locomotion capabilities, suggesting practical mobility advances in legged robotics.",
+    "companies": [
+      "PUDU"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "all-terrain mobility",
+      "legged robotics"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNC13VkZibWdtMV82aHZ2MGRsdlkyYnpwbG1RQkkwM05aQWFCZHlaT1FaUEJtY2FDRmFTdXM3Z2Z6Yk5zT3BRTGZYQVV1b0xGcm1pak51MmdpcmNzUmwzaEhrNklMd25OOWJ6bkFuUU9LWkh0b2hlU0s3THdocXVWQnRKSnFIVkhTRmlEWG1kbjRjalRqVmExU2lyRm9PQlRnX0ZvRWpwNlpXX1E1LWstdXpIZkZNc0N4eHliYzBSSQ?oc=5",
+    "title": "New Humanoid Robot Can Pick Parts From Bins and Deliver Kits to Assembly Lines",
+    "source": "Assembly Magazine",
+    "published": "Wed, 09 Dec 2026 14:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "A humanoid robot capable of bin-picking and kit delivery has entered manufacturing environments, automating two stages of assembly-line labor.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "bin-picking",
+      "automation"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEI1ZjJudmkzLVpRTENhSklwNHBmeEEySkRFSTdXZUlQRUtlZHRnY0dPbzNNZ1lSa1k3TlVGQzlhd21KZHJTcFBYQmhQLU9QUTlkOFViam9mUkR0dHViZEZ5Y0hvOXBYZmh3OWozMFhtSnRSd3k3c0hOenlzdDZ0d1NKc1FSRXBJRkFZTmU3cnY5c0V2RHR1NVdjcUNHMmNWcjVyNzVMTDNwYy1TcFV4d3Q0dDZiQQ?oc=5",
+    "title": "Japan’s Enactic, Nichii Gakkan Partner to Develop Humanoid Robot for Elder Care",
+    "source": "AI Insider",
+    "published": "Wed, 09 Dec 2026 14:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Enactic and Nichii Gakkan are partnering to build a humanoid robot for elder care in Japan, targeting a sector facing acute labor shortages.",
+    "companies": [
+      "Enactic",
+      "Nichii Gakkan"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "elder care",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEZ1eVNXaDhYdF9rQ2llMUtFa0RJZi0zRzhuVW1aUWtXcEowcG9WRUpSZGRfS1NEM0tCdDFoamtzWE9qZUFqU1pEZlJwd1NRNTF2RUs4MGlhaEhxQ2FQVG05emRMdTlvNEF0NEY3bVVNTEp3Wjk2VTM3YUxsNHNGTWRNN2RlWm1OczRmbDFNVHg2TWQwZWFTaHpaSmN2eDVWaXNMbHI3R3lLN1g1aFp0ZGRxMEd5Nm56cVdGMXk3SmtRcF85Nk9OdmFOa9IBywFBVV95cUxOQTFwcFJxZG9OcWFPNTNXYnRnM19NYV9ZVkZPTERwNUZDd2s2YWNUVFVFOUlpd3JMYzRudVR4dmJPdWZ4ZGZ6eERUUDNyNmU5WV8weVVqWWo1anBiZ3FnNFdLN2w3bGV4NU9weFVtRUl0Y2hxNFNqc050R1RueFdJWm5MYkllQjlUbDBrQWJsZXgtMDRmSzFObjRIcUg5WUdBNFBIU0czc3JNSFk0cF84a25zSEk5aFE5ZzRYZGFSVlM0MHRCcE5ITnY4OA?oc=5",
+    "title": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race",
+    "source": "South China Morning Post",
+    "published": "Thu, 10 Dec 2026 00:16:51 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "US lawmakers and experts warn that China has gained a strategic advantage in the physical AI robotics race, citing concerns over manufacturing capabilities and investment.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics",
+      "geopolitics",
+      "China",
+      "manufacturing"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxLTluMlBVZzVsSEM0R0NoNWl3OTh6OEZ5VmdUVmhZSFdGaGRSWk5tYURkN3ZaeEFHbGd6NjBsTGd2cUYyMDY4Tm1TYVVJd0JpRV9iakRBcmJyOGl2Sm11YnNGUGsxUDJLdFJJUXQ4RDN3NkNz?oc=5",
+    "title": "Humanoid Robot Mass Production Set to Accelerate in 2027, Lifting Korean Suppliers",
+    "source": "Businesskorea",
+    "published": "Thu, 10 Dec 2026 02:18:10 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "Korean electronics suppliers expect increased component orders as humanoid robot manufacturers ramp production toward 2027.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "supply chain"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNU5Qc1JWdmhJUFVjN3ZXV01ES3BDSzFyRkNvN3hHTUNoa3c3NXZXSENQZk16c2tYU0UtWnRKV00xSTBtZHRLUGdhQ2FfU0N6Z0NWa0Mxa3MyUk9ZWDZ3bExCbjVhdTEtLWNKMzI3X3FtX3VuNlp1R1M3dzhQNzhuekdqMzZ1LWxsS2ZVeEh2MXZCWmhJOGIzaVBFSlRnYlhEb3dfbmtZVi04cS1SNGZWUmM3UTJqcmlWYUhZaXpGN3ZPclFzd0w1dmJvOThDRHl1RFJr?oc=5",
+    "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+    "source": "The Guardian",
+    "published": "Thu, 10 Dec 2026 01:58:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "China displayed swarm drones, autonomous stealth fighters, and robotic soldiers at a defense expo, signaling an aggressive push to match U.S. military robotics capabilities.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "swarm drones",
+      "autonomous military",
+      "robot soldiers",
+      "physical AI",
+      "uncrewed systems"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSFdmOW9wUHl6Z2ZRbS1kVFlPZlNtYXAzOXR3emRVZWs0M1FuWll3SXc0UmtoQnlWaml5LWxmYWUyYUUtR3RybFdObl9VSVFwSDZOdE51a3hXSXNodThza3Ryc3NVWF9aNFNmMDRRSWtLQzZqb1pGOUwtM1FOWGJ0ZDU4cXVQZGwzc2MyWUJweGd4aWM?oc=5",
+    "title": "Panasonic fund backs US humanoid startup Noble Machines",
+    "source": "Dealroom",
+    "published": "Thu, 10 Dec 2026 02:21:57 GMT",
+    "topic": "Physical AI",
+    "category": "funding",
+    "one_line": "Panasonic's venture fund invested in Noble Machines, a US humanoid robotics startup building physical AI systems.",
+    "companies": [
+      "Panasonic",
+      "Noble Machines"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hVG9IcExoci1WVFc1X0NVYzZEc083NHhSZmFyMlFVVzd4MHppV2twenhpMTZZYmpHbldYMWdlM0pWenN5SUItNHhJdllhRXppVW1IMTdsYmVsM2hLdEF4NTNWR0NXYjA?oc=5",
+    "title": "Mobiltech to Develop Physical AI for Multi-Robot Control",
+    "source": "THE ELEC, Korea Electronics Industry Media",
+    "published": "Wed, 09 Dec 2026 23:24:23 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "South Korean robotics firm Mobiltech is developing physical AI software to coordinate multiple robots simultaneously.",
+    "companies": [
+      "Mobiltech"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "multi-robot systems",
+      "autonomous control"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWFxdzhzakg0aTQ5UUhZaEdqM1EzYkVlazZmZTF5Y0E0UG4tRU81ZHlqSWZHWVRqeXlrTmZzUzJnb0tjWVpvbHBGSkpxMlhnektxOXhGcVpfRmlKa1JlR29WT2RQbkhyeG4yLWxLV190dWV0QXVaR2kwRmxYX3diUVlMdXlRZw?oc=5",
+    "title": "KOID HUB Now Open in SoHo, NYC: Where Humans Meet Robots",
+    "source": "KraneShares",
+    "published": "Wed, 09 Dec 2026 23:38:33 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "KraneShares opened KOID HUB, a physical space in SoHo where visitors can interact with robots and explore applications in real-world settings.",
+    "companies": [
+      "KOID HUB"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics",
+      "human-robot interaction",
+      "experience center"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3N3cnJra3V1aG5ITDdkakFHU3M3WU44Smxzc3pLb1hNUGF2VHAwZUJQVktkUENadHFmZTJ6OGt4emozeUdSQXlqZXlDeXEta2s5Y1MtckJid2czY2daZlladS1ZR0luYjBRRzRRSms0amdVLUNsNF9BV3plamtRQkgyRFNLcmNRMDY0X0w3YklSb2RVRkVvOHZSalg0dGtPajhsOGJ2UmpGUmhTMURQVlpMbl9TaEJWNmpjb1JVTGFLU3I1dndaVjBUZw?oc=5",
+    "title": "Chengdu-Built Full-Size Humanoid Robot Debuts With Over 50 kg Payload",
+    "source": "Gasgoo",
+    "published": "Wed, 09 Dec 2026 06:57:59 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "A Chengdu manufacturer has unveiled a full-size humanoid robot capable of lifting over 50 kilograms, marking a step toward practical industrial deployment of physical AI.",
+    "companies": [
+      "Chengdu manufacturer"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "payload capacity",
+      "industrial robotics"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DSm83S2pyTUNRLU00TDNKZWw5RDVNdTNWc3JKZ1ZEcDg4OVB0NUVfNXJUdUY5ODRPNnNOMWFKQ3BWcHRvWWxjN2dnZklJNHlkdDJKTGZXbTAwVENseGxId1pEVEVCWElsanJXUmtBNkV3SWVjU1E?oc=5",
+    "title": "China's Galbot unveils full-stack AstraBrain upgrade; founder Wang He says embodied AI's \"ChatGPT moment\" will arrive in 2028",
+    "source": "BigGo Finance",
+    "published": "Thu, 10 Dec 2026 03:55:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Galbot, the Chinese robotics company, released an upgraded AstraBrain system while founder Wang He predicted embodied AI will reach mainstream adoption by 2028.",
+    "companies": [
+      "Galbot"
+    ],
+    "people": [
+      "Wang He"
+    ],
+    "themes": [
+      "embodied AI",
+      "humanoid",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDF5dEtpT1FEM0w2VWN0UTkwTnA2UjRMUjdtMDZHbDFhbFg5U2dGYU5CRDlZemw1QjZjd3hMU2g0Y21lcFJsOHhjU0VYNlNNUXhUWm9CcmYwUVBTb3hPYnpRLTVjeERaVzd5blFqUlBRdU1peGlvZ1dvQnlqNzMybFRDajVuSGZUNGowdm1UWHhDWmVQbUlLTmNxX0ZoTXRuU0tVN3BtOXkxZzllODM1WTV6WQ?oc=5",
+    "title": "Tesla launches Cybercab rides in Miami, its third city for the driverless two-seaters",
+    "source": "CBS News",
+    "published": "Thu, 10 Dec 2026 01:03:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla has begun offering Cybercab rides to the public in Miami, expanding its driverless two-seater service to a third city.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMnNMR1Z0ZmpYUGVjTnNQOEp2RFNJcTlQa0RtYUltM0YzVjBobThYRWFOLUZQN0hTOHEtSTRIYjVNS0NMS3dnNDRrcEpTeGRWSV84YkxQb2Nnb01nYTY4Z3dIMjRSVV9pZzY1WW4zR1ZCUWNWNDhMQ2pBRWZHcFhwdkF4QVRVU0w3Q3V2REgxT0E4a1BmQWZaZ0xuWTlPVlVpMWNiaVpXUUdXUEt3R2Q2X0p3ZGFUaEg2ejBZTjdLTGI2YUkycGhKOXZ3?oc=5",
+    "title": "Waymo paused Denver rides for 4 days after 3 inches of snow fell",
+    "source": "9News",
+    "published": "Thu, 10 Dec 2026 01:59:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo suspended its Denver driverless taxi service for four days following a modest snowfall, exposing lingering weather vulnerabilities in autonomous vehicle operations.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "weather limitations",
+      "safety"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWhxTTdkVmItWmprcGY5WUFKTDF1ZDJnQ1owdXM5SDhaYkJYelJ6MUwwaXpmYVp5S3Y2S2RoenpvRUxGc3JJYnptLU1mZkQyNVpmUldTRlM5endmbnROOHdwcDIxc01PVE5TZTVKVFRXWE52bXE5Z2tPWXlrY0QybldjbDBJUnBCbzdOLU5YTmxjazd6ZGdFNw?oc=5",
+    "title": "Rivian Just Unveiled a New Robotaxi Exclusively Made for Uber",
+    "source": "Business Insider",
+    "published": "Wed, 09 Dec 2026 14:00:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Rivian unveiled a custom robotaxi built exclusively for Uber, marking the automaker's formal entry into driverless ride-hailing.",
+    "companies": [
+      "Rivian",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX1NIX21CeWZDcGJtbnZ3NjRpaWQ0MXQ3NkRRUmE5QnR0bkJEa0xaM2szSFNSQk1uSGpNelI3WVp3emstSndCT0tCX2MxdUY0WUJfbmpVdG4tZWVGX05VaVRrSl85ekp2UnN0WWl4N2lMcV81ZnR3Ty13X2R4U2VpR2x0X0ljZW1hQ09rb0I0R0d4UXd4RkxnamFXV1EzTVdXVjJuWC1uVQ?oc=5",
+    "title": "Could a Waymo take you to more parts of Houston this holiday season?",
+    "source": "Houston Chronicle",
+    "published": "Wed, 09 Dec 2026 22:19:28 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo explores expansion of its driverless ride-hailing service in Houston ahead of the holiday season.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "ride-hailing",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
     "duplicate": false,
     "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2FHaWhJY2hqWi11REUtbXlTSThNNEVYTzVjZmItUDlNSEZoMnM1LU55ak0ySG1aU19FMVRiUXNza0wwT2kyaDltRzNlaGFhQkhDclpCZUFLQkxBYVliYkhHc2oycnBIaGxmX1FlZlpzSGZhRjJlWE5JemlEVktJLXRnQWFlMng1V1ZJdnExem9Db1RqQjZVaUJQTTI?oc=5",
+    "title": "Waymo Eyes Houston Expansion as Rivalry With Uber Sharpens",
+    "source": "Reuters",
+    "published": "Thu, 10 Dec 2026 05:14:35 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo is weighing a wider driverless footprint in Houston ahead of the holidays, even as a Reuters podcast lays out how its strategy and Uber's are converging on the same robotaxi turf. Together the items trace Waymo's dual push: growing city by city while bracing for competitors edging into its lane.",
+    "companies": [
+      "Waymo",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "ride-hailing"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2FHaWhJY2hqWi11REUtbXlTSThNNEVYTzVjZmItUDlNSEZoMnM1LU55ak0ySG1aU19FMVRiUXNza0wwT2kyaDltRzNlaGFhQkhDclpCZUFLQkxBYVliYkhHc2oycnBIaGxmX1FlZlpzSGZhRjJlWE5JemlEVktJLXRnQWFlMng1V1ZJdnExem9Db1RqQjZVaUJQTTI?oc=5",
+        "title": "Waymo Eyes Houston Expansion as Rivalry With Uber Sharpens",
+        "source": "Reuters"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX1NIX21CeWZDcGJtbnZ3NjRpaWQ0MXQ3NkRRUmE5QnR0bkJEa0xaM2szSFNSQk1uSGpNelI3WVp3emstSndCT0tCX2MxdUY0WUJfbmpVdG4tZWVGX05VaVRrSl85ekp2UnN0WWl4N2lMcV81ZnR3Ty13X2R4U2VpR2x0X0ljZW1hQ09rb0I0R0d4UXd4RkxnamFXV1EzTVdXVjJuWC1uVQ?oc=5",
+        "title": "Could a Waymo take you to more parts of Houston this holiday season?",
+        "source": "Houston Chronicle"
+      }
+    ],
+    "body": "<p>Waymo is quietly widening its lane in Houston. Ahead of the holiday travel season, the Alphabet-owned robotaxi company is exploring an expansion of its driverless ride-hailing service beyond the stretch of the city where it currently operates, according to the Houston Chronicle. No firm date or map has been released, but the timing — just as holiday traffic swells and ride demand peaks — suggests Waymo wants more Houstonians to have the option of hailing a car with no one in the driver's seat before year's end.</p>\n\n<p>The Houston move lands alongside a broader story Reuters has been telling on its podcast: that Waymo and Uber, long cast as opposites in the robotaxi narrative — one the patient technologist, the other the scrappy platform operator — are converging on the same turf. Waymo has increasingly leaned on Uber's app in some markets to funnel riders into its vehicles, even as it builds out its own standalone service city by city. Uber, meanwhile, has been stitching together partnerships with a widening roster of autonomous vehicle makers, hedging against the possibility that it will not own the technology but will own the customer relationship. The result, as Reuters frames it, is less a two-horse race than a slow merger of business models, with both companies circling the same intersection of software, fleets, and rider trust.</p>\n\n<p>Why this matters goes beyond corporate chess. Robotaxis have moved, in the span of a few years, from novelty to infrastructure question: which cities get them, in what order, and under whose terms. Houston's potential expansion is a data point in that larger rollout — proof that Waymo's strategy remains geographic conquest, one metro area at a time, rather than a single dramatic national launch. Each new Houston neighborhood added to the service area is also a small referendum on public comfort with driverless cars sharing streets with cyclists, parents walking kids to school, and the usual chaos of holiday shopping traffic.</p>\n\n<p>The Uber convergence matters just as much to the industry's economics. If the dominant ride-hailing app and the leading robotaxi developer end up depending on each other — Waymo for scale and distribution, Uber for demand and logistics — the competitive landscape stops looking like Silicon Valley disruption and starts looking more like the airline industry's code-sharing agreements: rivals who still need each other's seats filled. For drivers, that convergence raises familiar anxieties about job displacement, even as both companies insist human drivers remain central to the broader network for now. For riders in Houston and beyond, it likely means more cars, more choices, and, eventually, fewer humans behind the wheel — a shift arriving not with fanfare, but one expanded zip code at a time.</p>",
+    "slug": "waymo-eyes-houston-expansion-as-rivalry-with-uber-sharpens-36d25d"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV1U4bWlDcUZ6aHcwa2JKTDE2SXZYamI0aTMxRnBuSDYwajh0c2RNb21jbGxiNmFYS3E5N2JNeHR2TUhjMlRhWGVWUnp0Y2ctNTF3VmRlbmJpaHBOdkZ2MkpWZDNKWUZ5enRkLWlHaWhabXVTWjI3dDdYbHRNbU9hS3NvLTJGdVhTNFdydVhoWEo1ODlNeFRhRmdIT19kSHRkejlKYkp0UTdxRkhUeFRCaXpJZFBwRU10cG9CN05FQnVITzYwN0Uw?oc=5",
+    "title": "Rivian Unveils D2 Driverless Vehicle for Uber, Launches Autonomy+ Software Push",
+    "source": "Inc.com",
+    "published": "Wed, 09 Dec 2026 21:22:41 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Rivian pulled back the curtain on its D2, a purpose-built driverless car for Uber's network, and the detail that stuck was a lost-phone solution rather than the autonomy stack itself — a pointed answer to a concern Uber CEO Dara Khosrowshahi had raised about Tesla's robotaxi plans. The reveal came alongside Rivian's broader Autonomy+ upgrade and AI integration push, part of a bid to stake out ground against Tesla and Waymo in the robotaxi race.",
+    "companies": [
+      "Rivian",
+      "Uber",
+      "Tesla"
+    ],
+    "people": [
+      "Dara Khosrowshahi"
+    ],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "ride-hailing",
+      "rideshare",
+      "AI integration",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV1U4bWlDcUZ6aHcwa2JKTDE2SXZYamI0aTMxRnBuSDYwajh0c2RNb21jbGxiNmFYS3E5N2JNeHR2TUhjMlRhWGVWUnp0Y2ctNTF3VmRlbmJpaHBOdkZ2MkpWZDNKWUZ5enRkLWlHaWhabXVTWjI3dDdYbHRNbU9hS3NvLTJGdVhTNFdydVhoWEo1ODlNeFRhRmdIT19kSHRkejlKYkp0UTdxRkhUeFRCaXpJZFBwRU10cG9CN05FQnVITzYwN0Uw?oc=5",
+        "title": "Rivian Unveils D2 Driverless Vehicle for Uber, Launches Autonomy+ Software Push",
+        "source": "Inc.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR1JkQUQzdFYtVkdPdnFhMFUybXVLdG1DbS1Mb3FfX3Rqb2hEaHlPV3FGLXdwN0lDeFJZTXdpalR1NnZmUDlYa3JKTlJvSzRiS0pEQ2ZSUFNJb2dRaTFqTjZ3SWlaQk9MY1FXR1ZnUkJyTnp2Z3A1anVHYWtFX29TbVp4OURzZlROSE81LTR5ajEwdk1CenNFd2lOZlhfSDhxNmJKOTdNdVV0UjdLelkzX2JmRVZUcXN3MWc?oc=5",
+        "title": "Rivian Announces Autonomy+ Upgrades, AI Integration, Driverless Rideshare Partnership",
+        "source": "MotorWeek"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObk9lLXRXRXdSdW5pRXVKZzl5UGdFVXM5cHU4LTdqeVBORlJYZHVxeW0tY3ByOWFXSHRvQlFoNmZvWHdJbVVDTjBnSGl2bWg0X0k2SEsxcEdMWXJNNW9QOHQta3JzcTBXNm1HVXk4RFJrdFUzOVcyTlBvRzlqTU1tU3J0R2lISl9Qb0xFNXdabXZLUHFyM0JCWGlUZXJrQQ?oc=5",
+        "title": "Rivian’s D2 Robotaxi Tackles Forgotten Phones — A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans",
+        "source": "Yahoo Finance"
+      }
+    ],
+    "body": "<p>Rivian pulled the cover off its D2 this week, a purpose-built driverless vehicle designed to run on Uber's network, and paired the reveal with a software push the company is calling Autonomy+. The announcement, made as part of Rivian's broader autonomy and AI integration rollout, positions the electric automaker as a new contender in the robotaxi race against Tesla and Waymo. But the detail that drew the most attention from onlookers wasn't the self-driving system at all. It was a feature addressing one of the most mundane anxieties of modern life: what happens when you leave your phone in the car.</p>\n\n<p>That focus was no accident. Uber CEO Dara Khosrowshahi had previously flagged exactly this concern about Tesla's robotaxi plans — in a driverless car, there's no driver to flag down, no one to hand your phone back to, no one to notice you forgot it on the seat at all. Rivian's answer, baked directly into the D2's design, reads less like a flashy autonomy breakthrough and more like a customer-service fix, which may be precisely the point. In a market where the hardest part of autonomous driving is now technically solved by multiple players, the remaining battleground is the unglamorous texture of the ride itself: the follow-up notification, the trunk that locks itself, the small reassurance that the machine is still thinking about you after you've stepped out.</p>\n\n<p>That's a notable strategic bet for Rivian, a company that has spent years building its identity around rugged electric trucks and SUVs rather than ride-hailing fleets. By building a vehicle specifically for Uber's network rather than retrofitting an existing model, Rivian is signaling it wants to be judged as an infrastructure partner, not just a carmaker. The Autonomy+ software push suggests Rivian believes its own stack — not just its hardware — can hold up against Tesla's Full Self-Driving ambitions and Waymo's years of accumulated road testing in cities like Phoenix and San Francisco.</p>\n\n<p>The stakes extend beyond any one company's balance sheet. Robotaxis have moved, in the span of a few years, from novelty to contested industry, with Waymo logging millions of paid rides and Tesla racing to prove its camera-only approach can scale. Uber, meanwhile, has hedged its bets by partnering with multiple autonomy providers rather than betting on one horse, which makes Rivian's entry less a single company's product launch and more evidence of how crowded — and how practically minded — this field has become. The companies that win riders' trust may not be the ones with the most sophisticated neural networks, but the ones that solve the small, human problem of a phone left behind on the back seat. For an industry built on promises of transforming transportation, it's a useful reminder that adoption often hinges on the boring stuff.</p>",
+    "slug": "rivian-unveils-d2-driverless-vehicle-for-uber-launches-auton-cacc1c"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOC0xeUd2emJZSjVJek84QWgzaW9DM2JObkQ4QzZpQnZlTV9ENDVQTGo3MFJremJQUXBPazFGdG1Kbkg3ZWxEVWtrUU51ajVvdXJUYXJMdGtLeDEyVmlyWG9ydmVXV0pYRHJBV1Y2cVhxd2pEeXpUWVgyLWZOb0lIN3dYb0swOU9wZ1dtWTdLUXJWaFk4Mzk5cllOLUk1aHdQNmxmV1JsVTN5bUE?oc=5",
+    "title": "Rivian announces new self-driving features, robotaxi SUV for Uber",
+    "source": "CNBC",
+    "published": "Wed, 09 Dec 2026 16:41:28 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Rivian is building a purpose-built robotaxi SUV for Uber, adding self-driving capabilities to its consumer vehicle lineup.",
+    "companies": [
+      "Rivian",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWlTckRrRnV3MHA4VFJESUl1ZHR0V2ktajFlQUZmSTFXMW5zY3FfaVFuZXNjRkFqbHBDVmpwcEYyZERDSFVBVXhQSGdXNXJ2YVhtVER5THBFQ1JPRTBDcVhEUTJlcXBfbmtjSGhPM0M3QmlTeGJmbkRxR2lhUXVSRnNsY1d0MXczei15Wjl4cENfZm9kV0p2cUs1dkxxdw?oc=5",
+    "title": "Waymo expands service area into North Tampa, Uptown Tampa",
+    "source": "Tampa Bay Times",
+    "published": "Wed, 09 Dec 2026 13:09:30 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo extends its driverless robotaxi service into North Tampa and Uptown Tampa, expanding its Florida footprint.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "geographic expansion"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81Y3dMMmxJbFRRUnEtQXBaQVplOHk2TEwzd1FncTVxb3RGWDREelhmNmNQbnZ5dkdSTkg3MWNfbzBrZjdfVFFZaTNYc2x1SVdraXNYakpDODI2WXQ0T29qLUFWRUEteGRHcmNSdy1BUkRCb3RUODFRa3RpUXJGZw?oc=5",
+    "title": "Tesla’s Self-Driving Cars Get in Multiple Crashes Immediately After Debuting in China",
+    "source": "Futurism",
+    "published": "Wed, 09 Dec 2026 18:05:23 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla's Full Self-Driving beta experienced multiple crashes shortly after launching in China, raising fresh questions about the system's readiness in unfamiliar road conditions.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "safety",
+      "China market"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByMklVODlsUVVGMk1objhJNl9HX0ZuUlU4ZVE5UGdVSHVpeUVSWUNmbUpmRXIzU2Y0Wkc1LVBVUllzWnBoZTJreVVIa1ZmcWYwSEE?oc=5",
+    "title": "Nearly 30 Waymo cars line up overnight outside Miami home blocking driveways",
+    "source": "ABC7 Bay Area",
+    "published": "Wed, 09 Dec 2026 21:26:23 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's robotaxis created a traffic jam outside a Miami home by accumulating in a line that blocked driveways overnight.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "deployment",
+      "urban operation"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObk9lLXRXRXdSdW5pRXVKZzl5UGdFVXM5cHU4LTdqeVBORlJYZHVxeW0tY3ByOWFXSHRvQlFoNmZvWHdJbVVDTjBnSGl2bWg0X0k2SEsxcEdMWXJNNW9QOHQta3JzcTBXNm1HVXk4RFJrdFUzOVcyTlBvRzlqTU1tU3J0R2lISl9Qb0xFNXdabXZLUHFyM0JCWGlUZXJrQQ?oc=5",
+    "title": "Rivian’s D2 Robotaxi Tackles Forgotten Phones — A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans",
+    "source": "Yahoo Finance",
+    "published": "Wed, 09 Dec 2026 21:08:35 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Rivian's D2 robotaxi addresses forgotten-phone concerns that Uber CEO Dara Khosrowshahi previously flagged about Tesla's autonomous plans.",
+    "companies": [
+      "Rivian",
+      "Uber",
+      "Tesla"
+    ],
+    "people": [
+      "Dara Khosrowshahi"
+    ],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXNqSUN4Z2lXd0d3U2dYVXRwZVhNZkZvdDlTYTFvUXFydlljQUw2ZzVGb3ZXN2VxUjJVUFlZRmhwM0pITXZSV0EzYVNobENZT05lQjIydXdEbkw3QzZRd1VqTVJJalEzRlFIQXJtNzhucUhTTlhwTHFXOW5tLWNSR3NKb3dWU3Y5SkZ3TWVUdzBoQdIBlwFBVV95cUxQYkVZc1piOXJQWmNNSVMwUEhoX2M1OVdWdWgzcnFVUTFkY1BWWS1lWHhzZlFZaTlEWXFOd0pxVjJBVWQ5enQxdTFXS2NBejByYVB3OTF0WF9YVkdKSnVoWW5IQUxrZm1uR2dfa2RSb2FJY2hqaVpQbExuM3o5SzlLdkdSdVVSUGxFcEdLdjlsNzQ5VjN0M0dB?oc=5",
+    "title": "Waymo autonomous ride service expands farther into North Dallas",
+    "source": "FOX 4 News Dallas-Fort Worth",
+    "published": "Wed, 09 Dec 2026 19:34:10 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo expands its driverless ride-hailing service into additional neighborhoods across North Dallas.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "ride-hailing",
+      "deployment"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSjRiT3Mzd3BxUHQxVW5Sd3B2NGRhYVRoUEtKc0RleU1kSi1kZFU1cUpvV3ppaWFjS3ZIellfQWIwY3VwUnVZWDIyaGxibjFQU21PV0NtZVNaRjJoaUNydmVCTjg1N28xcGoyTWpyQVFJRzZjRFJQN01rUHdYYk1IODBDeTdQbDN0YzhWdjdBT3hrbmFHNEtBd0w2ejN1dXpBRmEwUVlBeVJCRUJ3QkEzYi04RDVId1pNeVc2bjFObHduR3g4LUNEY1Y2ZVU?oc=5",
+    "title": "Tesla's Cybercabs hit the road starting Thursday, creating competition for Waymo driverless rides",
+    "source": "CBS News",
+    "published": "Thu, 10 Dec 2026 04:34:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla launches Cybercab driverless rides Thursday, entering direct competition with Waymo's established autonomous taxi service.",
+    "companies": [
+      "Tesla",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous taxi",
+      "rideshare"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10QV9FZUoxTFE1ek14WnAzX2RQd1J5WTZ3akp1end2a3N1MnlTaGM3VjMxX04xcUlwSUNnN1BPN0w1WEIydTZodE5VcnI1OEZPWXloVVNLenUxVTloSncyMXB5cmxleE54YUd5aGo0eDVuV3dySnV2cVlOMHc2aEU?oc=5",
+    "title": "Rivian Announces D2 Driverless Ride-Share Vehicle Alongside Some New AI Features",
+    "source": "Edmunds",
+    "published": "Thu, 10 Dec 2026 01:43:45 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Rivian unveiled the D2, a purpose-built driverless ride-share vehicle, adding a new hardware chapter to its autonomous ambitions.",
+    "companies": [
+      "Rivian"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "ride-share",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yZ194aFRraXc5SnliaWlKZmE2bHhYek1fYXBkN1gyRDFDTk1VUzdtQWRfM2MtUWMwOFZPUnRzR2RpOWJxQ05Hb3JfYmxES21jOFNDTkRCdVg2Z2UxSHUzLTBB?oc=5",
+    "title": "Waymo Nearly Doubles Where You Can Hail a Robotaxi in Tampa",
+    "source": "TBBW",
+    "published": "Wed, 09 Dec 2026 16:04:20 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo is expanding its Tampa robotaxi service to nearly double the available pickup-and-dropoff zones.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "ride-hailing"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRGduSW9CR2VtQjg4a1pDWFhhbzZodE5pRWdhNjNJa3lHbzl6RVRnd0RhbWRKMk50c3BjTy1YeG1lUGR0b25YRGljYkY4U2Q4Nmo0bGdkRXMxbkk3aVlHNHJUeW9jZUZRS3hfQnk3NG5tYkR3UnRhWHRVY1BQQ3Y1Y25mOUJQV2hWZGs3elVGdnE?oc=5",
+    "title": "Tesla Pushes Robotaxi Rollout Into Miami and China, With Mixed Results",
+    "source": "CBS News",
+    "published": "Thu, 10 Dec 2026 01:00:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla expanded its driverless ambitions on two fronts: Cybercab robotaxis began commercial runs in Miami, the company's first deployment outside tightly controlled settings, while its Full Self-Driving beta hit multiple crashes within days of launching in China. The split outcomes underline how Tesla's autonomy push is unfolding unevenly across markets.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "safety",
+      "China market"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRGduSW9CR2VtQjg4a1pDWFhhbzZodE5pRWdhNjNJa3lHbzl6RVRnd0RhbWRKMk50c3BjTy1YeG1lUGR0b25YRGljYkY4U2Q4Nmo0bGdkRXMxbkk3aVlHNHJUeW9jZUZRS3hfQnk3NG5tYkR3UnRhWHRVY1BQQ3Y1Y25mOUJQV2hWZGs3elVGdnE?oc=5",
+        "title": "Tesla Pushes Robotaxi Rollout Into Miami and China, With Mixed Results",
+        "source": "CBS News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81Y3dMMmxJbFRRUnEtQXBaQVplOHk2TEwzd1FncTVxb3RGWDREelhmNmNQbnZ5dkdSTkg3MWNfbzBrZjdfVFFZaTNYc2x1SVdraXNYakpDODI2WXQ0T29qLUFWRUEteGRHcmNSdy1BUkRCb3RUODFRa3RpUXJGZw?oc=5",
+        "title": "Tesla’s Self-Driving Cars Get in Multiple Crashes Immediately After Debuting in China",
+        "source": "Futurism"
+      }
+    ],
+    "body": "<p>Tesla's driverless ambitions took two diverging paths this week. In Miami, the company began commercial operation of its Cybercab robotaxis, its first deployment of driverless vehicles outside the choreographed conditions of a test track or a geofenced pilot with safety monitors at the ready. Thousands of miles away, in China, Tesla's Full Self-Driving beta was involved in multiple crashes within days of its launch there, according to Futurism, reviving longstanding doubts about whether the system can handle roads it wasn't trained on.</p>\n\n<p>The contrast is the story. Miami represents the culmination of years of promises from Tesla and its chief executive, Elon Musk, that the company would leapfrog competitors like Waymo by selling a vehicle — the Cybercab — with no steering wheel and no pedals, built from the outset for a driver who doesn't exist. Getting that vehicle onto public streets as a paid service, even in one city, is a milestone Tesla has chased since Musk first unveiled the concept. It suggests the company's regulatory and engineering teams have cleared enough hurdles to let the cars operate without the safety drivers who have shadowed Tesla's robotaxi tests elsewhere.</p>\n\n<p>China tells a less flattering story. Full Self-Driving's debut there ran into the kind of chaotic, improvisational traffic — scooters weaving between lanes, pedestrians stepping off curbs without warning, driving habits that don't match the patterns Tesla's neural networks learned on American roads — that has tripped up autonomous systems before. The crashes, arriving almost immediately after launch, are a reminder that the software underpinning Tesla's self-driving push is not one universal product but something closer to a set of regional dialects, each requiring its own fluency.</p>\n\n<p>For the robotics and autonomous-vehicle industry, the split outcome matters because it undercuts the tidy narrative that self-driving technology, once proven, simply scales. Waymo built its reputation city by city, with heavy sensor suites and a cautious, incremental expansion; Tesla has bet on cameras, machine learning, and speed to market, expanding into new geographies faster than rivals and absorbing the stumbles in public. Miami's launch will be read by investors as evidence that approach can work. China's crashes will be read by regulators and skeptics as evidence of what happens when it doesn't.</p>\n\n<p>The stakes extend beyond Tesla's balance sheet. Robotaxis promise cheaper transportation and, eventually, fewer traffic deaths — but only if the public trusts them enough to ride, and only if regulators judge them safe enough to permit. Every crash in a new market becomes ammunition for critics and a data point for policymakers deciding how much latitude to give these cars. Every successful commercial launch, meanwhile, inches the technology closer to ordinary life, the way ride-hailing apps once did. Tesla is now running both experiments simultaneously, in Miami and in China, and the rest of the industry is watching to see which result travels further: the confidence of a working robotaxi, or the caution born of a crash.</p>",
+    "slug": "tesla-pushes-robotaxi-rollout-into-miami-and-china-with-mixe-a3187d"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR1JkQUQzdFYtVkdPdnFhMFUybXVLdG1DbS1Mb3FfX3Rqb2hEaHlPV3FGLXdwN0lDeFJZTXdpalR1NnZmUDlYa3JKTlJvSzRiS0pEQ2ZSUFNJb2dRaTFqTjZ3SWlaQk9MY1FXR1ZnUkJyTnp2Z3A1anVHYWtFX29TbVp4OURzZlROSE81LTR5ajEwdk1CenNFd2lOZlhfSDhxNmJKOTdNdVV0UjdLelkzX2JmRVZUcXN3MWc?oc=5",
+    "title": "Rivian Announces Autonomy+ Upgrades, AI Integration, Driverless Rideshare Partnership",
+    "source": "MotorWeek",
+    "published": "Wed, 09 Dec 2026 22:45:59 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Rivian is rolling out Autonomy+ upgrades and partnering on a driverless rideshare service, betting its software stack can compete with Tesla and Waymo.",
+    "companies": [
+      "Rivian"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "rideshare",
+      "AI integration"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXNIYkExRkFUVE5GeVlPXzBBNzRfdk91bG5jTnhGLVVDSUNqNU5oSWFNTXV1YWhBYXFpNlFYcnJjcUtEN3pZMElJRHJILWRFaXhaaFhPY3lQSzZOcm9xSDNrQU0xcXBfZk9DODVFRl9tTUhUcUE2aWxqXzdDejFPMkNUbHdqT3Q4WHJuOFBZRS1EX2ZIam9OTjZIVHI1cTBJMFRRUXlNZlhyakQ0c1FLeDE2MWpPUQ?oc=5",
+    "title": "SAFER Texas showcases autonomous drone technology to improve wildfire response",
+    "source": "KXXV",
+    "published": "Wed, 09 Dec 2026 18:48:30 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "SAFER Texas demonstrated autonomous drone technology designed to accelerate wildfire detection and response operations.",
+    "companies": [
+      "SAFER Texas"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "wildfire response",
+      "emergency response",
+      "public safety"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMG84MEJ4NkFJUXFaU1RKSU8tZVNwWUdSY3lhZV81UXRPeUZ0ZlVUNm8tVEZEeGc5NTZSdkFyVDRibEk2Rzc1cUY2bzlGMFcxYlNaSE1pWkR6SnJMa09iTzNQTzkzdHpCcTZfQTdfVUFXYVFBRm1jbXlIN3pEM2kwNV9YUVp0LXdxdEwzUnJnVHJRS1J1azVzVWdhNkhYMUQwNmZudnV4ZzlHZkpBOE16ZHNHWHJjbmYtRUhoTUtYelRXREt5elZVOTVPcXZGckRUaHE0aEpnbWNJOVl3UUpPSjFpZF9GeDA1NzZ5WFNEdFAwdTNOdVphSHdPRms4RUNNWWp6UHJCaWtzanh2UTlhT3dR?oc=5",
+    "title": "Autonomous drone aiming for 350 km/h among first projects of Czech university's privately funded interdisciplinary grant",
+    "source": "Democrat and Chronicle",
+    "published": "Wed, 09 Dec 2026 14:19:23 GMT",
+    "topic": "Drones",
+    "category": "research",
+    "one_line": "A Czech university has launched a privately funded project to build an autonomous drone capable of reaching 350 km/h, marking one of the institution's first interdisciplinary efforts under a new grant program.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "high-speed",
+      "research"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN19iQzJud2MxLVdKbTRZZmc1RUtJYzE2N1BvTF9QUFJQSW43MEdkckd4SE83dmE0SlFralV0ZGVCQUY1ckdLRnZVQUVIZzZiNUtFUzJBcUNRTDJEd1QyQ0N6a29JeE0xVlo1aXp2NElVUkJlRjBFRmgtemk4aF9IR1paQVg1X25STkJsVHpwRVZSbUp4VkJEb1dkNTBoZHRMRzE0a2pHRjVSNFQya3VfWWRlVk05cWNpNmd3a1pKLUVwZUZ3SVRN?oc=5",
+    "title": "Shell tests autonomous offshore drones to speed post-hurricane restarts in the U.S. Gulf",
+    "source": "World Oil",
+    "published": "Wed, 09 Dec 2026 16:35:24 GMT",
+    "topic": "Drones",
+    "category": "research",
+    "one_line": "Shell is testing autonomous offshore drones in the Gulf of Mexico to accelerate platform restarts after hurricanes.",
+    "companies": [
+      "Shell"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drones",
+      "offshore",
+      "hurricane recovery",
+      "infrastructure inspection"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcXIyVmREb3hSVVQwSjFnNnBMcnliVmQ4dnRBSXh3c2VsV3lZZlBBWDlvYThDWW5xSDdKdUtXQUtOOThvYzZROGcyeTU5QWFVNkQ1R01FQ3lHMG1XMUFLakxvZlEzVUZZTVZMQ01aR25uS3FFSkV5S0dSR21ocTk4UnE1aGNpOFlJNUxtN0hJdW5EZ29YYWEtSllIM1dWS2NMcGhBSkJKRjBmT0F2UFljMlBYSTFvM3BmWW5oOVQxV0ZYUHBaQUFNSU5xSExDWTNKdjhXeVc1cTJIRnB2VHpaNWlEdUJ1amhEQkFxUEItaXBUSDhpby0xbdIB_gFBVV95cUxQQ3BmWll0ZV9td201aHNzV1RKaEFja29yb3NIRFNrbzY0QjdPTk9ERW5tUjVQQmZNdU40b3RuaGZrVWNZTG9RTVBkTXQ0MzN5ekJNSU5RcHBLQ1J1bFdNOERJdmZqd1JnNF8wSW1mM3lmSHlEWFYwRS1uMUhmZDE4c29ZbTkzOHZXdWpxeFZIQjNhLXZPRkpJUF9yd1Z3V0JrcS1Yd1ZPOTNhdGU4eUM4TFF5ZzZad0YxLXV3NmM2cnNhNmJfRWNzWTB2d1RWTzA2TzNsUkhRa242NGlEWGp0WTBfZmhVQnVxRzVNdDVFbDJsbUpQeWFMMTB1MDZjUQ?oc=5",
+    "title": "Zen Technologies unveils autonomous drone interceptor VYOMRAK at Raksha Expo 2026",
+    "source": "ET Manufacturing",
+    "published": "Thu, 10 Dec 2026 03:59:53 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Zen Technologies unveiled VYOMRAK, an autonomous drone interceptor, at India's Raksha Expo 2026.",
+    "companies": [
+      "Zen Technologies"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "drone interceptor",
+      "defense technology"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxObTg4QlhCcFhTUWIyOFZIZWJ0ZV9TbkxJT2VUcTdRNTJfTm4tb01sZE9Na3BKRDRHRHJKaTlvNnU4TjRrSHUwNUJkZmJXY3VvRHdUeGl6eWdTcTBaNWQtWkdNSlVkbWVxbGw1Wll2ZDllX29MdWI3T09SelZZTl9wU2J1RHFoaTMzQjdTTDR3Z29LUFF0V0IyendmeTJqQXFqRWJ0U0M0blBBT1ZLRXNIek93TVgtb2ZVS2xhQ3Fsc09hWldiS29COHhuVFp3Zm8xd25mRkEzQVpkSFk4WWNlTzNZLWM2MnZRSEpEYUVCTnBwVnVsOHRna0JSa1QtbFdCcy1iNk5UMUVjSkdaa1E?oc=5",
+    "title": "ZenaTech (NASDAQ: ZENA) Launches AI Semiconductor Development Program Incorporating Post-Quantum Cybersecurity for Autonomous Drones",
+    "source": "USA Today",
+    "published": "Wed, 09 Dec 2026 19:29:20 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "ZenaTech is developing AI semiconductors with post-quantum cryptography hardened against future quantum attacks, targeting autonomous drones.",
+    "companies": [
+      "ZenaTech"
+    ],
+    "people": [],
+    "themes": [
+      "drones",
+      "autonomous",
+      "AI semiconductors",
+      "cybersecurity",
+      "post-quantum cryptography"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU0tmdXdzdFVSY2Vsc2M0VjdhRFNEbXRmZlhra0tsRDB0cDNrV2h6d3VHdVdkVmhRb1RBODNnR0Q3X3BGR010cVJMYkpJRmowS3VDZWx0X2dEUWs3Q2hELXZrckNzZ1U2bi0wQTZmaFMxZHI1dUVQQ2NjYkdGa1pmOFBta0pCaC13VFg5RUpSUkxiR3ppYjhlOEJMRnBxQUlaMU0zVU92WVh4ZFVvLURpTXhqb1AxQl9OWEZwVlFkS2VTczZNbkk1blBR0gHPAUFVX3lxTE1TOFViZTVJcjgyQjZfeUpQMnlzRDlTZFU1SHJVVjZ4M0xoYjBaal9xcUQ0MGt6c3pOaGJWbk4ySW5iemZiaDFieXFWaGR2Y3JQdDV4aHV3Q2Y3cjlCTW4xT3lkWU5QMjNrSkZWXy03S2FiT1FNR1dOLWFZZFN5VW5BT245NllIQnVhb3h4ZzB6NTZIREhDekl4U21MUk82WlRPRUFwVk5sTzhLc3dDVkx1RjhHSzhmYTVDajBfLVctdVdjeHB4dFQwTWpZUTRIWQ?oc=5",
+    "title": "Hyderabad firm unveils ‘autonomous drone-killer that can take on swarms’, claims a 1st for India",
+    "source": "ThePrint",
+    "published": "Thu, 10 Dec 2026 00:30:08 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "A Hyderabad-based firm has unveiled an autonomous anti-drone system designed to neutralize drone swarms, marking what it claims is India's first such capability.",
+    "companies": [
+      "Hyderabad firm"
+    ],
+    "people": [],
+    "themes": [
+      "drone defense",
+      "autonomous systems",
+      "counter-UAS",
+      "swarm technology"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbjlaYjdRYlY3cWswcmVHdC1rVkc3SHFmR1BmaTNrcHAxUTJLOVlPcnVBcTFWSExOTlBXV0ZsTVlrdmo4bjBWenY3eW92SWJjNWh3UzBscmdPMDhMOHA5WElOcjdnV1N0WjdXUjM2WWJFdUJubklna0dmMC1tR3NkTEtxVV8zdXlremo5cnJlcWs2cUxrSE1IQnl6M1QwRGwx?oc=5",
+    "title": "Line Crossed? Fully Autonomous Drones Kill Russian Soldiers",
+    "source": "Small Wars Journal",
+    "published": "Sun, 06 Dec 2026 08:00:00 GMT",
+    "topic": "Drones",
+    "category": "opinion",
+    "one_line": "Small Wars Journal examines the deployment of fully autonomous drones in Ukraine and raises questions about the military and ethical implications of autonomous weapons.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous drones",
+      "military deployment",
+      "autonomous weapons",
+      "ethics"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGN1UlNOc1BIVUl1NmhCd2loZGVSTHd2VlJKR1hYaERETGNuVTZtYlZHdG5qNDRtNVAyX05IS0hPRzU1YUp2NlR3cjRqcXBicHNiZDJLN2tpcDNVUVNhVEVTcHk4ZElUa3NVbXlzZnBuOGZSRlNYRmFYQWNvSG5URzJhZzV5YjB1c205YlJudWJiVzhRU0hOclFEQUZqdnp4S1ZEVFp5Q0JsUlpaUkY4?oc=5",
+    "title": "Denmark fields BLAZE autonomous interceptor on mobile counter-drone vehicles",
+    "source": "sUAS News",
+    "published": "Wed, 09 Dec 2026 12:37:09 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Denmark has deployed BLAZE, an autonomous interceptor system, on mobile platforms to shoot down hostile drones.",
+    "companies": [
+      "Denmark"
+    ],
+    "people": [],
+    "themes": [
+      "drone",
+      "autonomous",
+      "counter-drone",
+      "interception",
+      "military"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSHRRMnNDNXItLXZMaUR4UzhoWXhOZzlYRmJ2WEJvSTJjNDE1cGFsdkNpdUNTaXFaaE1VRHVNQmktbnNvWGgtbk84eHNEYU5IalFVSjdmVC1iY3QzNlBlVkJEbVptYTl2T0hrUXc1SFBpQlZfVVRBbG5HeS1tbzhkM1pSelBpS3l6SC1JZzBCYnFIS3NjR0Q3Vg?oc=5",
+    "title": "ZenaTech Plans Quantum-Resistant AI Drone Chips",
+    "source": "grafa.com",
+    "published": "Wed, 09 Dec 2026 17:03:00 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "ZenaTech outlines a plan to develop quantum-resistant chips for AI-powered drones, a future-focused move that remains vaporware until actual hardware surfaces.",
+    "companies": [
+      "ZenaTech"
+    ],
+    "people": [],
+    "themes": [
+      "quantum-resistant",
+      "AI",
+      "chip design",
+      "drone",
+      "security"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51bWdEUkVzSjVHNGY5VDhlM0VxOHRKQ0hJamlSVVM0cUxVSmpCdG1hZkFIaWhlX1cxdFVXSHEtQ19XWEpCRmpDcUxnRWM5UWdJdGo4?oc=5",
+    "title": "India’s first autonomous drone hunter: VYOMRAK kills drones without a direct hit",
+    "source": "شبكة تواصل الإخبارية",
+    "published": "Wed, 09 Dec 2026 07:07:58 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "India has unveiled VYOMRAK, an autonomous drone-hunting system designed to disable airborne targets without requiring direct impact.",
+    "companies": [
+      "VYOMRAK"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous",
+      "drone hunter",
+      "counter-drone",
+      "India"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZUxHTExYYVI2NzFXUnl1Z1pveEtmVVBUd2Vyc2Y5Rll6MlZvZ3p3dW5zemxmLXJPWTNmclhNaDMzUXNWbURMUkk0VTh6Q3d1d1FfeXRCWnhJRnRSc2xfaDgxTkRCRkVfTWx1LWd2S0UtQWladG5sQWphVTlKX0V6Y0RHZEhZRk01RlNfVS0tT0d5MWt3MGNFSTdYaXZBcW8w?oc=5",
+    "title": "Shell Completes Autonomous Drone Flights From Gulf of Mexico Platform",
+    "source": "IndexBox",
+    "published": "Wed, 09 Dec 2026 17:41:38 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Shell has completed autonomous drone flights from an offshore platform in the Gulf of Mexico, testing unmanned aircraft for inspection and monitoring in remote energy operations.",
+    "companies": [
+      "Shell"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drones",
+      "offshore",
+      "inspection",
+      "Gulf of Mexico"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0RLYUpiYVRuVWtTYTRBZFR3Y3BWU0toYkxMWUlyYVJLb1BjdUY3bTJXbVRGT1BEMFdmam8xOXktdXNFLUE2X1RWQTRNWHdPbklxNjZKM1l5Mkh6WGI4dTNPdG8tcE5qV09UWno0QTFYclVtLXJZWmhWOFd1eVgtV2hDU1VBR0lMdDdJTXN2R2FzYU1KVmtweHcxako5LW5LclNDVzBSdjhwSnlkNFE?oc=5",
+    "title": "Air Force Confirms Seven Firms Picked to Advance Reaper Replacement Design",
+    "source": "Air & Space Forces Magazine",
+    "published": "Mon, 07 Dec 2026 21:14:50 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "The Air Force selected seven contractors—including General Atomics, Lockheed Martin, and Northrop Grumman—to develop concepts for a next-generation hunter-killer drone to replace the aging MQ-9 Reaper.",
+    "companies": [
+      "General Atomics",
+      "Lockheed Martin",
+      "Northrop Grumman",
+      "Raytheon Technologies",
+      "Boeing",
+      "Textron",
+      "Sierra Nevada Corporation"
+    ],
+    "people": [],
+    "themes": [
+      "military drone",
+      "Reaper successor",
+      "unmanned aerial system",
+      "defense contracting"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQazV4SkJUZExIZXlVY1JTM2NDWElfVDFLaWJ5Y3V4Qzc5TnVnclUxazQtc3V2c1dadTNoelFndUVmOHU2SVhkZ1JSWWk5N3BnTzA0eU9DSnFYaTFVT1lHMGNBa1Q2RVhpby1nNDE3QTB5N1ZwU0NqWXNlYy1VYXJoemFIQkZnOEwwb3VDaUpKM2s3M1cxZWI1QUhxZmN0VFpoSjZJSldjSDlGVHF4RmdWVFh1bnhvbmlhWlAzdHA5ZVZLaWZDNVNUUWc0YUQyMzd1X2tsUnVvQ3FOMTREV2ZTMWxoM3EycHVKWXhUd0dhaFZSZE5D?oc=5",
+    "title": "Baykar K2 Gözükara drone completes autonomous takeoff from unprepared runway and strikes targets with MKE munitions",
+    "source": "ssbulten.com.tr",
+    "published": "Wed, 09 Dec 2026 17:59:53 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Baykar's K2 Gözükara drone demonstrated autonomous takeoff from an unprepared runway and struck targets using MKE munitions in a new operational test.",
+    "companies": [
+      "Baykar",
+      "MKE"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous flight",
+      "unprepared runway operations",
+      "armed drone",
+      "precision strike"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONjFwa2V6SjJ4c1E3enMyNnZ6amtpZnByTGpmZFZQSmhPZkVyYmNhQjRwWEttVk9WNGFGM2FJN25SVkxnTF9qM3B2dTZTQTFqeFk0UXhRWldyZktfMV9TcGlNYjFCSnNuVTdRTGxXa3FjSXItOGF2eTRzMDRkQ0lQQ0RB?oc=5",
+    "title": "Inside Neuralink’s brain-controlled robot arm",
+    "source": "The Robot Report",
+    "published": "Thu, 10 Dec 2026 00:00:46 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "other",
+    "one_line": "Neuralink demonstrates its brain-computer interface technology applied to robotic arm control, though the article remains a descriptive overview rather than announcing a concrete milestone or trial result.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural prosthetics",
+      "robotic arm control",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZ0lTWlYtbWVKbFJkdjQ3YndFMng4UEFsRWR1RzFpVTVpRzJIWGdhbEd5SWwtSHh5NkdvdkNfWEN2X0MybXVuOUFHZHFyQVlFWVVZZV9OaVM3VHJjWG5FWWlaQzVZZEY5d0VoYnJ1YVhYZjBEX2t1eWRjWGwwN3F6WVFtZzA4SG5mNnUydjFGcW1jUTJ2cFlIYkFTS09weFhwQVBKWnZBY256LTNITFcwOUt5eEwzMkN1bkZxbGtxc2YtSmFyZTFFMGVhWFNTVHY1WVBpUHg2eDhSbjhsVmdUeHB6ZzVuWTNnVDRxeHVpWjQ2WS10?oc=5",
+    "title": "Kaon Brain Implant Start-Up Launches With A16z-Backed $265M In Funding",
+    "source": "Medtech Insight",
+    "published": "Wed, 09 Dec 2026 22:31:16 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "funding",
+    "one_line": "Kaon, a brain-computer interface startup, raised $265 million in Andreessen Horowitz-backed funding.",
+    "companies": [
+      "Kaon",
+      "Andreessen Horowitz"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "medtech"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT25wbjVoNklXbm1XQTlXbEpJcEpBbnZGRl9NRTlsSWJ5alBmSVZSUG1KeXdIQldWUnFtdl9oODNILW13TDc1LUNnTl9iSVd4QlhwRVFyZmNGQWhpbHRQYjhqMWdkUnl2WUlmM29kbFUwSFQ4djdwbW9kUE9rNmYybTNldGN6T3pwQzFDVFhOZDAwcjFQQUJEVHRtdk1ZQldtSTBtVXV5RDZkdw?oc=5",
+    "title": "Star Brain Surgeon Takes on Musk’s Neuralink With Andreessen Horowitz Money",
+    "source": "The Information",
+    "published": "Wed, 09 Dec 2026 14:04:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "funding",
+    "one_line": "A prominent neurosurgeon launches a brain-computer interface company backed by Andreessen Horowitz, positioning itself as a competitor to Elon Musk's Neuralink.",
+    "companies": [
+      "Neuralink",
+      "Andreessen Horowitz"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "neurotechnology",
+      "implantable devices"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaUhtWV9qWFhsQ3AyclR0dG14TFNCQ2MwekdOb2lIY1RyV3NKcVdCNzBYZ2pOSk04aWhSVV9GaE0zcXhVMVNFbHVuUUR1RHdwUDZQWWtJT2lEaTFzTlplb2VwMms3T2RfekJQbjFNOVVHeVAyaEpSTURKelA5VUR1NmlkR3FNcGlyY0U0UA?oc=5",
+    "title": "Brain-computer interface startup Kaon launches with $265M",
+    "source": "MassDevice",
+    "published": "Wed, 09 Dec 2026 15:39:45 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "funding",
+    "one_line": "Kaon, a brain-computer interface startup, launches with $265 million in funding.",
+    "companies": [
+      "Kaon"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural interface",
+      "startup funding"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3NNeFljeWEwakdOWUs4LUVrYnNrcGZpU1FUSHd1bW1xd1dDNTNIZXZuWEN6SHhuZE15VjMxanNhQXpnTV9GN0R1MWFjQXR3ejBUT1ZyVDBrMS1xV0VBdGphNTNSVGRaSklham5VbnpLWUVib204RjFHWUQ2eXNBSTNPUU1fY1hZdWRSd0JlQWRUVEF4SlNxbWRR?oc=5",
+    "title": "Brain Implant Startup Kaon Launches With $265 Million",
+    "source": "The Defiant",
+    "published": "Wed, 09 Dec 2026 16:59:20 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "funding",
+    "one_line": "Brain-implant startup Kaon emerges from stealth with $265 million in funding to develop neural interfaces for medical applications.",
+    "companies": [
+      "Kaon"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "medical device"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOW9kZjFiSTNUc0NJWlYwbjlueEQ5ZkR2Z0ZpMHNWcXVyakl4MGR5VFFCWnhLd1I5T3hqQnUxVjJwUER4eHY5U3ZMd1FwaFhqWkR0VUZwVTNEcTNWTGVYYVdSLUpXRXRRTlo4dUNNNGRiWlZsR2NVRm9YcERMRG1WSHhUSkxpZTVOM2hqTXJITWpibGI2bi1jRWtjZ3FGb1ZfVjhxNDVCakZURmgyQ1NNeWg2dmxrbmNRNU9HSjZFdDBjYkhtOGtzZDhScGhxa1ZCRUJpT21CR2ZTU1QxVmllbklB?oc=5",
+    "title": "Neuralink Patient Uses His Mind to Control Robotic Arm, Feed Himself and Pick Up Dropped Objects",
+    "source": "Benzinga",
+    "published": "Wed, 09 Dec 2026 10:35:37 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "A Neuralink patient has achieved real-time control of a robotic arm through a brain implant, demonstrating the ability to feed himself and retrieve objects—a milestone in practical brain-computer interface applications.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "robotic control",
+      "assistive technology",
+      "paralysis recovery"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUhhbEt0UUlma0xVT29fSE0ySGVmdG1iVU1uU2ZiUkxyQlhEZG50SEhHTWF4NU9vNFBPSVhJZFo0bDNRY2ZjVFlGNUpaQTF0Njk4dWYyRUN0YmpXUEFBR1ZZVzZwS212SEl2aHVrVGFDSlk4M25EcTdDTVFIV3hwMDQxaENfNG9NNFI3UkVtQU5rN3c?oc=5",
+    "title": "Neuralink implant helps paralyzed man use robotic arm to bring a drink to his mouth",
+    "source": "Interesting Engineering",
+    "published": "Wed, 09 Dec 2026 11:47:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink's brain implant enabled a paralyzed patient to control a robotic arm well enough to drink from a cup, demonstrating the first practical use case for the company's neural interface technology.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "robotic arm",
+      "paralysis",
+      "motor control"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwanZ3WEE3X0VoRUZrX19DSXVsblkzVW1zZUY5YkxxU1FkOWlkNG1yZG9aYnJzOC1qakViUVFaQS0xSlJYeXotZkF6SmxmdmpEM3EwS0p1emY1T1dmbHlEejc1amMybFBRblpkSnJWVVRLMURyVkE?oc=5",
+    "title": "Neuralink Patient Controls Robotic Arm With Thoughts, Feeds Himself for First Thanksgiving in Nine Years",
+    "source": "BigGo Finance",
+    "published": "Wed, 09 Dec 2026 10:55:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink's first human patient used a brain-computer implant to control a robotic arm well enough to feed himself at Thanksgiving, marking a functional milestone for the company's neural interface technology.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "robotic arm control",
+      "assistive technology"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWNKQU1iZHV0Q0F4cTEtb29kMmpHdVo4Ykw2WkNCTkJzMFU3UElCNmVjUWJpVDF4MWc2cFJsZU82eDltajVNNWlUbjBfWVV3Zm1BODBzMzZ3NGxydzI2Y2IxSmhmOGhjTk4xWDZqWi1hXzRBMmV1TzM0WS0zZm1yQUVMd2JsTHVXNy03ZDNnVVctcEhYdVRZbEE4MmtYaGtqWElxeUFNVzRDU1E2dkd5LWtRZ0k?oc=5",
+    "title": "Paralyzed Man Uses Neuralink + Robotic Arm to Eat and Drink on His Own",
+    "source": "Tomorrow's World Today",
+    "published": "Wed, 09 Dec 2026 16:48:59 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink's brain-computer interface enabled a paralyzed patient to control a robotic arm well enough to feed himself, demonstrating a practical application of the technology beyond laboratory proof-of-concept.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "robotic arm",
+      "paralysis",
+      "assistive technology"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQWYwdW9DQUVpUC1Ydi1aQ18wc0k4WXF0a0Q3U0RrZ01QemZqNDJPM2VwVGJxbHJSLXo0VWJWbjJZa1duSzBUVTNxajRDUm5kcG92Q2NvWnU2RWJpQ1lJUnpHYVZNX09GelJyQVJhVXZ2aUk3Q1RfdjhGMkhuSVAxWTVQMEQxS1BzLXhtWmdFVmhDTXFnMEFjckIySjZWMmdYR3FCYU1HS0FJV2wwYTU1bXh4bTZqVGFOX0JDakJhOFBKZjNScU9ULXZxeXA1WGR1QVJyV3N6Z0pQMW5zamxnNlJWLXRJRHZ5MHc?oc=5",
+    "title": "Neuralink Patient Uses His Mind to Control Robotic Arm, Feed Himself and Pick Up Dropped Objects",
+    "source": "TradingView",
+    "published": "Wed, 09 Dec 2026 10:35:32 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "A Neuralink patient has successfully used an implanted brain-computer interface to control a robotic arm well enough to feed himself and retrieve dropped objects—a milestone in translating neural decoding from lab to daily function.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "robotic control",
+      "paralysis",
+      "assistive technology"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVBtc0ZTNXVWU3hHM2RDVW1aTkVaSGtON0xuQUUyR1Z2b3I5X2hTaDJBREd0Rzk4Ym1OeENMcWYzeTFCX0ZYaDVySkY1OU8teWtHSjJVb2RsYjBOcGVySUdxNDNqMEkyeW5TV2lBTC03VDM5VEVkdGJ5WWdJelBZLUQyZUdmQVdKanBRdGl1LWJiTXhldTdUZ21QYlE5NXpTYXdBRjdSb21yd9IBsAFBVV95cUxOekFsTnVQSVlmeHNDbi1tZEdlLTNJSnotU1pnWThaQ2JlMW5CTklXWktweWt4ai1pNlhmamFmenllZzFfOV9Ca0l0eVFaYWd6Tk52OVJ0OFE5ZW4tenp6VkFSMWw0ZnliRENZaUpRUDh3eHItMGVIRWY0YzhRU211VXlFWFpoVU0xT3ZtanBmbzlpbUV0WHRSNFVIMExab3hDV3p4NWQxeHc3QmVBYmxHUQ?oc=5",
+    "title": "Parkinson’s disease: A change in brain implant settings helps patients walk better",
+    "source": "The Indian Express",
+    "published": "Thu, 10 Dec 2026 03:35:31 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Researchers report that adjusted deep-brain stimulation settings improved walking ability in Parkinson's patients, offering a path to refine an existing therapeutic approach.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interfaces",
+      "deep brain stimulation",
+      "Parkinson's disease",
+      "neurology",
+      "clinical outcomes"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://wing.com/news/delivering-holiday-magic-to-the-gulf-coast-wing-and-walmart-launch-drone-delivery-in-tampa",
+    "title": "Delivering holiday magic to the Gulf Coast: Wing and Walmart launch drone delivery in Tampa",
+    "source": "Wing",
+    "published": "",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Wing and Walmart launched drone delivery in Tampa Bay, beginning service from multiple Walmart locations with thirty-minute delivery windows for groceries, gifts, and household goods.",
+    "companies": [
+      "Wing",
+      "Walmart"
+    ],
+    "people": [
+      "Heather Rivera"
+    ],
+    "themes": [
+      "drone delivery",
+      "last-mile logistics",
+      "retail"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://www.zipline.com/newsroom/more-treatment-fewer-referrals-new-research-on-zipline-s-health-impact-in-africa",
+    "title": "More Treatment, Fewer Referrals: New Research on Zipline's Health Impact in Africa",
+    "source": "Zipline",
+    "published": "",
+    "topic": "Drones",
+    "category": "research",
+    "one_line": "Zipline released preprint studies from Ghana, Nigeria, and Rwanda showing its drone-delivery network increased treatment rates for rabies, childhood illness, and malaria by 46 to 88 percent.",
+    "companies": [
+      "Zipline"
+    ],
+    "people": [],
+    "themes": [
+      "drones",
+      "healthcare delivery",
+      "medical logistics",
+      "Africa"
+    ],
+    "first_seen": "2026-12-10T05:26:48",
+    "week": "2026-W50",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
     "sources": [],
     "body": "",
     "slug": ""
