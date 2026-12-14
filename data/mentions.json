@@ -139743,7 +139743,7 @@
     "first_seen": "2026-12-08T03:57:40",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -139823,7 +139823,7 @@
     "first_seen": "2026-12-08T03:57:40",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -140250,7 +140250,7 @@
     "first_seen": "2026-12-08T03:57:40",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -140908,7 +140908,7 @@
     "first_seen": "2026-12-08T03:57:40",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -141592,7 +141592,7 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -142094,7 +142094,7 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -143109,7 +143109,7 @@
     "first_seen": "2026-12-10T05:26:48",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -143746,7 +143746,7 @@
     "first_seen": "2026-12-10T05:26:48",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -144878,7 +144878,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -144985,7 +144985,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -145998,7 +145998,7 @@
     "first_seen": "2026-12-12T07:21:54",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -146783,7 +146783,7 @@
     "first_seen": "2026-12-13T05:48:06",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -147075,6 +147075,496 @@
     "week": "2026-W50",
     "why": null,
     "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFa2Rhb1JkVWNqRHJZbVF6U2Uya2xpOFJLYVkwcldtWDF6S2QxeU0xZmZfLTk2ajBnbzZKbmVFdlFlYmt6TTlNVUVndHZsM1J1WlFuZ1NrWQ?oc=5",
+    "title": "Hanjin, GS E&C tap humanoid robots for apartment deliveries",
+    "source": "The Korea Herald",
+    "published": "Mon, 14 Dec 2026 04:48:29 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Hanjin and GS E&C are deploying humanoid robots to deliver packages inside apartment buildings, testing a physical-world solution to the last-mile problem in South Korea.",
+    "companies": [
+      "Hanjin",
+      "GS E&C"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "delivery",
+      "last-mile logistics"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BZFhiYkRkT1NnMi1vTGExYWtxRVBsUldBQUhBZkdZRFVqaFJZRnRLbXpOXzhRam1zckhxZkcwWmxfeFVTUGF1OHpxbERnekJ0S3BxNlkwLXQ1bllYbnlzMGVKSGhFTmNMNjdia3VUWHNSa093?oc=5",
+    "title": "LG Electronics Becomes First Robot Maker to Secure Global Physical AI Safety Certification",
+    "source": "Businesskorea",
+    "published": "Mon, 14 Dec 2026 01:50:45 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "LG Electronics becomes the first robot maker to obtain global physical AI safety certification, a credential that may reshape how manufacturers validate autonomous systems.",
+    "companies": [
+      "LG Electronics"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "safety certification",
+      "robotics",
+      "autonomous systems"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjExcm9sSUE1aWlZR0lnUDgzWDlqUHRQYjY3cTAySllEeVV5Rnh5TWhrNWZJSnp1U1E4OG43ZmxKREZ4TFV2VlRfV3BSWGRMNjUzZVZGcl9nblJrOFNqOGRNRW5WV2FCa3RMMUNjbHpmRlphLXBreXd4T2FfWkFmN1JXbHJJZzk2c2c?oc=5",
+    "title": "LG ELECTRONICS EARNS WORLD'S FIRST UL 3115 CERTIFICATION FOR ROBOT AI SOFTWARE",
+    "source": "Yahoo Finance UK",
+    "published": "Mon, 14 Dec 2026 02:30:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "LG Electronics becomes the first company to earn UL 3115 certification for robot AI software, a safety standard that could reshape how industrial robots are validated.",
+    "companies": [
+      "LG Electronics"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robot safety",
+      "certification",
+      "industrial robots"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQbUJTZHRxVzRUMFdmS01xa2hSRWlKSG1CVUlHR0VDTmRMN1lyYUtQcWl6NHlOZHJuM2ZwaFFsRld5UHh4dDFHUlIxSWJ0aW5SYVJVZ0I5YnBkOXoxYUYtWXQ3bTRkRlEzNVVIWVBuODRWNUJqaTk1UHlkUFd1c1NpUF93X01NRWIyTTc2SU5PSDBqNllWY2w5SkhZMGNQNDdoOHRhTXg0cnJxTHZmQ2VDaDdmVW96WVdvU2Q0Y3FwVWJNTXZDZUpSdkpETjBobXRNdmZNMjRGekw1WklUVEcwZGIzTmlQUGZnODFXU2lCbVVZbnI4SFh5SUlXZkx5R3FnZXBZOTZZWDdvR3Y0VTRHc3dCUEFBRlIyc0o3RXpaTGtPUUhablloU051aENndjNvQzNEbldVeDlmUmh3Q2dKSWFCYWVYN2VPc2I3bmJXcG1NR21zWDR6MEJlWThhMWFKVE1ESjJOT0hMZlFrSlB3WHZfNFF4R3lVaF9pSkVySHZveDQ1aW9rOUIzYw?oc=5",
+    "title": "Faraday Future Issues an Invitation for Competitive Bids on Auto Business and Assets and Announces its Exit from AI EV Manufacturing, Sharpening Focus on Robotics AI Technologies and VisiCabin Applications",
+    "source": "FinancialContent",
+    "published": "Mon, 14 Dec 2026 00:58:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Faraday Future is abandoning electric-vehicle manufacturing to pursue robotics and AI, putting its auto business up for auction.",
+    "companies": [
+      "Faraday Future"
+    ],
+    "people": [],
+    "themes": [
+      "robotics",
+      "physical AI",
+      "autonomous systems"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83OTBsVjMwVDFWUWdOQnpNTktVRmh3d2dadUZxREN0MTRjbUNabGJMZl9rY0s1Q21hYzVrTVdsUGJ1UWhrRHpZVHJKelpST2tUUlBlSzFKNDYwQzNSd3M3MHR1RTAwZ1hTNHJoQVFOYkpxcUgy?oc=5",
+    "title": "NVIDIA, Samsung and LG Vie for Leadership in Physical AI",
+    "source": "Businesskorea",
+    "published": "Mon, 14 Dec 2026 03:06:35 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "NVIDIA, Samsung, and LG are positioning themselves as contenders in the physical AI race, though the article offers analysis rather than concrete developments.",
+    "companies": [
+      "NVIDIA",
+      "Samsung",
+      "LG"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yeGNfOXpnb2dLWFlmVDZ4MDB1cmsycmpCRGlSQ3VpQXFXVGZaVHkxWTZST0paeVpYY0tiTldaN1ZHcGpUeWxXS0ZOekZoOU5jZ2hTX0txZzM?oc=5",
+    "title": "The Robot Wars fans building a new generation of competitors",
+    "source": "BBC",
+    "published": "Sun, 13 Dec 2026 07:45:37 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "Robot Wars enthusiasts are designing and building combat robots for a revival of the competitive arena sport, though no specific companies or launches are detailed.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "robotics",
+      "competition",
+      "engineering"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWFLMXpQMzd5LXlQTE5LN05MZC1TZnh5UGQ2Z0dJb1FaY2FEejFHMFRINm80eEpKcFREeW5GV2VvcjIyM3dvRjZhV1kxNUVveGFEdG1kTmFGSzNQbmZTVXQtUXFrWXJMTVFQTVh6OVJzVWk1M3hGSFVobWc0d0hCZk90UUlvYllRay1BSVpOb2F6aHVBWVN0M2NUUGNlVjJxcGpjUnNnYmFLN3VKTzktV0RnWQ?oc=5",
+    "title": "LG’s robot face screen heads to CES 2027 to fix the creepiest part of humanoids",
+    "source": "Digital Trends",
+    "published": "Mon, 14 Dec 2026 03:28:39 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "LG will demonstrate a robotic face display at CES 2027 designed to address the uncanny valley problem that plagues humanoid robots.",
+    "companies": [
+      "LG"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robot design",
+      "uncanny valley"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN1p2M3R3T1hFM0k1OWI3Ni0wMlpVc0JsMmtDdDdabXhJMTU4NTBXcEdrRHFVemJONlZrM1U3VlhWcWNkd3phVWpsWDdYRnVFNUY4N0t1V19ZUTExSkJtSTVDSE80dy1xa2E3ZDVqVnFidTJXelpXWW9lQ3hQVlE3MzVGc0tnbzJJcHdVdlotWFRiRUx6X2UySl82YldjVXVIYkxWXzN6M3ZZQm1UQ1ZvbUtFYVEwX0dWczhieEk4ZG1BUklqWUVCQzREbmpmZVRpcHQ2QVNXVVFHc0NHT2c?oc=5",
+    "title": "Forget the SpaceX deal. Tesla's real jackpot could be robotaxis and humanoid robots.",
+    "source": "Yahoo Finance",
+    "published": "Sun, 13 Dec 2026 12:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Yahoo Finance argues that Tesla's future wealth lies in robotaxis and humanoid robots rather than space ventures.",
+    "companies": [
+      "Tesla",
+      "SpaceX"
+    ],
+    "people": [],
+    "themes": [
+      "robotaxis",
+      "humanoid robots",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWlZnZDFva3lfMXQ2NTZneFFiWkliTkoyZURBUk9MdTVXYXctYldmcWl0OTFOZkNPYUNlS0NMRF9yTDI3RUdiRndpOW1kWGVpcmhfd0hCc0V3dGtmV0drUHdnQ0Q4bVlHRjJDODFNOWgtRHVvUExUZnNTYWRDY1VqU0ZMWUtWbkpMNThLQWVRYjU1WXF4S3YxUFN4T0RtYVFqYS1N?oc=5",
+    "title": "Urban Reads: Waymo Robotaxis Rack Up Miles With No One on Board",
+    "source": "Urban Milwaukee",
+    "published": "Mon, 14 Dec 2026 01:00:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo's fully autonomous robotaxis are accumulating miles without safety drivers in urban environments, marking a significant operational milestone.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "fully autonomous"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpUTlfRy1Kcy0xM2p2MHlpRTVycmFoYS1sX1pGbjFEd2JMdkZTNURiNzlhQnpuaHRvdkFWUjVvcG8xRU55ZEc2N20ybnRoTXgwZ29Bb1FjaDk4bWZEUjV2RGIxMkZwbGZGMGYzeUZnbw?oc=5",
+    "title": "Nearly Half of the Miles That Waymo Brags Its Robotaxis Have Driven Come From Rides With Zero Passengers",
+    "source": "Futurism",
+    "published": "Sun, 13 Dec 2026 20:49:00 GMT",
+    "topic": "Driverless",
+    "category": "research",
+    "one_line": "Waymo's reported autonomous-vehicle mileage inflates significantly by counting empty repositioning trips alongside actual passenger rides.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "metrics"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObUxleERHZW9OQUgyRFhGREFNeGhGZS1tR1pwT1k0VFJZUEV5dTRWQ1hrU04zTTlHbUpaZm8yOWI5RTYycUhSRTc3TkZaUXlqbjVRWFQ4azlCWHN4QTA0LTB5NlJIUENOdHpfM1d6ZENrUWctZm53Y09sM2tDUS1uaFpsQ3YyallqUUlGOHRRTjNLQ3RuZkUtWlhCVDJTa3ZIb2VGMHd3c3JrZkNtSWZwZThCckJ3QUdZM2pRNXg3U2dxTFk?oc=5",
+    "title": "Tesla (TSLA) launches Cybercab robotaxi in Miami with a $5 flat fare and a 300-car fleet",
+    "source": "Tesla Oracle",
+    "published": "Sun, 13 Dec 2026 11:58:35 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla has deployed its Cybercab robotaxi service in Miami with a 300-vehicle fleet and a $5 flat fare, marking the company's first commercial autonomous ride offering.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmxQX2x5V2o1Tk8tal9ocFlRYS11UmdGT1BQUzVVbmpqWDZKTEVONE83T1lMUlVIQW53UklnNFRkLTVzSzd2Y0p6TXNWRlBDTWtQYkxpZGY0RXRsTFQtd0U3MnBZQXJ0Y01Qa2Q1UTJpVDVzWFdEemJMZUdKaGh1b1MyWDJJQXI0RDVPN1ZyQmRMZkFIb0E1X09QWC1UR1k?oc=5",
+    "title": "Tesla's Robotaxi Bet Grows as Analysts Eye It Over SpaceX",
+    "source": "BASENOR",
+    "published": "Sat, 12 Dec 2026 06:05:17 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla's Austin robotaxi operation has swelled to 2,295 vehicles, including 335 newly deployed Cybercabs, a sign the company is quietly scaling its autonomous fleet. Meanwhile Yahoo Finance argues that this robotaxi push—paired with Tesla's humanoid robot ambitions—may prove more lucrative for shareholders than Elon Musk's SpaceX ties, reframing where Tesla's real growth story lies.",
+    "companies": [
+      "Tesla",
+      "SpaceX"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "robotaxis",
+      "humanoid robots",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmxQX2x5V2o1Tk8tal9ocFlRYS11UmdGT1BQUzVVbmpqWDZKTEVONE83T1lMUlVIQW53UklnNFRkLTVzSzd2Y0p6TXNWRlBDTWtQYkxpZGY0RXRsTFQtd0U3MnBZQXJ0Y01Qa2Q1UTJpVDVzWFdEemJMZUdKaGh1b1MyWDJJQXI0RDVPN1ZyQmRMZkFIb0E1X09QWC1UR1k?oc=5",
+        "title": "Tesla's Robotaxi Bet Grows as Analysts Eye It Over SpaceX",
+        "source": "BASENOR"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN1p2M3R3T1hFM0k1OWI3Ni0wMlpVc0JsMmtDdDdabXhJMTU4NTBXcEdrRHFVemJONlZrM1U3VlhWcWNkd3phVWpsWDdYRnVFNUY4N0t1V19ZUTExSkJtSTVDSE80dy1xa2E3ZDVqVnFidTJXelpXWW9lQ3hQVlE3MzVGc0tnbzJJcHdVdlotWFRiRUx6X2UySl82YldjVXVIYkxWXzN6M3ZZQm1UQ1ZvbUtFYVEwX0dWczhieEk4ZG1BUklqWUVCQzREbmpmZVRpcHQ2QVNXVVFHc0NHT2c?oc=5",
+        "title": "Forget the SpaceX deal. Tesla's real jackpot could be robotaxis and humanoid robots.",
+        "source": "Yahoo Finance"
+      }
+    ],
+    "body": "<p>Tesla's robotaxi fleet in Austin has grown to 2,295 vehicles, according to a tally reported this week by BASENOR, with 335 of those being Cybercabs — the purpose-built, steering-wheel-free model the company has been quietly rolling out at its Texas facility. The expansion hasn't come with a press conference or a Musk keynote; it's shown up instead in fleet-tracking data, the kind of incremental growth that's easy to miss unless you're counting. But the count matters: a year ago, Tesla's robotaxi ambitions were mostly a slide in an investor deck. Now they're a few thousand cars deep in one American city, logging real miles on real streets.</p>\n\n<p>The buildup comes as Yahoo Finance makes the case that Tesla's most valuable future may have nothing to do with Elon Musk's other ventures. For years, Tesla's stock has carried a kind of halo effect from its founder's proximity to SpaceX — the rockets, the Mars talk, the sense that Musk's gravitational pull extends wealth across his empire. Yahoo Finance's argument flips that script: the real jackpot for Tesla shareholders, it contends, sits closer to home, in robotaxis and humanoid robots, not in orbital hardware built by a separate company Tesla investors don't actually own stock in.</p>\n\n<p>That reframing matters because it forces a question Tesla has mostly avoided answering with specifics: what, exactly, is this company now? A car manufacturer that sells sedans and SUVs, or a robotics and autonomy business that happens to have started with cars? The Austin numbers suggest Tesla is behaving like the latter, methodically expanding a service fleet in one controlled market before — presumably — replicating it elsewhere. It's the same playbook Waymo used, scaling city by city, except Tesla is doing it with a vehicle, the Cybercab, that has no pedals and no wheel, a bet that regulators and riders will accept full autonomy without a human backstop in the driver's seat.</p>\n\n<p>For the broader robotics industry, Tesla's quiet scaling is a signal worth watching. Autonomous ride-hailing has mostly been a two-company conversation — Waymo's steady expansion and Cruise's public stumbles — and Tesla entering with real fleet numbers changes the competitive math, especially given Tesla's manufacturing scale and its ability to produce vehicles far more cheaply than rivals who retrofit existing cars with sensor suites. Add humanoid robots, the Optimus project Musk has talked up for factory floors and eventually homes, and you get a company trying to build the two biggest speculative bets in robotics simultaneously.</p>\n\n<p>Whether that bet pays off is still an open question, and skepticism about Tesla's self-driving timelines has a long, well-documented history of being right to be skeptical. But for investors trying to locate where Tesla's next decade of value creation might actually come from, the answer increasingly looks less like Mars and more like Austin, one Cybercab at a time.</p>",
+    "slug": "tesla-s-robotaxi-bet-grows-as-analysts-eye-it-over-spacex-bba879"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWpIeENENzE1ZTcwaXJvWGlka0RhV1J1ZlpOajdhNnRUSHVyY19yOTNVMlYyN09lNFVuM0d0Y0xNVkdtUVFfblBiZXhJYkhiLUZmV29YcGttN2lMbXhfNmVOSkFITlhzZkI4MlV0elV3TGtTSF9tNG9rQ1hqYmNLU2tjNkpVSWl1eldkN3lCMy1SdkZyR3d4VzEtMXl4STk4UzkxaTZhSlNvSlRDWmsyYWpNQQ?oc=5",
+    "title": "Robotaxis Are Driverless, Which Is the Problem This Texas Startup Says It’s Resolving",
+    "source": "The Information",
+    "published": "Sun, 13 Dec 2026 22:01:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A Texas startup argues that removing human drivers from robotaxis creates safety and reliability problems it claims to solve.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "robotaxis",
+      "driverless",
+      "safety",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd0tFbjhSc1RERHlvQzR0X3E0WlVTX0lYR1U1ZTBZUUFhWDUyX19NN09UZWJSRTF5VXlWTUstWElXYUUtbUllYURFNUFRajVCQ0hvdmRmMzRMV0hQbFpWTVh2dU95aUZ3VnJZNlZ4YWJzeDQxMVBNeXlWdV8tdWNueFdXSGF5UQ?oc=5",
+    "title": "Tesla's 'Full Self-Driving' Feature Was Just Enabled In China, And Cars Are Already Crashing",
+    "source": "SlashGear",
+    "published": "Sun, 13 Dec 2026 17:15:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla enabled Full Self-Driving in China this week, and vehicles have already been involved in multiple crashes.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous driving",
+      "safety",
+      "China"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9heDdPQnVEa0ZWU1ptWnVuQkN2cHl5THN5akt3YUc4Wk1Od2UyU3J3bHRXeVVOMWw2WElLVlEzTFN3UkV1eGlXOE9zRW5HWFN6R2h1U25ZR2FlUkVoR0NMQTdxMA?oc=5",
+    "title": "IDF's million-drone plan marks shift toward autonomous warfare",
+    "source": "The Jerusalem Post",
+    "published": "Sun, 13 Dec 2026 17:25:39 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "The Israeli Defense Forces is planning to deploy a million drones, signaling a strategic pivot toward autonomous systems in military operations.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous",
+      "drones",
+      "military",
+      "warfare"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zVTlQX2U5MTVTN0xLeDB4Zy1GU2hZd0ZvUl9mejFaTHpSV2VxV29WZ1dUNUZkUVBsTU00RTNxaXllZEZndF83MEhWcXB5OG9VanBrLWNQOXdCZTZTQWR6S1Y4QlVaeVJhTmEyeG0zNnY?oc=5",
+    "title": "Inside the Mind of a Ukrainian AI Interceptor Drone",
+    "source": "Eyes Only with Wes O'Donnell",
+    "published": "Sun, 13 Dec 2026 18:15:19 GMT",
+    "topic": "Drones",
+    "category": "opinion",
+    "one_line": "Wes O'Donnell examines the technical workings and strategic role of AI-powered Ukrainian interceptor drones in modern warfare.",
+    "companies": [],
+    "people": [
+      "Wes O'Donnell"
+    ],
+    "themes": [
+      "drone",
+      "AI",
+      "autonomous systems",
+      "military",
+      "Ukraine"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQOHpuWGhWcFUwRTZaa0tNQll2MENCcWNHVDNTdVROZTZGQWxGZ1BtWDk1MV9nRFFxdzltaWtqLVhPbHNrUmowWXlmNnJqNl9FckpVOHpQQVEwQ01hOTVCNWg3UEwtTWhkZFIzMzhFMTFiREF3T0FBa1otSHg1WHh0SUw5R0NJMS1CSFFwOHFxZE5kanNqZEJmUEk2X2ptaW5QZ3ZkZ01zRFJyTWVsWkpSRURxLUc2R0JMNWhwS3VMb0djbUhHMC1SVDRLallMZXQzdHNWSEtHdzhDbzRSNGZXdnRBVmp0MUdkT29RMHA4OUdoNWhfUnNKdWZqX1NiTVR3b1A3VmFrdDNkYk45TmFBcXgzeG1vVW1QM1hV?oc=5",
+    "title": "ZenaTech (NASDAQ: ZENA) Launches AI Semiconductor Development Program Incorporating Post-Quantum Cybersecurity for Autonomous Drones",
+    "source": "TradingView",
+    "published": "Wed, 09 Dec 2026 17:43:33 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "ZenaTech is developing AI semiconductors with post-quantum cryptography built in for autonomous drones, addressing a vulnerability that could matter once quantum computers arrive.",
+    "companies": [
+      "ZenaTech"
+    ],
+    "people": [],
+    "themes": [
+      "drones",
+      "autonomous",
+      "AI semiconductor",
+      "post-quantum cryptography",
+      "cybersecurity"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WMksxSFhiQkRRWldxSlBjdkZDLVdDWDl4cERwWnRWZmtZbS05cDA1WHJHZ19WYXJGSzV6MVNKM3RlODN1X0taODZERVZzMWpkZHFLSE1YX2YtU1Ata2NCLUJTSQ?oc=5",
+    "title": "Robotic Arm Embodiment to Restore Physical Autonomy",
+    "source": "Neuralink",
+    "published": "Tue, 08 Dec 2026 22:46:43 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "other",
+    "one_line": "Neuralink publishes a vision essay on using robotic arms as extensions of brain-computer interface technology to restore motor function in paralyzed patients.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "robotic arm",
+      "neural implant",
+      "motor restoration"
+    ],
+    "first_seen": "2026-12-14T05:24:47",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
