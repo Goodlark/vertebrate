@@ -141750,7 +141750,7 @@
     "first_seen": "2026-12-09T01:07:32",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -144985,7 +144985,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [
       {
@@ -145998,7 +145998,7 @@
     "first_seen": "2026-12-12T07:21:54",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -146783,7 +146783,7 @@
     "first_seen": "2026-12-13T05:48:06",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -146945,7 +146945,7 @@
     "first_seen": "2026-12-13T05:48:06",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -147208,7 +147208,7 @@
     "first_seen": "2026-12-14T05:24:47",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -148942,7 +148942,7 @@
     "first_seen": "2026-12-16T07:16:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -149096,7 +149096,7 @@
     "first_seen": "2026-12-16T07:16:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -149149,7 +149149,7 @@
     "week": "2026-W51",
     "why": null,
     "duplicate": false,
-    "folded": false,
+    "folded": true,
     "sources": [],
     "body": "",
     "slug": ""
@@ -149176,7 +149176,7 @@
     "first_seen": "2026-12-16T07:16:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -149458,12 +149458,12 @@
   },
   {
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUt2ZzFaa2xNOXJreGRFakpyWS1nRmhPbE9YaVpNb2s4cFpFS1JtLW11M0hySVlzQzYxNlJjR0NDNEV4NnNmai1sbHZuSjZkTTFLYnh0MEtCQkp4UVVQUFYwUWVhZDVPMzZ4NmtVM18zNG9NeWJpX1NWbWk1OEl6TEZkZw?oc=5",
-    "title": "Neuralink Helped Alex Conley Get Back to Building, Just by Thinking",
+    "title": "Neuralink Patients Show Brain-Implant Control Beyond the Lab",
     "source": "Tesla North",
     "published": "Tue, 15 Dec 2026 23:34:53 GMT",
     "topic": "Brain-Computer Interfaces",
-    "category": "launch",
-    "one_line": "Neuralink's implant allowed Alex Conley, paralyzed by ALS, to control robotic arms and interact with computers through thought alone, marking a clinical demonstration of the brain-computer interface company's technology.",
+    "category": "research",
+    "one_line": "A trio of dispatches from Neuralink's patient network illustrates how far the brain-computer interface has moved from clinical trial to daily life. Alex Conley, paralyzed by ALS, used the implant to operate robotic arms and a computer by thought; another patient steered a motorized bed with his mind; and a father with ALS used the device to communicate in real time at his son's soccer game. Together the stories mark Neuralink's push to show its technology working not just in a lab, but at bedsides and on sidelines.",
     "companies": [
       "Neuralink"
     ],
@@ -149475,16 +149475,35 @@
       "neural implant",
       "paralysis",
       "ALS",
-      "motor control"
+      "motor control",
+      "communication",
+      "assistive technology",
+      "thought control"
     ],
     "first_seen": "2026-12-16T07:16:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
-    "sources": [],
-    "body": "",
-    "slug": ""
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUt2ZzFaa2xNOXJreGRFakpyWS1nRmhPbE9YaVpNb2s4cFpFS1JtLW11M0hySVlzQzYxNlJjR0NDNEV4NnNmai1sbHZuSjZkTTFLYnh0MEtCQkp4UVVQUFYwUWVhZDVPMzZ4NmtVM18zNG9NeWJpX1NWbWk1OEl6TEZkZw?oc=5",
+        "title": "Neuralink Patients Show Brain-Implant Control Beyond the Lab",
+        "source": "Tesla North"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbVdOZXdWVFg5c3VSQmViRW83WDh6aEtpalVidElLbjRXbGtmMG5heGZnNFQtMzEzNmRNeHlYMHRDUnkwcVBQT0RmZlZya1dWWU5PdE56cExrN2dTcEZTbk9JeU8yVG1WZU1ucXI2VHp3NTluRzBlZDVvTW9mZk5hQVZ6ZUNBUmRf?oc=5",
+        "title": "Neuralink Helps Dad With ALS Communicate at Soccer Game",
+        "source": "Tesla North"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J?oc=5",
+        "title": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper",
+        "source": "Teslarati"
+      }
+    ],
+    "body": "<p>Over the past several weeks, Neuralink's patient network has quietly produced three small, telling scenes. Alex Conley, who has ALS, used the company's brain implant to operate robotic arms and control a computer by thought alone, returning to the kind of tinkering and building he once did with his hands. Another patient, confined to bed, learned to steer a motorized bed frame with nothing but his mind, a workaround reported by Teslarati that came together with help from people outside Neuralink's own engineering corps. And a father with ALS used his implant to communicate in real time on the sidelines of his son's soccer game, trading the flat affect of assistive-communication devices for something closer to ordinary conversation, in real time, in public.</p>\n\n<p>None of these are the splashy firsts Neuralink has favored in past announcements — no chess matches, no video-game demos staged for cameras. They are smaller and, in their way, more persuasive: a man adjusting his own bed, a father keeping up with a soccer match, a builder back at his workbench. The settings matter. Clinical trials are built to produce clean, repeatable results in controlled rooms; daily life is not controlled, and that is precisely the test Neuralink is now inviting the public to watch it take.</p>\n\n<p>For the broader brain-computer interface field, that shift from lab to living room is the real news. Rivals such as Synchron and Blackrock Neurotech have also moved toward real-world deployment, but Neuralink's approach — recruiting patients with severe motor impairment, mostly from ALS and spinal cord injury, and documenting their daily use in public-facing dispatches — is as much a communications strategy as a medical one. It gives the company a growing body of lived testimony to set against the inevitable scrutiny of surgical risk, device longevity, and the question of who pays for this technology once it exists outside a trial's budget.</p>\n\n<p>The human stakes are plainer than the technical ones. ALS strips away motor control while leaving cognition largely intact, a cruelty that has made the disease a proving ground for interfaces that let the brain bypass the body entirely. A father narrating his son's game instead of watching silently, a man deciding for himself when his bed tilts up or down — these are not cures, but they are increments of autonomy that didn't exist for this population a decade ago. If Neuralink can keep producing them reliably, and safely, over years rather than headline cycles, the company will have done something more durable than any single demo: made the implant boring, in the way that a hearing aid or a pacemaker is boring, which is to say, simply part of how some people now live.</p>",
+    "slug": "neuralink-patients-show-brain-implant-control-beyond-the-lab-029909"
   },
   {
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWExTQ0dZd0l5VTVDc19LaEpXbGZRRlRMWWJvSXRyRkZIZERLc2lxUWdDT0dBU05OalhFMnhhUW9wbjg2c2c5Qkl6YVN4TzZKMV9OeGNYTUNrOVIwVlpWRElkZjl0Q200NW5ETlNNeUNlWE82V0hIVDFSN0FJdDdWZWEyV3JCQk1feFB1NnlxTW1qTEJ3cnpwbDA1Q1Z2OGR0cGVoT2k2SnN6dzdrMFR4TDJWcUJzb1FW?oc=5",
@@ -149568,6 +149587,1102 @@
       "sustainable delivery"
     ],
     "first_seen": "2026-12-16T07:16:23",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0dwRE9FUWp2cnNRQkliRnJ1WUdJMm9XQXZ6d2pDTE1mUm91bjFxU19YQTBjeWhZTnFGUl9XcHEyUFN5Ukh2UmhTVVIyYmpmOTgtZUxHMlJkclZONEdadmZUbTFYUmc3aU8tQkFfOS1OVUk5elhpcEZUOWhPdjlKYmpaYkVEQ1hTajAzeHpoVW1XdnlaRmFhWmZfbHV4RjQ?oc=5",
+    "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
+    "source": "The Robot Report",
+    "published": "Wed, 16 Dec 2026 16:07:45 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "Siemens is testing humanoid robots from AGIBOT in partnership with PIA Automation to explore factory deployment.",
+    "companies": [
+      "Siemens",
+      "AGIBOT",
+      "PIA Automation"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "manufacturing",
+      "industrial automation",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT21ya2otTFVCUHVmVUcyZjBUbk5adDJyU29BMkplV0ZhMnFuTFczMnVILVpjQTlIaDZaVnFOVkw0d0d5TXkxNWpReXBfdEV2YnZHN3J1TkZ0aGh1TDMwbWIzZXRHdk9RUHJSU0pPYzF2anVpR0pHTkJvcDltSU9iOXVxQWVZNjRHQUdudnhQRERPNXBiTlJEMThSY0E?oc=5",
+    "title": "You Can Pre-Order Your Very Own Humanoid Robot From Noble Machines, And Here's What It Can Do",
+    "source": "SlashGear",
+    "published": "Wed, 16 Dec 2026 20:45:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Noble Machines opens pre-orders for a humanoid robot, moving the company's physical-AI platform toward consumer availability.",
+    "companies": [
+      "Noble Machines"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "pre-order",
+      "consumer robotics"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRUZzcnhPUXNSMXBJTnU2N0xPd0xmZ0wtV1c4V1lCSGxBanJhX1dHU0VONU9iZjhFdEVheG42c1pWUWptbmVzc0FCRWdvNUFCVlM2UXZPTk5DMUY3TFUxRE0zc3RTV0l1VFJFMExYaWRtNmZnOVd2WVZWSENuMG9fRWlMbHQ0U0VabVBqdE9OSWgwT3Vudm9n?oc=5",
+    "title": "Chinese humanoid robot braves -4°F cold and heavy rain to manage crowds and direct traffic",
+    "source": "Interesting Engineering",
+    "published": "Wed, 16 Dec 2026 15:06:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "A Chinese humanoid robot operated in extreme weather conditions to manage crowds and direct traffic, demonstrating practical deployment of physical AI in real-world conditions.",
+    "companies": [
+      "Chinese robotics manufacturer (unnamed)"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "weather resistance",
+      "crowd management",
+      "traffic direction",
+      "real-world deployment"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5",
+    "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+    "source": "IEEE Spectrum",
+    "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "IEEE Spectrum argues that a ping-pong robot represents a meaningful advance in humanoid capabilities, though the piece reads more as analysis than a concrete product announcement.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5",
+    "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics",
+    "source": "Fortune",
+    "published": "Wed, 16 Dec 2026 15:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Physical Intelligence released a new robot brain as OpenAI's Skydive project stokes speculation about an inflection point in robotics.",
+    "companies": [
+      "Physical Intelligence",
+      "OpenAI"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robot brain",
+      "foundation models"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemhYZ1JzeWxkZjM1VzBGT3pxWlRhbEZwUE4yOXVxdkVzUktRejlsYlZhMWQ1bXNQNVNvTDdBLWR1a1JkSkVpMEY0NlNyT0MySGJ2QmsxMlhPSlBmMkJDQW9KaTZ5bk9ySTRJeTN1andhWEk5bVhxeE9rM2c5X1hwbDN5aUppQm1GbW1Ra1ZPb2RtREdGcjR0RGUzZjI2TlJNWXAtQkJBVjBQZW9CS3kwSllB?oc=5",
+    "title": "Tesla Seeks California’s Blessing to Test Driverless Vehicles",
+    "source": "Bloomberg",
+    "published": "Wed, 16 Dec 2026 17:02:06 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla has applied to California regulators for permission to test driverless vehicles on public roads.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ldGlYR1Fya2xTSUFZVjZQc3NtczJGNDdfN0ZzVVExRndXSE1DWDFoQTZTcVNneFRheEFNUE8tMGIwOFltUDRUVXlrMmgwNjBCbDJBSUpBN1V4NEtyaG9idGxta21qOFRXb3lNVW9rZXJkUQ?oc=5",
+    "title": "49ers Announce Partnership with Waymo",
+    "source": "San Francisco 49ers",
+    "published": "Wed, 16 Dec 2026 18:07:05 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "The San Francisco 49ers have partnered with Waymo to integrate autonomous vehicle services for fan transportation to Levi's Stadium.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "partnership"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOEM4Y2pSUE9yMjVTZFpLVmhvZUZvSjFhNlBUanFMc1FHR3lfLWdrTkdjNVZMR2ZndHpoZmduelo3NHNnNDVObkdzbGZ4dEdRd2k1ejFWVUQtRllCWnlMNk1jMUlBTnlHS0diU25OSVlySWNsdF9JTVV6ODVqN2lCRzhZa1dZY2ZBR01GSnZLS3hNc0Y1czFTSUVVaXE2ellRcmt1QW1MR1g?oc=5",
+    "title": "Waymo says its robotaxis are much safer than L.A. drivers",
+    "source": "Los Angeles Times",
+    "published": "Wed, 16 Dec 2026 19:02:11 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Waymo claims its robotaxis outperform human drivers in safety metrics, a performance assertion that doubles as marketing.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVpNODQtTW9rWkFLeEtESWN6bnlYaEZJWElGUFMxTzB3bjkxQWg0UGp0WlkzZlZvVkJNX2ltYzl0TEFLNlRCQk5qdXpxQ3RpSVNOOGg3bW9OU1hoNG5Tc0dmdE81VDdtQzNxV21WUHQtUWhvN0tCZW52XzJ0Mkl0MkFRMGt2ZENNRV8wOF84UTU3QkRlM3c?oc=5",
+    "title": "Robotaxi charging depots proliferate across the US",
+    "source": "Utility Dive",
+    "published": "Wed, 16 Dec 2026 20:04:02 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Charging infrastructure for autonomous vehicles is expanding across America, though the article provides no concrete deployments or company specifics.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "infrastructure",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTzYzR1NNeFUzdlhLeWc4dHZIVjZjQ0trQUdSMk1tb1NaQ1BJZU85dHlvVWN4Z2RtSmlxYTlQclUzMW84aXAzR2QyUXZBcko1UUNWNVItckstbXV6aGFSd2c5TTFSTldQRE1VTEZldmdBazJjLU1aWDBkMWgzZEZyWlhpSkY1R3AxNlNqb2RiQWlqMGRWY1FCQzBXekxEdExXeERxT281WlZia2w1MFZBUWFEZ1V3TUNqUktEcWpXY0RnQzR3cTZIdjBlNlZpcVgtZmFhOE9TLUlsTm1tR3c?oc=5",
+    "title": "Tesla seeks driverless vehicle testing permit in California",
+    "source": "Reuters",
+    "published": "Wed, 16 Dec 2026 16:25:15 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla is pursuing a permit to test fully driverless vehicles in California, pushing its autonomous ambitions beyond driver-assist features.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "testing",
+      "regulation"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHJqQUhUWlRkZEdaVTNRbDUzTlFxT0o2SFBxa3hzejh3ZmVQSUlnMXhCeFZhX1doZVRJaDFVRVZaUUtsOW9YdUxtMjB0d3NHQ2ZVd3FrYm50aVhDbzhXRW1qVF81Tlhmd0RsSm9acHJKbTdKNkliU2FlT2sxWXhLUW9PTURGTWpXMGhGVtIBkgFBVV95cUxOWmZzRlRoV3lKQVRSeUtnM25ocXdQRHYyYTBkUnNLV0xJV2NldlpTU3d6bUJ6NVFGb0lFUE1FSlFtT2xOTmpMWEQxVzdpMzRSYzhkWGdTaFYzeFlMWUZvUnVpMGozOHlQV1V3Y3o5SXFWd29LQ0ZyMWU0R3dtRVprWVNiaHZOU2RDa3NIZGFFZTRPUQ?oc=5",
+    "title": "Waymo's Safety Halo Gets a Dent, From San Francisco to Atlanta",
+    "source": "FOX 5 Atlanta",
+    "published": "Wed, 16 Dec 2026 15:20:37 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A Financial Times columnist vents about the daily indignities of sharing San Francisco's streets with Waymo's robotaxis, while across the country in Atlanta, new data shows the company's safety record has slipped noticeably. Together the items suggest Waymo's carefully cultivated reputation for caution is facing its first real public pushback.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "autonomous vehicles",
+      "urban deployment"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHJqQUhUWlRkZEdaVTNRbDUzTlFxT0o2SFBxa3hzejh3ZmVQSUlnMXhCeFZhX1doZVRJaDFVRVZaUUtsOW9YdUxtMjB0d3NHQ2ZVd3FrYm50aVhDbzhXRW1qVF81Tlhmd0RsSm9acHJKbTdKNkliU2FlT2sxWXhLUW9PTURGTWpXMGhGVtIBkgFBVV95cUxOWmZzRlRoV3lKQVRSeUtnM25ocXdQRHYyYTBkUnNLV0xJV2NldlpTU3d6bUJ6NVFGb0lFUE1FSlFtT2xOTmpMWEQxVzdpMzRSYzhkWGdTaFYzeFlMWUZvUnVpMGozOHlQV1V3Y3o5SXFWd29LQ0ZyMWU0R3dtRVprWVNiaHZOU2RDa3NIZGFFZTRPUQ?oc=5",
+        "title": "Waymo's Safety Halo Gets a Dent, From San Francisco to Atlanta",
+        "source": "FOX 5 Atlanta"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalFDSEVydzhWS3pQdHAtTTZOaGlIOV9TS0NMUDdvVVozU2NLRTR4NDZGbVA5c0NlbEpJMjhKamd2TFJMRXN3NDhlclV5LXB4UVFJcExXUHJtT0h0TnNPbUtjUUI1ZU5oTE9rWjNaRnZKTDVMN3l6NU1ySmx2RmQxNHQ3SWk?oc=5",
+        "title": "Stop the Waymo — I want to get off",
+        "source": "Financial Times"
+      }
+    ],
+    "body": "<p>In San Francisco this week, a Financial Times columnist did what thousands of residents have grumbled about privately for months: she published her exasperation with Waymo's robotaxis, the white Jaguars with the spinning sensor turrets that now glide through the city at all hours, sometimes stopping, inexplicably, in the middle of an intersection. Her complaint was personal and small-bore — a city street rendered slightly more maddening by a fleet of driverless cars that follow the letter of traffic law with the literalism of a very polite robot. But it landed the same week that data out of Atlanta gave the grumbling some statistical backbone: according to FOX 5 Atlanta, Waymo's safety record in that city has dropped sharply in newly released figures.</p>\n\n<p>Neither item, on its own, would amount to much. Waymo has spent years building a reputation as the autonomous vehicle company that doesn't crash, the sober alternative to Tesla's more freewheeling approach to self-driving ambition and Cruise's spectacular 2023 unraveling in San Francisco. That reputation has been the company's chief asset as it has expanded from a California curiosity into a multi-city operation now running in Phoenix, Los Angeles, Austin, Atlanta, and beyond. But put the Atlanta numbers next to the mounting pile of only-in-San-Francisco anecdotes — the Waymo paralyzed by a traffic cone, the Waymo idling in a bike lane, the Waymo that simply would not move — and you get the first real crack in the narrative that Waymo is the safe, boring, grown-up version of robot driving.</p>\n\n<p>That matters because Waymo's entire business case rests on trust, not novelty. Unlike a ride-hailing app competing on price or wait times, a driverless car company is selling the public on the idea that it is safer to be driven by software than by a person, a proposition regulators, insurers, and city governments have been largely willing to entertain because Waymo's data, until now, has backed it up. A sharp decline in Atlanta's safety figures gives skeptics — and competitors — something concrete to point to, at a moment when the company is trying to persuade new cities to let the vehicles in rather than fighting to keep the ones it already has.</p>\n\n<p>The San Francisco frustration is a softer but no less important threat. Regulatory approval is one hurdle; public tolerance is another, and tolerance erodes through a thousand small annoyances long before it shows up in a crash report. If the dominant feeling among city dwellers shifts from curiosity to irritation, the political space that allowed Waymo to expand so quickly — often over the objections of taxi unions, transit advocates, and local officials — could start to close. For an industry whose entire pitch depends on being trusted rather than merely tolerated, the sound of a columnist losing patience may end up mattering as much as a dip in a safety spreadsheet.</p>",
+    "slug": "waymo-s-safety-halo-gets-a-dent-from-san-francisco-to-atlant-f39111"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQclF3NHY2cTlzZG5GMHVXbW5aOGI5R3RSb3lINldEQkNBaWI4aHB6YXdVdVBVU0kzUkp5a1EzYi1zbVVaMEhpN2daUkpqVkM5MmdIZlFqOEpWUGxsbGZMY1hqMm1tSFFKb3JRUWFkenlEWVloMzJiRVdsYXRsZU5NZDNKajljUQ?oc=5",
+    "title": "Rivian’s D2 Is an R2 SUV Designed to Make You Obsolete as a Driver",
+    "source": "Car and Driver",
+    "published": "Wed, 16 Dec 2026 21:33:21 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Car and Driver muses on how Rivian's upcoming R2 electric SUV might eventually handle driving duties autonomously, though the company has not announced such capabilities.",
+    "companies": [
+      "Rivian"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "electric SUV"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX256aHVEU2tLMVl0S1gzWkwtY1NfaUVhcndUWklvamxVWWdMQktQYlYzMi1JTmZUQWthWDFaLVdqcm9VeUdBQ0hIclExUVNCNnR2aGxKTUJtVTg1R2p3SHBJY0M3QlJLaDZNcDhjZnZWZWZ6MnB6LTRsTlYxdkpHQmVuZWRiMld5U05TbU5OT2VzYl9waWxHb3VWWFdsOHNiMTNGMWwwSUFEUQ?oc=5",
+    "title": "Vast majority of New Yorkers reject driverless ride-share vehicles, poll finds: 'No constituency'",
+    "source": "New York Post",
+    "published": "Wed, 16 Dec 2026 20:59:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A New York Post poll finds most New Yorkers oppose driverless ride-share vehicles, suggesting political headwinds for autonomous taxi deployments in the city.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "public opinion"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWZDOVY3SjlrUlNDRUVtZzR4OTBycjhfcTc4Yk9hTk5tYXVfdW4xM2t5T3FuVzdiRmRYaGhNQm9TMlN6dGxSYkplTENGVF9tM0JvNGZNWDVQTGJsYUJBT2lqdVNnU09vUWZFU2JqaFMyYmlJdUw2WW5wNEloMHhWblhzX3RNV3dmbHhiX1BCMDJzVXFpTW1NRjZxTjlDUG1q?oc=5",
+    "title": "Waymo teams up with MADD to reduce impaired-driving crashes in Colorado during holidays",
+    "source": "CBS News",
+    "published": "Wed, 16 Dec 2026 21:45:02 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo partners with Mothers Against Drunk Driving to promote autonomous vehicles as a safety tool during Colorado's holiday season.",
+    "companies": [
+      "Waymo",
+      "Mothers Against Drunk Driving"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "impaired driving"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM04zNVFvczRvRUhpdXZwb1JXZjliWlVFT3dQZHBJVUFUNUVZLXpuV1RRbEJPZDVQamZPRjZPSGs1RXZ1blpiYndpOEVBekZ6Nmp6S2RDeU5WZVItcHB5TjJJODBTcWVFeVRnOERrUUtHVWQxeFY5NG8tUGhvRGk1S3ZSX2Q?oc=5",
+    "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
+    "source": "InsideEVs",
+    "published": "Wed, 16 Dec 2026 18:58:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Tesla signals competitive ambitions in autonomous ride-hailing against Waymo, though the company has yet to deploy a commercial robotaxi service.",
+    "companies": [
+      "Tesla",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3laODdKNWJPeDk4ellRcm56c3MyWFhGZWdhQmNHenVmNFkyaFQ3Z3Bvc3NmanFjdlRoMlVsZm82cFc3NFhhOXgwaFlLM2xINWdfcTNfYWZwVGZYTWNDQ1ZjVUdRZVoyYWtXaUpWUjJPX3lwOHhKRmowUXJXZVdGTU9iUFZSOGt3WUhQX3poRW15Z0pPTkFmZ3A3QkV5X0NUc29vLVRZM3NYbXc2eEExTA?oc=5",
+    "title": "Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.",
+    "source": "Investor's Business Daily",
+    "published": "Wed, 16 Dec 2026 18:49:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla has applied for a California robotaxi permit, moving toward commercial deployment of its autonomous vehicle service.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGUxZmZ4MVVqZ1dnTUNFRXgwVTdtZlZ3MnJ0Z0hfaHpoYTlnZkMwc2xKNThNUUFJNFNEbnBla2hmSnBPOEtabk12Q2t3Sk9VNDd6SHZYY1k1b1dJUE80Tk5iVnk3eGZtbEE5V1dTV1QwUHV1ZjJFbGZxNjB3S2VHXzFiOXBrWlRuWEhOMG94Q2RvZ2lEVnZ0cHROVQ?oc=5",
+    "title": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
+    "source": "Teslarati",
+    "published": "Wed, 16 Dec 2026 18:29:51 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla is converting its existing ride-hailing operation in California into a driverless robotaxi service.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbHJock5zWGhPTk12azhvY0RZY0NfYk9kalBPUkpZWnNQSTFDcWM5NU1DOVhybUZELVlrRFB4V24zLVR3SG5zRWxPX2paTTMwaUI3NjNOU1hOS2gyTVkxUnRad3p3Y0JjOUROMGs4dzVSZXZIaUE5TW9tRWNOT0k3TFlFR1BLVUdzbnBDVjNmbmhhQXdqY1JMRXlB?oc=5",
+    "title": "Tesla Seeks California Permit for Driverless Testing",
+    "source": "The Defiant",
+    "published": "Wed, 16 Dec 2026 17:04:29 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla has applied for a California permit to expand driverless testing of its autonomous vehicles.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "testing",
+      "regulatory"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFBmTkJaZnhTQUJoSFZkNFBJMTMwNmhfSUV6bDBWTHFLUC1TbGRpc3N3ZTFENGlKRkJJa3NES1NzcHVfRFRfU2VFMC1jUkt4MDJHdWpiOVhrd09wa1d3RUFmdUxtX2E2Q0FvWTMyMGpsczIzdE5yeF90SDg4YnpCaU0zY1U2ZjBwdGxBaFBUNA?oc=5",
+    "title": "Kodiak Begins Daily Driverless IKEA Deliveries in Texas",
+    "source": "Advanced Clean Tech (ACT) News",
+    "published": "Wed, 16 Dec 2026 21:20:13 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Kodiak has begun daily autonomous deliveries for IKEA from a Texas facility, marking an expansion of commercial driverless operations beyond pilot phases.",
+    "companies": [
+      "Kodiak",
+      "IKEA"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous delivery",
+      "commercial deployment"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2RfemxGU2s0TFNBUGY4VzA2aTZtcVB6OFpSRGpOVEQyVEV0a2w1NXZodkJIVDJRTFJOdXc0TVFvUjcyU3FtUHRoZmJFYWRIdXExUlB0SUJNeGZVenVoNDRjQU0zYUExZWZIdEQ5MmVsalJWYzVXZHNab216bEluZEZ4dFpJbWtZMXZDOVA1YjNfM2xlVzNQdE85ZXozYnRtSk8yMTl4R2w2YTFBYXJrNWhubw?oc=5",
+    "title": "Tesla Seeks Driverless Vehicle Testing Permit in California, Bloomberg News Reports",
+    "source": "GV Wire",
+    "published": "Wed, 16 Dec 2026 16:08:41 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla has applied for a permit to test driverless vehicles in California, marking a fresh regulatory step in the company's autonomous driving efforts.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "testing",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3BUZVBsLTZnWTROYmFWR09MRWlLbms3RE5rX2I1TXdqSGt5RTR3WVAyVjJpSUw1b2ljUE85ZHJnVHZ5M19OR3VZTG5IU0c5ckgtQXZTWHQ0SFlTeU1SeXNtbzYwcTYyXzRDVTZMb2FKNzFGaVEtX0FscUxmVFg5TlFsZGMtMUlxS0U4SGg0ck0zYzJKd3ZLbkg4cWQxWHdLTXFfcEhIdDBoaVFBb0RFadIBtgFBVV95cUxOMFJRNk91d3JBbE1lbkZoLVhhLXIxb0VPQ3AtcU9EQXQ1RDdBS3lNWWhWVmNpcU9YU1NFbE5GNkV3ZlFiN29IUlNqR1BLZldWLU1KaWx3SlA0QTlXT0dwSXhQQjE3WjV1VWtJYlNfdERISTNjbUhaWGp1UWlOdlFNVkNuNG9UZ1JRMThTcEVsS0VSbmFybTl1NWRzeE5Kd09PZkRtdkFkQzdvVWdRQ0tBS3UzNWprdw?oc=5",
+    "title": "Tesla's full self-driving system approval extended to all EU nations",
+    "source": "upi",
+    "published": "Wed, 16 Dec 2026 13:23:38 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla's Full Self-Driving system wins regulatory clearance across the European Union, expanding the autonomous-driving rollout beyond initial pilot markets.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous driving",
+      "regulatory approval",
+      "EU expansion"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc0lSTmtDTmhFdTVlZUxwUmQyUFZHa2c2NDNZRzNCM3dZS0d4Z1JWcDhSREU3bjlBNmoxb0FfemppSURyRktkcXNUT2d4d25EUHFhWURLZFkzNW5KdXBhN0NVRUVfOUt2dHduYm9vTmZCUWxSY2VPQ05DZzJmSUxUT2V3N28yY0otZHU1T29xZHZfbGpVWXR4ZkVGTXdlZWgw?oc=5",
+    "title": "Autonomous trucking: Kodiak AI goes driverless for IKEA",
+    "source": "Dallas Innovates",
+    "published": "Wed, 16 Dec 2026 21:32:28 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Kodiak Robotics begins autonomous trucking operations for IKEA, moving the company's freight without a human driver.",
+    "companies": [
+      "Kodiak Robotics",
+      "IKEA"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous trucking",
+      "driverless",
+      "freight",
+      "logistics"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVdYZXdxQlRoUFNPVl9EVVU2VGcxMF90MTIzWlFHVi1xQ0FwdnJQZFh1azJkRTM2WDhuS1pHNlRRRU02OFJZdjlmV1QzMU1vVGFCdVNIUS1nWUNGWW5faElEVGNZTGs5VXlXb2wzVkQ0QVlYazFWT0JCUGhGcDI3SzlQeS1KQVBqdG4tRkZGTFdjaFFmdnVRWHNtZnVkVURzZGtoNjlOQnhPUdIBrwFBVV95cUxQcVNXS0FqakdCZ1ZOa1ZxbXlOTTNkQl84aWQ2VG5MOF9SZU0zT0NXWHBQVDJIZTQ5a2VfX1hkUWZ3VjhvVDU2c092WVpkLTNoR1BRZ1RxUjFVWTd3bURwOS1qN21TU2dBYTJ1Z3hFSi1CSjFjSnQxNHVoSHdRSm9XUzNjUjJMaGx1Mmo1SUctem9fNjdnWVJvR0MyYTNlTUFIN0QzZVpIZGdPcFhSOXRn?oc=5",
+    "title": "Driverless trucks now hauling IKEA freight daily on I-45 between Dallas and Houston",
+    "source": "FOX 4 News Dallas-Fort Worth",
+    "published": "Wed, 16 Dec 2026 13:28:35 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Autonomous trucks are moving IKEA freight daily on I-45 between Dallas and Houston, marking an operational deployment of driverless logistics on a major U.S. corridor.",
+    "companies": [
+      "IKEA"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous trucks",
+      "logistics",
+      "deployment"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFB5QXItdGJaOTBuMF9LdmJ4UkNGbnFKdnFBT00zNGlrcEpnMzNmODVFblMxZVAwU2hQYl9CZ2p0NkV3WDFkb0t4Q1RKVXEtMmsxcTFHUURBSUEyWjFJV1M0akFUUTRjTTBzQlp5ckRmNmlFemFJUURXNms2UV9sUHYxUmtMWkVVcGtleDV2cnZZeUF2S2trTnlTVUtFZw?oc=5",
+    "title": "Tesla chases California’s green light to test cars with no one at the wheel — where rival Waymo already charges riders",
+    "source": "MoneyWise.com",
+    "published": "Wed, 16 Dec 2026 17:04:25 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla is pursuing regulatory approval in California to test fully driverless vehicles, following Waymo's lead in commercializing autonomous rides.",
+    "companies": [
+      "Tesla",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval",
+      "testing"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaEVhRmlFS0xoRnRsWndxRTI1U3hpWVhkeV9seGcya2RZTVQzQUJmNkU3dVFYNEhhV0tPRWh5T2xudFpBbU9sbnRjWUZaU0Zja2QwYkJSYkhLTDZmZk1EbngzRG9JUl9uYUMycmhEYUx5MHBKaUFsNVE4QjhpajYzS2lWMWRnTWxlY2hLNTQxYllzcHA2dFJpWXhYY3RTQVBJNzZTTHJWZ3E?oc=5",
+    "title": "Tesla Pushes Robotaxi Ambitions Into Waymo's Territory",
+    "source": "The Business Journals",
+    "published": "Wed, 16 Dec 2026 20:21:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla is making moves toward a real robotaxi business, even as its commercial service remains unlaunched: the company has applied for a driverless-testing permit in California, filed a $2.84 million permit for a robotaxi hub in Orlando, and is reportedly eyeing a direct challenge to Waymo on its home turf. The flurry of filings signals Tesla's intent to compete for the same ground Waymo has spent years building out.",
+    "companies": [
+      "Tesla",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "testing",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaEVhRmlFS0xoRnRsWndxRTI1U3hpWVhkeV9seGcya2RZTVQzQUJmNkU3dVFYNEhhV0tPRWh5T2xudFpBbU9sbnRjWUZaU0Zja2QwYkJSYkhLTDZmZk1EbngzRG9JUl9uYUMycmhEYUx5MHBKaUFsNVE4QjhpajYzS2lWMWRnTWxlY2hLNTQxYllzcHA2dFJpWXhYY3RTQVBJNzZTTHJWZ3E?oc=5",
+        "title": "Tesla Pushes Robotaxi Ambitions Into Waymo's Territory",
+        "source": "The Business Journals"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2RfemxGU2s0TFNBUGY4VzA2aTZtcVB6OFpSRGpOVEQyVEV0a2w1NXZodkJIVDJRTFJOdXc0TVFvUjcyU3FtUHRoZmJFYWRIdXExUlB0SUJNeGZVenVoNDRjQU0zYUExZWZIdEQ5MmVsalJWYzVXZHNab216bEluZEZ4dFpJbWtZMXZDOVA1YjNfM2xlVzNQdE85ZXozYnRtSk8yMTl4R2w2YTFBYXJrNWhubw?oc=5",
+        "title": "Tesla Seeks Driverless Vehicle Testing Permit in California, Bloomberg News Reports",
+        "source": "GV Wire"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM04zNVFvczRvRUhpdXZwb1JXZjliWlVFT3dQZHBJVUFUNUVZLXpuV1RRbEJPZDVQamZPRjZPSGs1RXZ1blpiYndpOEVBekZ6Nmp6S2RDeU5WZVItcHB5TjJJODBTcWVFeVRnOERrUUtHVWQxeFY5NG8tUGhvRGk1S3ZSX2Q?oc=5",
+        "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
+        "source": "InsideEVs"
+      }
+    ],
+    "body": "<p>Tesla has filed a flurry of paperwork in the past week that, taken together, reads like a company trying to will a robotaxi business into existence through sheer bureaucratic momentum. In Florida, Tesla submitted a $2.84 million building permit for a robotaxi hub in Orlando. In California, Bloomberg reports the company has applied for a permit to test driverless vehicles without a human safety monitor behind the wheel — a state where Tesla's Autopilot and Full Self-Driving systems have long operated under supervision, but where true driverless testing is a different regulatory animal, one that Waymo has dominated for years. And according to InsideEVs, Tesla is positioning itself to challenge Waymo specifically in the Bay Area, the market Waymo treats as its home base and its proving ground.</p>\n\n<p>What makes this notable is the gap between ambition and reality. Tesla does not yet have a commercial robotaxi service running anywhere. The company has offered limited robotaxi rides in Austin with safety drivers or monitors aboard, but it has not cleared the regulatory and technical hurdles that would let it carry paying passengers with nobody in the driver's seat, at scale, the way Waymo already does in Phoenix, San Francisco, Los Angeles, and Austin. Elon Musk has spent a decade promising that full autonomy is a software update away. The permits are evidence that Tesla is finally building the physical and regulatory scaffolding to back that promise up — or at least to look like it is.</p>\n\n<p>For the robotaxi industry, the significance isn't that Tesla filed some paperwork in Orlando. It's that Tesla is choosing to fight on Waymo's own ground rather than carve out easier territory. Waymo's advantage has never just been its sensor suite; it's the years of accumulated permits, city relationships, mapping data, and regulatory trust built market by market, block by block. By aiming at California and talking about the Bay Area specifically, Tesla is signaling it wants to beat Waymo at a game Waymo invented, rather than simply find space where no incumbent exists.</p>\n\n<p>That matters economically because robotaxis are one of the few genuinely new transportation businesses to emerge in a generation, and whoever controls the most cities controls the data, the margins, and the public's sense of what autonomous travel feels like. It matters to ordinary people because competition between Tesla and Waymo — assuming Tesla's bet pays off technically — could mean cheaper rides, more coverage, and faster deployment than a Waymo monopoly would produce on its own. But it also means two very different approaches to safety validation, camera-only versus lidar-equipped, will be tested in the same streets, with the same pedestrians, under the same regulators' scrutiny. The permits are a starting gun. Nobody has run the race yet.</p>",
+    "slug": "tesla-pushes-robotaxi-ambitions-into-waymo-s-territory-a02144"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmdFOEVxRERmeUZwOGRaSGRJYVF5TTdZV2NWc2ZBZXdmU0VYa3dHSC1sN1ljR2tSazBoLWstMkplNUxlMEp4UlZvRk5uY2xGSmxzNEstV3JhUjF1SG93ejk1S3U2UWNUSnZMYnNDYl9oRnZEc1BfTnNhX1V5LVAzYS1DYTdmdk1jOG5uOG5R?oc=5",
+    "title": "GM’s Cruise Agrees to Pay $70 Million Over Robotaxi Fraud Claims",
+    "source": "Law Commentary",
+    "published": "Wed, 16 Dec 2026 19:19:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "GM's Cruise will pay $70 million to settle fraud allegations over misrepresenting the safety of its robotaxi fleet.",
+    "companies": [
+      "GM Cruise",
+      "General Motors"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "regulatory enforcement"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNlBpeXh6bWlCWnBWZFVremR4WWt4b3RsYjdjaGlvRk5JYlpsTV8tSWVkeHZheUxxQVAyeUZUUWVsTi1aWTAwUlZuQnZDdkNrU1VqTTlNTlNRZWdaNnhZUFpQMFE0X2M4T2M3bm5JXzFMWFg4d2VjUjh1NmhGNjR1bDQxSDR2QmlqUmRoY1RWSkwwdkU?oc=5",
+    "title": "Tesla applies for driverless vehicle testing permit in California",
+    "source": "The San Joaquin Valley Sun",
+    "published": "Wed, 16 Dec 2026 20:07:28 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla has applied for a permit to test driverless vehicles in California, moving toward expanded autonomous operations.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "testing",
+      "California"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOEM2U1g5QVk3azRLR3FsTDB6Y0szQXJvX253Tkotd0tteWtOSWVmdzh3aDF0cWlsUEY2cGdBdU9fd0VNNEZrNmFiQ2Zlc3JLNXBnTDdVeENHbERYOTFxZjUyaVNhWjA4a0xTTDRHQmdWNGxlX2VydVdIR3FGajVzV2Q2ZW55SWNvUnI4dkVhaDdCemxWQVlkTGdLYU5mMjUxTC02VXRpTE1qU01zTjBSalJNZ0MweGd0d2RaM25wZDFxbHJNQXRLdFJxbURRLVZFTDFGa3NwWHhabVJ2MUxJSVJ2ZEJIWVZ6enpwSg?oc=5",
+    "title": "Manteca approves nearly $340,000 agreement for autonomous police drone",
+    "source": "ABC10",
+    "published": "Wed, 16 Dec 2026 07:18:00 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Manteca, California approves a $340,000 contract to deploy an autonomous police drone for surveillance and emergency response.",
+    "companies": [
+      "Manteca Police Department"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "law enforcement",
+      "public safety"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYU5zTGVFbFZXNFM5eU9PM0xJdlVmNFkwMXliUzljZWpraFJIc2E2NWtyS21oVy1JWFlWbHhDQm9KRWdab3BkWm44N1IyaXF5c3VEYXdaLUdkSFBEWG1KYmxyNzBVY0U1X2ItUTBpekxSQ0YySEhjMU90YU1XalhRQmo1Z0ZwUG52S1Q5b29oRlA?oc=5",
+    "title": "US to boost unmanned warfare with $4.9 billion major defense expansion",
+    "source": "Interesting Engineering",
+    "published": "Wed, 16 Dec 2026 19:58:00 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "The US Department of Defense announced a $4.9 billion expansion of unmanned warfare capabilities, marking a major escalation in military drone investment.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "military drones",
+      "defense spending",
+      "autonomous systems"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTZGdnhpRnR5dUc3OTZxdE9OYzhocXJGQ0RQVG0yYWhGek9ONFFOVWVNUDZOSG8xYlBzUXR5WU16ekRMelJraTB4dGxXd0xtMEU5a3FFOUpXLWE5ZnlBYzlURzI2b0tWMEM3MHo5WXdwSWY5Z2dlQ08tRzVyY2RDTzREZmlvVkx2aDdxaA?oc=5",
+    "title": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
+    "source": "DefenseScoop",
+    "published": "Tue, 15 Dec 2026 23:55:37 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "The Trump administration's Defense Secretary Pete Hegseth is signaling plans for an Autonomous Warfare Command through industry outreach and new policy memos.",
+    "companies": [],
+    "people": [
+      "Pete Hegseth"
+    ],
+    "themes": [
+      "autonomous warfare",
+      "drones",
+      "defense policy",
+      "military robotics"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55Ny04cDFYNmExMktFcXEwajExWmR2NnNPS0xLTHVUNTNMdXVsa1ozbGVhczlKNGI3dy1FV3cybTNZNWVhQUdicmpSRTBQOXlwZHRhVUMzZDI4TFJpNXhyZVBOcmN4blFqZlVtWnlpd2tPbHR3ZDhBU2ZB?oc=5",
+    "title": "Suffolk residents voice concerns over Amazon drone deliveries",
+    "source": "The Virginian-Pilot",
+    "published": "Wed, 16 Dec 2026 00:52:02 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "Suffolk residents express concerns about Amazon's drone delivery expansion in their neighborhoods.",
+    "companies": [
+      "Amazon"
+    ],
+    "people": [],
+    "themes": [
+      "drone delivery",
+      "community concerns",
+      "regulatory issues"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J?oc=5",
+    "title": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper",
+    "source": "Teslarati",
+    "published": "Wed, 16 Dec 2026 16:32:41 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "A Neuralink patient successfully controlled a motorized bed using only brain signals, demonstrating a practical application of the company's implant in everyday tasks.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "assistive technology",
+      "thought control"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbVdOZXdWVFg5c3VSQmViRW83WDh6aEtpalVidElLbjRXbGtmMG5heGZnNFQtMzEzNmRNeHlYMHRDUnkwcVBQT0RmZlZya1dWWU5PdE56cExrN2dTcEZTbk9JeU8yVG1WZU1ucXI2VHp3NTluRzBlZDVvTW9mZk5hQVZ6ZUNBUmRf?oc=5",
+    "title": "Neuralink Helps Dad With ALS Communicate at Soccer Game",
+    "source": "Tesla North",
+    "published": "Wed, 16 Dec 2026 19:50:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink's brain implant enabled a man with ALS to communicate in real time at his son's soccer game, demonstrating the interface's ability to function outside clinical settings.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "ALS",
+      "communication",
+      "neural implant"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWWxkU0xKbWdEcWNvLU1HWkswNklHeVdlUERqV3p0ZE5wRHdiOWF3M0x4ZUFKSUo4ZG1kTHRHTlRNRmdWVDZKR3g5V0F2OW9xZ3RlaEtrQmZXd1JBcVpMeFJfcmQ0aHFvRWtrS0s3bjl5RzVrS3h2RS1ab2VwRk1BcXl0ajJGbzM0bHJPNXFGbS0yaTB1Vk9Za29B?oc=5",
+    "title": "Neuralink Files Pivotal BCI Trial for 20 Paralysis Patients",
+    "source": "BASENOR",
+    "published": "Mon, 14 Dec 2026 22:03:50 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink has filed for a pivotal trial of its brain-computer interface in twenty paralyzed patients, marking the company's first major clinical test.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "paralysis",
+      "clinical trial",
+      "neural implant"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9IUmRFQkttX2NOSFNzUW9tak5xRlhWX3J0MU9MWHJqbU5JQ05CaU55dnA4ZjZNY2ZJX3ZDdG0xVFp6QQ?oc=5",
+    "title": "The Merge’s new Neuralink episode follows Brad Smith, not just his cursor",
+    "source": "Digg",
+    "published": "Wed, 16 Dec 2026 17:29:27 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "other",
+    "one_line": "The Merge's new Neuralink episode profiles Brad Smith, a Neuralink patient, rather than focusing narrowly on the technical feat of cursor control.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Brad Smith"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "patient experience"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+    "title": "Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery",
+    "source": "Boston Dynamics",
+    "published": "",
+    "topic": "Physical AI & Humanoids",
+    "category": "launch",
+    "one_line": "Boston Dynamics and Veho are deploying Spot robots to handle last-mile package deliveries alongside human drivers, with a pilot running in Boston and broader rollout planned for 2027.",
+    "companies": [
+      "Boston Dynamics",
+      "Veho"
+    ],
+    "people": [
+      "Itamar Zur"
+    ],
+    "themes": [
+      "physical AI",
+      "humanoid",
+      "autonomous delivery",
+      "last-mile logistics",
+      "collaborative robotics"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://waymo.com/blog/shorts/49ers-partnership/",
+    "title": "Waymo Courts Goodwill With MADD and the 49ers",
+    "source": "Waymo",
+    "published": "",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo is leaning into partnerships to soften its image and deepen local ties: in Colorado, it's teaming with Mothers Against Drunk Driving to pitch robotaxis as a holiday-season alternative to impaired driving, and in the Bay Area, it's becoming the San Francisco 49ers' official ride-hailing partner, with dedicated pickup zones and perks at Levi's Stadium.",
+    "companies": [
+      "Waymo",
+      "San Francisco 49ers",
+      "YWCA Golden Gate Silicon Valley",
+      "Mothers Against Drunk Driving"
+    ],
+    "people": [
+      "Suzanne Philion"
+    ],
+    "themes": [
+      "driverless",
+      "ride-hailing",
+      "autonomous vehicles",
+      "sports partnership",
+      "safety",
+      "impaired driving"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://waymo.com/blog/shorts/49ers-partnership/",
+        "title": "Waymo Courts Goodwill With MADD and the 49ers",
+        "source": "Waymo"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWZDOVY3SjlrUlNDRUVtZzR4OTBycjhfcTc4Yk9hTk5tYXVfdW4xM2t5T3FuVzdiRmRYaGhNQm9TMlN6dGxSYkplTENGVF9tM0JvNGZNWDVQTGJsYUJBT2lqdVNnU09vUWZFU2JqaFMyYmlJdUw2WW5wNEloMHhWblhzX3RNV3dmbHhiX1BCMDJzVXFpTW1NRjZxTjlDUG1q?oc=5",
+        "title": "Waymo teams up with MADD to reduce impaired-driving crashes in Colorado during holidays",
+        "source": "CBS News"
+      }
+    ],
+    "body": "<p>Waymo announced two partnerships this month aimed less at engineering milestones than at public affection. In Colorado, the Alphabet-owned robotaxi company is teaming with Mothers Against Drunk Driving to position its driverless rides as a sober alternative during the state's holiday season, a stretch that traffic-safety officials have long flagged for drunk-driving crashes. And in Santa Clara, Waymo has become the San Francisco 49ers' official ride-hailing partner, which means fans heading to Levi's Stadium this season can summon a driverless car to a dedicated pickup zone and collect game-day perks along the way.</p>\n\n<p>Neither deal involves new routes, new vehicles, or new regulatory approval — the kind of news that usually accompanies a Waymo announcement. Instead, both are exercises in reputation management, aimed at communities that have been wary, confused, or simply indifferent to the idea of empty steering wheels on their streets.</p>\n\n<p>The MADD partnership is the more pointed of the two. Robotaxi companies have spent years arguing, often abstractly, that autonomous vehicles will make roads safer by removing fallible, distractible, occasionally drunk humans from behind the wheel. Pairing with MADD during the holidays — a season MADD has targeted for decades with its own awareness campaigns — gives Waymo a concrete, emotionally resonant frame for that pitch: not \"autonomous vehicles reduce fatalities\" as a statistic, but \"call a Waymo instead of driving home from your office party\" as a specific, actionable choice.</p>\n\n<p>The 49ers deal works on different terrain. Sports partnerships are a familiar tool for companies trying to normalize unfamiliar technology — stadiums are crowded, high-visibility spaces where a brand can rack up thousands of small, pleasant interactions in a single afternoon. For Waymo, which already runs commercial service in the Bay Area, a dedicated pickup zone at Levi's Stadium turns a logistical headache — the post-game crush of rideshare traffic — into a showcase moment, with fans experiencing the service at a time when they're relaxed, in groups, and inclined to associate it with a good outcome: their team, presumably, having won.</p>\n\n<p>Taken together, the two deals suggest a company that has moved past the phase of proving its technology works and into the phase of persuading ordinary people to like it. That's not a small task. Autonomous vehicles still provoke skepticism tied to safety incidents, labor concerns, and a general unease about ceding control to software, and no amount of mapping sensors or safety-driver data fully answers those worries in the public imagination. Partnerships with trusted institutions — a nonprofit built on grief and advocacy, a hometown football team — do some of that persuasive work by association, lending Waymo a kind of borrowed credibility.</p>\n\n<p>For the robotics and autonomous-vehicle industry more broadly, the pattern is instructive: as the underlying technology matures and expands into more cities, the harder problem may no longer be engineering but emotional — convincing a skeptical public, one holiday car ride or one tailgate at a time, that a car without a driver is something to trust rather than fear.</p>",
+    "slug": "waymo-courts-goodwill-with-madd-and-the-49ers-69e8c8"
+  },
+  {
+    "url": "https://waymo.com/blog/shorts/dec2026safetyhub/",
+    "title": "339 Million Miles Later: New Data Shows Waymo Prevention of Collisions",
+    "source": "Waymo",
+    "published": "",
+    "topic": "Driverless",
+    "category": "research",
+    "one_line": "Waymo released updated safety data showing its driverless cars have been involved in 95% fewer serious-injury crashes than human drivers across 339 million autonomous miles and eleven U.S. cities.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "safety",
+      "collision prevention"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://jobyaviation.com/news/blade-partners-with-tropic-ocean-airways-launching-commuter-flights-between-miami-and-palm-beach",
+    "title": "Blade Partners with Tropic Ocean Airways Launching Commuter Flights Between Miami and Palm Beach",
+    "source": "Joby Aviation",
+    "published": "",
+    "topic": "Flying Cars & eVTOL",
+    "category": "launch",
+    "one_line": "Blade, a Joby Aviation subsidiary, is launching seaplane commuter service between Miami and Palm Beach starting January 5, 2027, with CEO Jason Schmidt of Tropic Ocean Airways operating the flights at $210 per seat.",
+    "companies": [
+      "Joby Aviation",
+      "Blade",
+      "Tropic Ocean Airways"
+    ],
+    "people": [
+      "Jason Schmidt"
+    ],
+    "themes": [
+      "urban air mobility",
+      "seaplane",
+      "commuter service",
+      "South Florida"
+    ],
+    "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
     "duplicate": false,
