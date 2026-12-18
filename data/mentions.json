@@ -144478,7 +144478,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -144583,7 +144583,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -144713,7 +144713,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -144739,7 +144739,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -144796,7 +144796,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -145023,7 +145023,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -145124,7 +145124,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -145202,7 +145202,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -145228,7 +145228,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -145467,7 +145467,7 @@
     "first_seen": "2026-12-11T07:26:02",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -146147,7 +146147,7 @@
     "first_seen": "2026-12-12T07:21:54",
     "week": "2026-W50",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -146945,7 +146945,7 @@
     "first_seen": "2026-12-13T05:48:06",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -147395,7 +147395,7 @@
     "first_seen": "2026-12-14T05:24:47",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -147458,7 +147458,7 @@
     "first_seen": "2026-12-14T05:24:47",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -147539,7 +147539,7 @@
     "first_seen": "2026-12-14T05:24:47",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -147724,7 +147724,7 @@
     "first_seen": "2026-12-15T11:48:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -147829,7 +147829,7 @@
     "first_seen": "2026-12-15T11:48:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -147908,7 +147908,7 @@
     "first_seen": "2026-12-15T11:48:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -147962,7 +147962,7 @@
     "first_seen": "2026-12-15T11:48:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -148703,7 +148703,7 @@
     "first_seen": "2026-12-16T07:16:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -149969,7 +149969,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -150049,7 +150049,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -150130,7 +150130,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -151061,7 +151061,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -151141,7 +151141,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -151237,7 +151237,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -151527,6 +151527,1112 @@
     "week": "2026-W51",
     "why": null,
     "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0oyZjZNRkRkbzVTWGVleXhpQURUcXNxSUtsQk5RRHRlc1B6ek1mR1NZM3Z6QjNIMGt3QW5PSmJiY3kxck5qSmVPa3lhTUpoc0VFaGhXaGV1SFpldDljQTljcmZ6dDZiY0hjcUNNYmgyWWV4MkoyaGR0S3FyT2hsVlhfOU1saHF4blBTQUNfT0ZmbDRTZDhTMjFjUi1ERGct?oc=5",
+    "title": "Student gives 'forgotten' lab robots a second life",
+    "source": "ASU News",
+    "published": "Fri, 18 Dec 2026 18:05:33 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "An Arizona State University student repurposes abandoned laboratory robots, though the story reads more as a human-interest profile than a concrete development in physical AI.",
+    "companies": [
+      "Arizona State University"
+    ],
+    "people": [],
+    "themes": [
+      "robotics",
+      "physical AI",
+      "repurposing"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd1NOVWV2YTJmRXduV3ExajVEQ1FjQmpVemFnLUVxemlLOGRwb3l1RUVaYktWb010SmltYUVvSzY2NFhKemoxcXBNTjdOMnp6R25mRWM2VzE5M1IwM3h5X3cyOV9BWTJZcHBTN0JiLXZxQnVVUzB3UDlJLW9MaWJkM0o1NlhvY2x4Nzc3ZEU4YjI1b1JkczBsaHR5V2hsUlB6TjBzSklYQnl4YXh2UUdnc3BlRUF4a3pZQTl5S0NMbmJTc2FYeElvdDAxR1ExS2pLMlh4M05jZzZMTjA?oc=5",
+    "title": "Nine Departments Issue Guidelines for Humanoid Robot Standard System Construction",
+    "source": "Gasgoo",
+    "published": "Fri, 18 Dec 2026 10:05:50 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "Nine Chinese government departments jointly issued standardization guidelines for building humanoid robots, signaling state-level coordination on physical AI infrastructure.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "standards",
+      "regulation",
+      "manufacturing"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNczlDMWFwemxqeWRydXoxeEVzNVREV3dRWUNNakNYTmhHRlFBdWlOSTFTeDVGRXJRZHZJWTZRMUExaWVoSVlONEFJT0Vyd3RTRlFyZjRKZjNHU1otRjNndzVtM2hUclBXQlJYVWRMcVVQVGNwV0E?oc=5",
+    "title": "Amazon's Home Humanoid Robot Sprout Stumbles Repeatedly in Demo, Priced at $50,000; Developer Says Home Entry Still Years Away",
+    "source": "BigGo Finance",
+    "published": "Fri, 18 Dec 2026 18:05:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Amazon's Sprout humanoid robot stumbled through a public demo while the company priced it at $50,000 and acknowledged that viable home deployment remains years away.",
+    "companies": [
+      "Amazon"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "home robotics"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
+    "title": "Amazon’s Robot Built For Household Chores Is Clumsy But Charming",
+    "source": "Bloomberg",
+    "published": "Fri, 18 Dec 2026 14:15:09 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "Amazon's household robot prototype demonstrates dexterous ambition but remains functionally limited, a familiar checkpoint in the long march toward domestic automation.",
+    "companies": [
+      "Amazon"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "humanoid",
+      "household robotics",
+      "domestic automation"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcWpZWU9TLWNEdTNRTTNQT1RXODNzWk1qVnZNN21iWGtxZW5sMFhfLWQ1dHFPaXNORlhmNVhpaTR4blk4aVdiZ0haS3Y0T1Nna3paSngxRG81VEszYUg2NzZpVVVsekxFVmVRMWJoOVJGVVB1R2lCVXpFQnNxVUFSNlpqOFRGNlVuMlhxYWlpMnhIa0g4NWNGQ1dWM0ZUeUdLSktmdWRPaVdKZW1RQTZoTnMzWDJ1MFBXc0l1ek5wZlZrejg4bG81RVd6ZmstWEZETDJUTTRfZzFHaHVhenU3VHVSRTZKU1pCaDNDZ1FGallCeXRGWGF6d3VvaGtTX3hHdWtZRw?oc=5",
+    "title": "Toborlife AI Returns to CES 2027 with Unitree to Demo Humanoid Teleoperation and the Toborverse Data Platform",
+    "source": "Democrat and Chronicle",
+    "published": "Fri, 18 Dec 2026 17:15:59 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Toborlife AI and Unitree will demonstrate humanoid teleoperation technology and the Toborverse data platform at CES 2027.",
+    "companies": [
+      "Toborlife AI",
+      "Unitree"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "teleoperation",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOVhkWndzTGdKQTBCVUV4akI5VkNHYzhwMUFsTlJnN2ZnUXg0RFlvUHQ1Nno1M0hOdW9CR3FBTWR0VTRmX1o2QVdmWFpvenlmVTNTMXVISkh0a1JEeEJpOXIwMndZSXo5cEJTQV9JVE9hMkc0cnJyUjlmc3lmam0wcWFzV2h3SVpBeW5sLW9Rc1JSRm8yWC00RVd2N0VEaEJsTDVPcUFQMnkxRTJvQW56U2VpUXZXN3RWdW9vdDJ6VVl2ZXRDLU5xT2dpZlM?oc=5",
+    "title": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems",
+    "source": "Forbes",
+    "published": "Fri, 18 Dec 2026 02:53:30 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Forbes surveys the $13.9 billion in physical AI funding raised through 2026 and identifies three structural problems facing the sector.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "funding",
+      "robotics"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5",
+    "title": "\"This thing is not going to Mars\": Inside the turmoil at humanoid robotics startup Foundation",
+    "source": "Business Insider",
+    "published": "Thu, 17 Dec 2026 23:20:00 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "Foundation, a humanoid robotics startup, faces internal turmoil as the company grapples with the reality that its robot won't meet its ambitious Mars-deployment goals.",
+    "companies": [
+      "Foundation"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1McGdHUXJ2czlwSFZjNXJvcE9rVjFtVE1scUdvZkNXN0lWYXB2dXhpQ0lESWhWNG4wR1dWaDFZUnNLTVhPQTNGcWpCODFVOXlCSFQwN0pVWHB0R3FORnVHNTVRV25tMmxBX3FVLThwX1R4eUJKRVJ2MTNHbldCSTA?oc=5",
+    "title": "China maps out humanoid robot standards system, targeting 100 key standards by 2028",
+    "source": "digitimes",
+    "published": "Fri, 18 Dec 2026 08:20:00 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "China announced a standards framework for humanoid robots, aiming to establish 100 key technical benchmarks by 2028.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "standards",
+      "physical AI",
+      "regulation"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORzVldDNuOU9HRGROSmp1MWNHZEQxMVFLRDFMVFdpUy1ZUmtIR3FibjZMWDdseHpxbEFwUk9BOFRlR1NEV0tCRzY4VXQyeVVVSmZQc21tbC1XNE9xZndNdncyTTRlMnNPZ25SN21EWXFqbW40Y01jMTBFT1VycVhLd05saDU3c2dqYXc?oc=5",
+    "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+    "source": "The Robot Report",
+    "published": "Thu, 17 Dec 2026 20:05:38 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Intel's VP of robotics discusses strategies for transitioning physical AI systems from laboratory prototypes to real-world deployments.",
+    "companies": [
+      "Intel"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics",
+      "deployment"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRS1LZ0UxWE1mRkw4eGY1M2FaQkRpYUN4dTFITHpuc2tSeUN0cmJTMzU0UEYzZ28wclBlMmpxYjJKYWJ1YUhBVVFKNDB1VDhwd2U2R3lVbkZmYjM5eHhBR2JnZDg5T2VRNnkwZE45TFBCcmZ5X1VWOGtGa255aFhrdW5PdHhtcVJud3FPczlSWmlfUGlZVVdzeDZZREVHX1Q3WXc2TjJUSkFqb0h0YjBBeFdn?oc=5",
+    "title": "Tesla Ramps Up Humanoid Robot Efforts: Data Collection Video Surfaces, Operators Required to Walk Over Seven Hours Daily",
+    "source": "Moomoo",
+    "published": "Fri, 18 Dec 2026 07:52:30 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "Tesla is collecting motion data for its humanoid robot by having operators walk seven-plus hours daily, a labor-intensive approach to building physical AI.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "data collection",
+      "robotics"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmExQzlsNnlzd1NrODktdE5yNWJoNjlWc1JEU3dkaWtTYjRkLWEzaHdJU1Z1NG11ZnZQWXdVNDFXOUhNampBSkxuUEpZcGNLU3BEOC1jcEpEMy10bzdpb0hfV3Q4dU04N3prX0xGb0I5VHRIaVYwalZBR0J0ZFlHOXlSNjhvbFdKS0Q0ejNNeFFkNWE2WEE?oc=5",
+    "title": "China is having so much trouble keeping track of its robots that it wants them all to get an ID",
+    "source": "Business Insider",
+    "published": "Fri, 18 Dec 2026 06:28:00 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "China's Ministry of Industry and Information Technology is mandating unique identification numbers for all robots as the country struggles to monitor its rapidly expanding robot population.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "robotics",
+      "regulation",
+      "manufacturing",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHJRRl85UGJoYTJZbWJJck8waVNiZkRaV002R2xjazQ2cmxLblFoOHUzbkkwRW5SamJ6dS1fUVpaczZWSVY0NWF2a1RXS1psbFV6bS1RdDJ4SHV2Nk13bHM5aWMwbm5pTE5DX0JRUUh5aFBoSHRFUVRwVEkwNUV4TnR1a01waWxpa0owOGc1bGZSLWJqY3pOd3EtME1Mb3B0Yk5MYmlHc2tyc1VyUUlFMXVDNGs0Zw?oc=5",
+    "title": "Humanoid robots take over the football field at AI Robotics Challenge 2026",
+    "source": "Newswav",
+    "published": "Fri, 18 Dec 2026 09:43:07 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "Humanoid robots competed in the AI Robotics Challenge 2026 soccer tournament, demonstrating advances in physical coordination and real-time decision-making.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics competition"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkdvY2xtdjYxVkFjTENodU9FTHNyNjhMUUxuZDJqX2RNR0Z3MnNYQjdxVG8xNFhDZFdEbFVJSE53NHVuWnB1MGRBRWp3anFta2hhVFBKOXI1aHVsaTk3NkN3TENfblU1YlRoYVUxVGZrOTJzY1JHQ29YaEUzbG1CeFJyb1BJNzQtVnBvNWY0Zi1IRExVMDQyU1N1bmJyMEs5d1BMemczdmc4dXFMT05hTA?oc=5",
+    "title": "Mayor Mamdani Launches Robotaxi Task Force, Tightens Testing Rules to Protect Public Safety and Working Drivers",
+    "source": "NYC.gov",
+    "published": "Fri, 18 Dec 2026 15:26:54 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "New York City Mayor Mamdani established a robotaxi task force and imposed stricter testing regulations to balance autonomous vehicle deployment with public safety and driver protections.",
+    "companies": [],
+    "people": [
+      "Mayor Mamdani"
+    ],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "regulation",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXdfeWFqWnp3ejZWR0NHczVnaHFnNnNMQm1GdDVjR0pWekhtX01hLTZNb1IzMC1ZS191TVJZSTNob284RWVScFNDZFlCcGFMNlNZdjc2QlJTeDdYLUplVms4YVZzZGJYX3BqYXVFc2dKWTVKQV9BaUZrMTk2R2U2OHk0ZDl6M2cxU3U0ZTh4WTJiek84QllKcVpB?oc=5",
+    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+    "source": "TechCrunch",
+    "published": "Thu, 17 Dec 2026 22:55:45 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Tesla Cybercab crashed in Texas as the company pushes its robotaxi ambitions forward.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ20zV2NDX01aU0lCQ2RrNUlzR1FDbzEtTFNpSHF1SXQzMVVOU3hjenNXVjItQjBaS2dneUVSb2RvU2JobVVqN2ZnY0FJaXVxX1VvZWh3QU03MDlEYVVHeDI1cXNHaWI0ZS1uY0U4djVoTks5ZW9rNjlXY3k4NUttamxoakMzUXkwRFZoTHBvWTRVaUQ2VHJBZ3dmekQ5UklHdDhYWmd5WXY?oc=5",
+    "title": "Waymo Hits Regulatory Speed Bumps From Colorado to the Capital",
+    "source": "The Colorado Sun",
+    "published": "Fri, 18 Dec 2026 10:00:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's driverless ambitions are running into local governance: in Colorado, lawmakers are moving to draft new oversight rules for autonomous vehicle operators as deployment outpaces regulation, while in Washington, D.C., the company remains boxed out of expansion and is now eyeing Virginia as its next move. The pattern suggests Waymo's growth is increasingly a story about navigating statehouses and city councils as much as sensors and software.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "regulation",
+      "autonomous vehicles",
+      "geographic expansion",
+      "regulatory"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ20zV2NDX01aU0lCQ2RrNUlzR1FDbzEtTFNpSHF1SXQzMVVOU3hjenNXVjItQjBaS2dneUVSb2RvU2JobVVqN2ZnY0FJaXVxX1VvZWh3QU03MDlEYVVHeDI1cXNHaWI0ZS1uY0U4djVoTks5ZW9rNjlXY3k4NUttamxoakMzUXkwRFZoTHBvWTRVaUQ2VHJBZ3dmekQ5UklHdDhYWmd5WXY?oc=5",
+        "title": "Waymo Hits Regulatory Speed Bumps From Colorado to the Capital",
+        "source": "The Colorado Sun"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVkwb1dpLWZ5Mm16bF83RW1yNWdISnAzVjdocWpIc1U4SXZKRU1uSEUtb3FNR2R2N1FMM05yYW1oVlpueW05SzhtZlBfcGRRcGh0dUtJVFhPVlVka3JaYTFOTUIyLXlwTEFiUzdhYUtWTzFveW1kUHFMSEYtcjZoeFlCNjJfc0F5MHlhWmxJWC1HNkN1NUc4VDdhMTNxQVFnemFWYlpRTzNVcUFFY3czTWlRZ1RuUHRPaGtTeg?oc=5",
+        "title": "Driverless rides are expanding across the country. In D.C., they're stuck in neutral as Waymo eyes Virginia",
+        "source": "WUSA9"
+      }
+    ],
+    "body": "<p>In Denver this month, state lawmakers began drafting legislation that would impose new oversight on companies running driverless vehicles on Colorado roads, with Waymo named as the obvious test case. The move, reported by The Colorado Sun, comes not because of any single dramatic incident but because the technology has simply gotten ahead of the paperwork: Waymo's white Jaguars have been logging rides in the Denver area faster than the legislature has been able to write rules for them. Lawmakers say they want a framework before deployment scales further, not after.</p>\n\n<p>Four hundred miles east, in Washington, D.C., the company is stuck in a different kind of jam — one with no sensors or software involved at all. Waymo's driverless service remains boxed in by the city's own regulatory limits, unable to expand beyond its current footprint even as the company pushes into dozens of other markets nationally. According to WUSA9, Waymo is now looking across the Potomac to Virginia, where state rules are friendlier, as its likely next move in the capital region.</p>\n\n<p>Taken together, the two stories describe the same phenomenon from opposite ends: a company that has largely solved the engineering problem of driving a car without a human, and is now discovering that the harder problem is civic. Colorado's lawmakers aren't trying to ban Waymo; they're trying to catch up to it. D.C.'s stasis isn't a verdict on the technology either; it's a council that hasn't gotten around to writing the rules that would let it in. In both cases, the constraint is political bandwidth, not technical readiness.</p>\n\n<p>That matters beyond Waymo's quarterly expansion plans. The company has positioned itself as the national leader in robotaxis, and its growth trajectory has become something of a bellwether for the industry's investors and for cities deciding whether to welcome autonomous fleets at all. If statehouses increasingly respond to deployment with retroactive rulemaking, and if cities like Washington simply decline to act, the map of where driverless rides are available will be drawn less by where the sensors work and more by where the lobbying succeeds. Virginia's apparent openness, set against D.C.'s paralysis, previews a familiar American pattern: a patchwork of state and local rules that companies learn to route around, the way they might route around a construction zone.</p>\n\n<p>For riders, the practical effect is uneven access — a Waymo in Tempe, none in the nation's capital, and in Denver, a service whose future shape will be decided this legislative session by people who didn't build it. For the industry, it's a reminder that scaling a fleet of robots is, in the end, a negotiation with city councils and statehouses as much as a test of lidar.</p>",
+    "slug": "waymo-hits-regulatory-speed-bumps-from-colorado-to-the-capit-f9a250"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pVYWU3LTFZdkFldWpSeEZwMzc4VEpDeUZBeWJHTlBoeXQwNTZKd0QwWGRBTUtBZy1fZE54Vm8ybTZDcGlMeGdfVnpUTnRlTDM0TVM0VmJzMlBiWjItd09iSVhFOGJDNWtfUkM0b0xDZ09ZSFlOcVJmdTd2SGpndWxOSDBORnFmc2Yxek5HcE9SVV9jSmZZa00ydXZ2Mm9lcXRCenBoOFBpeUw3UHc?oc=5",
+    "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+    "source": "The Verge",
+    "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Rivian outlines its strategy to compete with Tesla in autonomous driving, though the company has yet to demonstrate comparable self-driving capabilities.",
+    "companies": [
+      "Rivian",
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous driving",
+      "electric vehicles"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVkwb1dpLWZ5Mm16bF83RW1yNWdISnAzVjdocWpIc1U4SXZKRU1uSEUtb3FNR2R2N1FMM05yYW1oVlpueW05SzhtZlBfcGRRcGh0dUtJVFhPVlVka3JaYTFOTUIyLXlwTEFiUzdhYUtWTzFveW1kUHFMSEYtcjZoeFlCNjJfc0F5MHlhWmxJWC1HNkN1NUc4VDdhMTNxQVFnemFWYlpRTzNVcUFFY3czTWlRZ1RuUHRPaGtTeg?oc=5",
+    "title": "Driverless rides are expanding across the country. In D.C., they're stuck in neutral as Waymo eyes Virginia",
+    "source": "WUSA9",
+    "published": "Fri, 18 Dec 2026 12:07:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo, unable to expand its driverless service in Washington D.C., is turning its attention to Virginia as a potential market.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "geographic expansion",
+      "regulatory"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnIxU3RDa3ZnXzZORFd5SjF5Ukx6TGlSM3IycFhvTEptZzBHaU8zRWRhSzdiT1JXWUlVUXZFWjZGT0RCQy1VbVdHWFBOUVB2TENpSlZrVUJZMlY0aVBSWi1aZVZWMGtPaXNCZTlCUzhpMklRNVRhZ0h4MjRsdGdRdk1HYWNJR3MxUGdQUWdfcHZRRTNIbmV6bA?oc=5",
+    "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
+    "source": "24/7 Wall St.",
+    "published": "Fri, 18 Dec 2026 15:38:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla's robotaxi was involved in a crash, adding to safety concerns shadowing the company's autonomous-vehicle ambitions.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "safety",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyOGliMVFDMzNUMk9xUGV0eTl1QjdmcFdVMko5cWZ3aVNJMFN5WldjNDVvU3hSRm9VSUp1aXl0QTY4OHJCQ2o4VW9fQjJpeEIyNXIxcGNROXkzMHBE?oc=5",
+    "title": "Self-driving cars could prompt other drivers to take greater risks on the road",
+    "source": "EurekAlert!",
+    "published": "Fri, 18 Dec 2026 10:50:11 GMT",
+    "topic": "Driverless",
+    "category": "research",
+    "one_line": "A study suggests human drivers may adopt riskier behavior when sharing roads with autonomous vehicles, though no specific research group or institution is named in the available snippet.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "human behavior",
+      "road safety"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHBnQVdXdFBaU05tNGpJQVY5eTMzQ1dYSVQydmUxNE00ZWlIeGcyaVB1WnFDLUI0X25JY3dQcC1aTTV6eW5mV0hkMGIyaFUzT1A2Vi1VTDNQRWwydkJ1SDZXNllVT0dtekF3X0RxaTJHTkszZlYySXJsQldsMUZ0ZjBkRXFzSllxejF2Nk5BemFiVk5wb2NfN2pRMlNCYW9SZTZiNg?oc=5",
+    "title": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt",
+    "source": "KEYE",
+    "published": "Fri, 18 Dec 2026 16:21:43 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Tesla Cybercab operating in autonomous mode collided on a Texas highway with no injuries reported.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicle",
+      "safety"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1pScHp3RGV0M29PeTJhbVRMVWI1MUNNQkEtcC04UlFhVS14bGthbXI5N1pKYWxHWWZaZ3pKemJGNWtJeTFZVEd4VXZfeWlTZUg3UGU4WnVqOXpDbXhxZGpfcFJBcm9Pb2dnaG5nM3BjRVhsYU45clFOQ2Q2WUlpVU1SNFkyNjU1NTlHS25yN3ItbEZkdV83aGtKZ0RnQWhPQ1ZOcDhKbnZLLVR3MTVDVVJaWjdrZw?oc=5",
+    "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
+    "source": "The Motley Fool",
+    "published": "Fri, 18 Dec 2026 09:30:02 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla's robotaxi fleet has crossed 1,500 vehicles, though analysts remain skeptical about whether the deployment will ever justify the company's market valuation.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlRU5SdFdQMnpyeUNuM1ZIOVV0NjFyUkYwYXBZT0s5Yjd0UmIwWmJwUnpoZ3Z1MW9oTWluZlFrNWNnZlVpUmJ6ZDV1d3pOckpFVzZ2T24xMnBlQU1iZF9Xa09felR0U09sLWlFeA?oc=5",
+    "title": "Tesla looks to expand Robotaxi to Switzerland",
+    "source": "Teslarati",
+    "published": "Fri, 18 Dec 2026 18:44:08 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla is moving to expand its Robotaxi service into Switzerland, marking a European foothold for the autonomous ride-hailing ambition.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "ride-hailing"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNVB6dXpKQVlTSFJQcTNKcWEzZVI1eFg3SC0wZldOYmNtLTAwMVlXRnpvZFlzLWtaZEtvNGdoMnBBa3RpSnJrbXdFTFlCeFk0MHNDV1dKcTBnbWtGQXFuYTNmb3VoRGRwSkhBUGQ0aEpyVHc4R3FzUXlRazg5RG5nejloNzBheTFWM3Q0akROaWRPaWvSAZgBQVVfeXFMTW82UW9tNzRrSWhicXZyNmlrei0waWRoUTZxX2kzaElzNmluOXBaeFQ2X0Q4MFh0eFpXN1dyeU4zUnRzRklJODFJX0o3UkR2dWRFYjdzUzEwbU1TXzZ5Q0lOM2swZXBHbmVnbHRTckRqMDFkU2Zkb2lYbDVaLUdhbzNZNy1US0VTNGpqS29pdmJlTGpUbUppLXM?oc=5",
+    "title": "NYC weighs robotaxis as Mayor Mamdani launches safety task force",
+    "source": "ABC7 New York",
+    "published": "Fri, 18 Dec 2026 17:59:14 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "New York City Mayor Mamdani launches a safety task force to evaluate robotaxi deployment in the city.",
+    "companies": [],
+    "people": [
+      "Mamdani"
+    ],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "urban regulation"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemlKdkw1QnZFTVlPaFFMcWdCUVJINWh4aENZaE5aNWs5cWJlMEJKYl9GNXNDSFBkZ3h6ZTVIRkQyOXBUNGpLVWJJdWhfSGdLVWJpZnIwMFBZSlpuM19QWWlKUVpyenVCOXN3VE85b2RGNnQySkt4aDV3Z1d6cDZzX05NazMxZ0NwRXE0NHU2eUlKY3plNFRMUWVIbWdPYXZRVkE?oc=5",
+    "title": "From Anxiety to Autonomy: Can Waymo Improve How Women Commute?",
+    "source": "Time Magazine",
+    "published": "Fri, 18 Dec 2026 01:24:25 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Time Magazine explores whether Waymo's driverless technology could address safety concerns that disproportionately affect women commuters.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "gender"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnRQbUpsWHdQeVJfQ0NXSjlxZmsweHJTSXVZREV0Ym12RXpfMTUyd0Zvcktlc3VVcmMtcDFhWHJvcVl3dExMN1N3MENLSW9taWFzZEg4ZDd5eEVjRlREbUY1N1FVaXZhbjdmQjNoZkd6eV9rZ1F6T2x2c1VqRGo0cGdRVWJYVFhtRXJ3RUhBLTNzbmEtOXpFSkhHRjlPRm1KazRvMdIBqgFBVV95cUxPS0FzNG1ET2Izd3pGVEdsbm40Y3NQa3ZmVDZCTTZXdDdYektNVVg2bnVWUWRvMkhSVDBzUUJKTkdYTUxNcHg2QWZ1dmpoVnVmYTBlR2FubXBGYVppMUlTczFuOTd5bkgzMUFCU08tVjJVNFN5LTBkODZDNlFIdXhQbUZpOHZxWnU5NEt3bHhWRFA0dV9QX3drUlJzVVNZRHEya2s2bVV3S0g5Zw?oc=5",
+    "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+    "source": "CNBC",
+    "published": "Thu, 17 Dec 2026 23:38:41 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Jim Cramer warns investors to avoid two rideshare stocks amid intensifying robotaxi competition.",
+    "companies": [
+      "Uber",
+      "Lyft"
+    ],
+    "people": [
+      "Jim Cramer"
+    ],
+    "themes": [
+      "robotaxi",
+      "driverless",
+      "rideshare",
+      "competition"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGpILTZ2TDBWSHJHanpBNTdTaVVrbHVhMUMxekNZM3FodFg3eFhuUk5wMjkxTGJ4MllTajVsOEtWSjZISnN4cmw0MDFZVXJoZ05RZHdvcVlVbTFHTnEwSTVPMWExYW9TZFplQ0U0ZXhPUlBaY0NEdkNENXNxNkJwSWpfTTlIWEhBcUMzbll5dVhXNGxXYzlydQ?oc=5",
+    "title": "Nuro tests driverless car at Las Vegas Motor Speedway site",
+    "source": "FOX5 Vegas",
+    "published": "Fri, 18 Dec 2026 01:08:00 GMT",
+    "topic": "Driverless",
+    "category": "research",
+    "one_line": "Nuro is testing its autonomous vehicle at the Las Vegas Motor Speedway, expanding its real-world validation beyond delivery routes.",
+    "companies": [
+      "Nuro"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicle",
+      "testing"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVVJVeGJ0enMzcWxneWdhZHcza2FwZW1fT2E3akdBdzRuVnpEVk9LaENQdHdrTzk4ZHRvdnR6Z29rZ1hSUUdHS254UlEyUlczVGFlMENQcXN5dldrd3pxeEY5bHpzazIxaGpMMVpQek51ZUprNjlnYmtZUkI5amNpQ0Y3eTJSNnNFb1pxVHdraDhSYXZ5TWNvVUFYN2JiTE1EUmlLWGRUTTR2ejJj?oc=5",
+    "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+    "source": "The Motley Fool",
+    "published": "Fri, 18 Dec 2026 02:00:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "An analyst predicts Tesla's robotaxi service will achieve commercial viability by 2027, though the company has yet to launch the service or provide timelines.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON0hlNnRaOXB1SER5Z2ZJNFlQYlJXVm0xY09aVWJtbUpEYXJSSTRxX1gzNXFyaVhyUFR0WGFEdkN1OGJjdUR1RHdudEk2d1lRQTFlWU1sZnN1YXZrTkZWekpnanZHWGFKQy1fMlNDR3NsY193MnEweEdEc0Y1MmJPLTRIdDlZbTFBZkRfbnYzQS01aEwzaTRVbkUwaXFJQ3ppTzRzM0U5X0ExdDdlS09PQzhB?oc=5",
+    "title": "Nuro Says It Hopes to Bring Robotaxi Tech to Las Vegas After Bay Area, Houston",
+    "source": "Electric Vehicles",
+    "published": "Fri, 18 Dec 2026 16:07:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Nuro says it hopes to expand its robotaxi operations to Las Vegas after launching in the Bay Area and Houston, though the company has not announced a concrete timeline or deployment.",
+    "companies": [
+      "Nuro"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTJ3ZE1oTzU4N0Q4NXRjcmJvdzhjZnIyMjVqclVuandnelM4M2FURzJYNmJUdDVKWi1zc0U3allDN0JWWF96S2JBM2w4eGRRVnNTSk5zNFoydWFiRk9VOFliSDdDQnVvdEstNHRIRlJKLWxIeVNqVktNeHp4WHc3cEhwcjZBZmJoUUNrcWJCc2E2V25KWXQxREtNM1hxSU9E?oc=5",
+    "title": "Tesla's Robotaxi Numbers Game: 1,500 Cars, Big Predictions, and Texas Bragging Rights",
+    "source": "Electric Vehicles",
+    "published": "Fri, 18 Dec 2026 12:23:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla's robotaxi fleet has crossed 1,500 vehicles, a milestone analysts say still falls short of justifying the company's lofty valuation. Even so, bullish forecasters are predicting 2027 as the service's breakout year, while an EV blog touts that Tesla's Cybercabs already outnumber Waymo's entire Texas fleet — a comparison heavy on speculation about future production and light on actual commercial deployment.",
+    "companies": [
+      "Tesla",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTJ3ZE1oTzU4N0Q4NXRjcmJvdzhjZnIyMjVqclVuandnelM4M2FURzJYNmJUdDVKWi1zc0U3allDN0JWWF96S2JBM2w4eGRRVnNTSk5zNFoydWFiRk9VOFliSDdDQnVvdEstNHRIRlJKLWxIeVNqVktNeHp4WHc3cEhwcjZBZmJoUUNrcWJCc2E2V25KWXQxREtNM1hxSU9E?oc=5",
+        "title": "Tesla's Robotaxi Numbers Game: 1,500 Cars, Big Predictions, and Texas Bragging Rights",
+        "source": "Electric Vehicles"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVVJVeGJ0enMzcWxneWdhZHcza2FwZW1fT2E3akdBdzRuVnpEVk9LaENQdHdrTzk4ZHRvdnR6Z29rZ1hSUUdHS254UlEyUlczVGFlMENQcXN5dldrd3pxeEY5bHpzazIxaGpMMVpQek51ZUprNjlnYmtZUkI5amNpQ0Y3eTJSNnNFb1pxVHdraDhSYXZ5TWNvVUFYN2JiTE1EUmlLWGRUTTR2ejJj?oc=5",
+        "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+        "source": "The Motley Fool"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1pScHp3RGV0M29PeTJhbVRMVWI1MUNNQkEtcC04UlFhVS14bGthbXI5N1pKYWxHWWZaZ3pKemJGNWtJeTFZVEd4VXZfeWlTZUg3UGU4WnVqOXpDbXhxZGpfcFJBcm9Pb2dnaG5nM3BjRVhsYU45clFOQ2Q2WUlpVU1SNFkyNjU1NTlHS25yN3ItbEZkdV83aGtKZ0RnQWhPQ1ZOcDhKbnZLLVR3MTVDVVJaWjdrZw?oc=5",
+        "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
+        "source": "The Motley Fool"
+      }
+    ],
+    "body": "<p>Tesla's robotaxi fleet has quietly crossed the 1,500-vehicle mark, according to recent counts cited by financial analysts, a milestone the company has not formally announced but which has become a totem for both bulls and skeptics watching Elon Musk's autonomous-driving bet. The cars are operating in limited commercial service, with much of the attention lately focused on Texas, where an EV blog has pointed out that Tesla's Cybercabs now outnumber Waymo's entire robotaxi presence in the state — a claim that says less about Tesla's commercial reach than about how early this race still is.</p>\n\n<p>The comparison is seductive and a little slippery. Waymo, which has spent more than a decade testing and refining its sensor-heavy approach, operates a smaller but fully driverless, revenue-generating fleet in Texas cities, picking up paying passengers with no one behind the wheel. Tesla's Cybercab numbers, by contrast, lean heavily on production ramp and future intent — vehicles built, not necessarily vehicles hailing fares. The distinction matters: a parking lot full of robotaxis is not the same as a public, scaled, commercial service, and conflating the two is exactly the kind of numbers game that has defined Tesla's autonomy narrative for years.</p>\n\n<p>That hasn't stopped the forecasting. One analyst, writing for The Motley Fool, predicts 2027 will be the breakout year when Tesla's robotaxi business finally achieves commercial viability — a bold call given that Tesla has yet to publish a firm national rollout timeline, regulatory pathway, or safety-validation framework comparable to what Waymo has spent years building. Another Motley Fool analysis takes a more sobering tack, running the math on what fleet size would actually be required to justify Tesla's valuation, which prices in autonomy at a scale far beyond 1,500 cars — figures in the tens of thousands, by most estimates, operating profitably and continuously.</p>\n\n<p>The gap between those two numbers — 1,500 cars on the road and the scale Wall Street has already paid for — is where the real story lives. Tesla's stock has long functioned as a bet on a future that hasn't arrived yet, and robotaxis are the clearest expression of that faith: a promise that full self-driving will someday turn every Tesla owner's car, and eventually a dedicated fleet, into a money-making asset. Investors have tolerated years of slipped timelines on that promise.</p>\n\n<p>For the robotics and autonomous-vehicle industry more broadly, the episode is a reminder of how easily production milestones get mistaken for commercial ones, and how much the public conversation about self-driving cars is shaped by vehicle counts rather than miles driven safely without a human, regulatory approvals secured, or cities actually served. Waymo's slower, methodical expansion — fewer cars, but fully operational — may prove the more instructive model. Tesla's bet is that scale and manufacturing muscle will eventually overwhelm that caution. Until the fleet grows by an order of magnitude and starts generating fares reliably, that bet remains, like so much about robotaxis, a story told mostly in the future tense.</p>",
+    "slug": "tesla-s-robotaxi-numbers-game-1-500-cars-big-predictions-and-b47872"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE9xY2g4ak9ISk9fdzFPRXZsVXR4RzdWd0VIdUs4amhIQ3hJTXV5MmFoamxDU2RqSFVDdV95UTVtZmZaeV9XU1lUR3ZjOGdueUgwcS1zVXNmLVZWYUhIbE9SdnhoS2dwRE5qRWVsd2ItMGdFN2tOeHh4d1A3SmNLMVBpSGJIOG41MzBvTlIwRVQtV2hZdUhUSENOVWRHU2Z0dl9sYjNKYm9lcWQxU19XbjdHWk44YUJLdEpEQjI2Yi0?oc=5",
+    "title": "KrateoSky Emerges from Stealth to Build the American Leader in Autonomous Aerial Robotics",
+    "source": "sUAS News",
+    "published": "Fri, 18 Dec 2026 06:52:05 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "KrateoSky has emerged from stealth to position itself as an American autonomous-drone maker.",
+    "companies": [
+      "KrateoSky"
+    ],
+    "people": [],
+    "themes": [
+      "drones",
+      "autonomous aerial robotics"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR0tuM1VhZXNBVGE3dENsTFd3elFCd0dCc1Mwd2JhbTdqaHc0TkFWRXNtU1BMYVEwSmc2NmtHV0kyR251aDVDWkpJTmdoNFJlYXF0YkxIaHBubDBqTThjVW1Ud051S19taU5hSzZrRkNXbnQ2ODF6bzg2b0dKcHV6WXEwa1hXQU40VXVxYndHWHNsQ0tveWQtMlZqVVJFRXVXOVd2ZF9R?oc=5",
+    "title": "Aga's joins growing list of restaurants using drone delivery in Houston",
+    "source": "Houston Chronicle",
+    "published": "Wed, 16 Dec 2026 18:28:10 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Aga's restaurant has begun using drone delivery in Houston, joining a cluster of food services adopting aerial logistics in the city.",
+    "companies": [
+      "Aga's"
+    ],
+    "people": [],
+    "themes": [
+      "drone delivery",
+      "food service",
+      "urban logistics"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWJjTUhjSnJ1Y2tLZ2REZXVtU3NlYU80VFAxVXRxXzU4QlZ1TnBlQkJkSlU4VEJwd1pzTXR0VlZCdDI0dG5zQXBTLWpDVEx5VWt6VFdVSzIxMUE1T1ZLUmxSSWc1UUtIUjNNSVE5VWxWWnFvYVAwRWxWcjNERXlQSjZqbGRXa19ReWtndTVzMnRvanhaRTJoUndWcXN1YWZyMHhfMHRObXBvcWUybXpNMTdrNFN2dnlxZGtwOHIteHZiaXJG?oc=5",
+    "title": "AI Chips with Post-Quantum Security Under Development for Autonomous Drones",
+    "source": "Unmanned Systems Technology",
+    "published": "Fri, 18 Dec 2026 05:21:48 GMT",
+    "topic": "Drones",
+    "category": "research",
+    "one_line": "Researchers are developing quantum-resistant AI chips designed for autonomous drones to withstand future cryptographic threats.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "drones",
+      "AI chips",
+      "post-quantum security",
+      "autonomous systems"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcEN5YThJNTlfdElUVnRDeVVXWWpxalVvU2MyWEpUQnFPa09RSkJMSWVqQXhjeVZqNU5xNEswTmgzMTJpbS1scU93eUJDQnJpcVhFWmFrXzRkVlJrdHdCYVdxajlhOUtReGliQkxYM2RFemZQb29BOE4tV0VYbVJGWDJIbVJwMlZtbF9GYklrSDl1V2NMTFVobDNXRi1PWHByWWRwWm5nU3REUmhydGRqN05CR0FWdDNsU2c?oc=5",
+    "title": "RocketDNA (ASX:RKT): How Autonomous Drone Deployments Are Reshaping Its Revenue Mix",
+    "source": "Kalkine",
+    "published": "Fri, 18 Dec 2026 07:55:00 GMT",
+    "topic": "Drones",
+    "category": "opinion",
+    "one_line": "RocketDNA's autonomous drone deployments are shifting the company's business model, though the article analyzes trends rather than reporting concrete developments.",
+    "companies": [
+      "RocketDNA"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drones",
+      "revenue",
+      "business model"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IOTJya283bVBJb2wtbzY4YzlFMW5wVi1KNXVGMENacUpKSVF4LXJGY0h3RThpamlySlNBUGFnQk1qMWhFdHNsUC05bnNaTndtazJMNWhyd1BjOEFPeGh0TVJB?oc=5",
+    "title": "Booking a BCI doctor: China's brain-computer interface clinics move from sci-fi into routine care",
+    "source": "Global Times",
+    "published": "Fri, 18 Dec 2026 13:24:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "other",
+    "one_line": "China is opening brain-computer interface clinics that treat patients outside experimental settings, marking the technology's shift from laboratory prototypes to clinical practice.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "medical application",
+      "clinical deployment",
+      "China"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeV9rYjZRcjVtWUIzMWVhYkRZeXc4c19meFN2a3FIOVNaeUI0dWFBOGpRVWY4V1ZYc0d3WUhyYTVwUVYtMEhBUFNramFyX2RJUnpmRGhuMnMyUXpZTXhiZFREU1hEZENsTVR6NGtueVhPY3JOZ0dxYzdtZ2M2ZXoyTEc5RWFXQVFoNnl5cnJCOFlJMkpLMHRqc1RXbXFPTFNHSjYtZUVOWm1ITjByMERablRUY1U1QkF0RnFjM3ZCMzN5Qkh1SnlTeEZCRnQxSnJEYkpxZ0hzQWE5WDdCZFNzaVctaFo3eUZTQmxfbw?oc=5",
+    "title": "First FDA pivotal trial cleared: Neuralink's Chandan Lodha on Telepathy, CAD by thought, and BCIs as the brain's oscilloscope",
+    "source": "Dealroom",
+    "published": "Fri, 18 Dec 2026 13:18:07 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Neuralink clears its first FDA pivotal trial, with executive Chandan Lodha positioning brain-computer interfaces as tools for thought-to-action control and neural diagnostics.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Chandan Lodha"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "FDA approval",
+      "neural control",
+      "thought-to-action"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSR0RwVV9MY19lSVo0YUlpSVN2QmREb19veU4tYkZYZ3lURG9uV1FHbzZhcEE0YmdMUnNJWXp1ajRaa2hneVB0UUtrYXUydm15eUhvcWlJbElibk0?oc=5",
+    "title": "Neuralink Wins First FDA Pivotal Trial for an Intracortical Brain Implant, Says Chandan Lodha",
+    "source": "BigGo Finance",
+    "published": "Fri, 18 Dec 2026 13:08:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Neuralink achieved FDA approval for the first pivotal trial of an intracortical brain implant, according to company official Chandan Lodha.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Chandan Lodha"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "FDA approval"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaWVmT3p1bFFtVEFqaERLUDljeUZKUlZSUERhSzVDR001UUNFQm9Oazd3U1FlanVQMVo0UXhYR0R1ZWhoaEY4cUNaMHFQN0hGV3NRNU5OdEg5aERreVdib2ljbzdUZVRoMGdGTVNsSXlUNXBkYjU4ZlJZT3lyYVVkd0JQbi1yLXNDMU83ZklldHBwU2ZDakhCekM1T1RZWGt3NHMydkZSekk?oc=5",
+    "title": "Brain implant startup Kaon looks to turn thoughts into speech, and it's hiring - San Francisco Business Times",
+    "source": "The Business Journals",
+    "published": "Fri, 18 Dec 2026 13:03:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "other",
+    "one_line": "Kaon, a brain-implant startup working on thought-to-speech technology, is running a hiring drive.",
+    "companies": [
+      "Kaon"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interfaces",
+      "thought-to-speech",
+      "neural decoding"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTXRVQnRFZVYteTR6NlhENnphMzhfakR2azNWU2pXd0I1QU9VTmFrY1J2SEE2SVlBSWswRkpTM3VxcEpNWl9rMmpObUdxVG1jbkplVG9iajJvaE1kY0tLaUY5bEVDc3R6TGZnVUJ1clRDZ21hakczdFFuT1lLRFU3MFZieWFOTHV0OC1iem1pRTJNU2hlVFhWVzltdVpzenNZUExTMHdwcXV6MzAxT09ESUJaUk1QbExpWGxZbW9n?oc=5",
+    "title": "Biomedicine | China moves ahead on brain-computer interfaces",
+    "source": "South China Morning Post",
+    "published": "Fri, 18 Dec 2026 04:15:06 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "opinion",
+    "one_line": "China's progress on brain-computer interfaces remains opaque, with state media claims outpacing independently verified evidence of breakthrough deployments.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interfaces",
+      "neurotechnology",
+      "China"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsaXZtcnF3d0VlQm1JWHhYdUR6dnNpVk1iYV82TjdKeW9iUXRPNVBWOFFEQzNuQ0J1SWJndmNoX2tmdlJwN0ZQMGlNTWhZMFA2ZU1ORzQ2cGdQWVU?oc=5",
+    "title": "Synchron's BCI Trial Pause and J&J's Monarch Launch Expose the Gap Between Technical Hype and Clinical Evidence",
+    "source": "BigGo Finance",
+    "published": "Fri, 18 Dec 2026 12:08:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "opinion",
+    "one_line": "An analysis piece contrasts Synchron's paused BCI trial with Johnson & Johnson's Monarch launch to argue the brain-computer interface field conflates marketing momentum with clinical validation.",
+    "companies": [
+      "Synchron",
+      "Johnson & Johnson"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interfaces",
+      "clinical trials",
+      "medical devices"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://www.zipline.com/newsroom/zipline-amazon-sign-agreement-for-drone-delivery-across-the-country",
+    "title": "Zipline, Amazon Sign Agreement for Drone Delivery Across the Country",
+    "source": "Zipline",
+    "published": "",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Zipline and Amazon struck a deal to deploy electric drones for ultrafast delivery across the country starting in 2027, lowering packages on tethers to avoid traffic and emissions.",
+    "companies": [
+      "Zipline",
+      "Amazon"
+    ],
+    "people": [],
+    "themes": [
+      "drone delivery",
+      "autonomous flight",
+      "logistics",
+      "last-mile delivery",
+      "electric aircraft"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://neurable.com/blog-posts/all-new-neurable-one-app",
+    "title": "Meet the All-New Neurable One App",
+    "source": "Neurable",
+    "published": "",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neurable releases a redesigned Neurable One app with real-time brain-state tracking and contextual insights, now available on iPhone with Android coming soon.",
+    "companies": [
+      "Neurable"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neurotechnology",
+      "mobile app",
+      "biometric monitoring",
+      "cognitive performance"
+    ],
+    "first_seen": "2026-12-18T19:27:53",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
