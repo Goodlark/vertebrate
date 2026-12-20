@@ -146783,7 +146783,7 @@
     "first_seen": "2026-12-13T05:48:06",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -146837,7 +146837,7 @@
     "first_seen": "2026-12-13T05:48:06",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -146997,7 +146997,7 @@
     "first_seen": "2026-12-13T05:48:06",
     "week": "2026-W50",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -147395,7 +147395,7 @@
     "first_seen": "2026-12-14T05:24:47",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -150049,7 +150049,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -150470,7 +150470,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -150551,7 +150551,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -150895,7 +150895,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -151981,7 +151981,7 @@
     "first_seen": "2026-12-18T19:27:53",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -152298,7 +152298,7 @@
     "first_seen": "2026-12-18T19:27:53",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -152604,7 +152604,7 @@
     "first_seen": "2026-12-18T19:27:53",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -152748,7 +152748,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -152876,7 +152876,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -153215,6 +153215,513 @@
     "week": "2026-W51",
     "why": null,
     "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hWnVWSUZ3cFJyS2dLeDFtOHRqUEZ4cHIwNVlOeWZtZUNBRDdqVWNHeE1rTUs2NExpOHRodHJ6YlFsNl9oOEVXcUxZQW8xVGhuQTVJZ09nTHRjVkdNZURvUV9n?oc=5",
+    "title": "China’s humanoid robot makers accelerate industrial deployment through open innovation, growing partnerships",
+    "source": "Global Times",
+    "published": "Sun, 20 Dec 2026 14:10:00 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "Chinese humanoid robot manufacturers are ramping up real factory deployments by collaborating through open-innovation models rather than pursuing proprietary approaches.",
+    "companies": [
+      "Chinese humanoid robot makers"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "industrial deployment",
+      "manufacturing"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TTV9ZYUZXeENrMkhKdEtNSlRfbG9VR3pvS1F2bW9UQ0hHR1puN2ctV1lfMGNqdlFvQ2NUZXRraElaNmlwT2xZeGUxMkh0eGE2aFRwRFZ6Q25uYXo5d0FwcEJiaFVCNlE?oc=5",
+    "title": "Automakers, suppliers bring AI and robotics to CES but are under pressure to turn hype into profit",
+    "source": "Automotive News",
+    "published": "Sun, 20 Dec 2026 11:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Automakers and suppliers are showcasing AI and robotics at CES while facing investor scrutiny over whether the technology can deliver commercial returns.",
+    "companies": [
+      "Automakers",
+      "suppliers"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics",
+      "CES",
+      "manufacturing",
+      "profitability"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOWVCOWNaQy0tRUg0SWtOWGxtNFRRTWkteDA1Q2d2NHJ1eG5hWjRyejJXQkYyY3pvYVRqcm90aXFjU1lELVpYb1BVelJvYW1EMWNkd2dwWW9RM0U3NWN3eUhpOVdhRDJxdVhsbnJ0aG5qZjcyXzBVaTF1VnhCdXZ3TGNB?oc=5",
+    "title": "Military humanoid robots: Rheinmetall enters a race that could reshape the hierarchy of powers",
+    "source": "Meta-Defense",
+    "published": "Sun, 20 Dec 2026 14:02:08 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Rheinmetall, the German defense contractor, is developing military humanoid robots as nations race to deploy autonomous systems on the battlefield.",
+    "companies": [
+      "Rheinmetall"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "military",
+      "physical AI",
+      "autonomous systems",
+      "defense"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDl6aUcxanZEaGtHRDhGb2hHY3F2REUteWVldjFYMWc4SmZEbFRuc1FkZm5lWWQ2aXc5T2dOV3pQcW9JaDQ5WFl3Sng4ZWZHbG9jWTFhSVVWUVJBc2tkSS1zQ3BZWkdBeDZyZnh6WFN6WldIRTg3S3prbWxCZVQtQW1qVDlwX0R4SjdFMXZ2LU56eTVfZ05ueFU4cmpaMHZKc1VVbHRCd3YtU0VNMGhseXQ5SmNOR0dyaDdFay1YWW9Xdw?oc=5",
+    "title": "Punky Tiger Labs demonstrates humanoid robot with persistent memory",
+    "source": "Robotics & Automation News",
+    "published": "Sun, 20 Dec 2026 16:07:58 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Punky Tiger Labs unveiled a humanoid robot that retains memory across interactions, a capability that could reshape how machines learn from repeated human engagement.",
+    "companies": [
+      "Punky Tiger Labs"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "persistent memory",
+      "physical AI",
+      "robot learning"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yM2pvWk9zTVk0aFV3X3BWakZQZmpTWFo2ZkxZYWlET2pBMEZHLU1wc0ZBQkRKV296enk1U244bWNjc0E0QW9BZ0tLZ3gweF9fcXl2eE9FdVJYTjFlYXJhanhzODNUOVN6cmd2QXpmTTBtSi1ab3dVWk41WXo?oc=5",
+    "title": "Humanoid robot nails triple aerial flips",
+    "source": "Xinhua",
+    "published": "Sun, 20 Dec 2026 12:37:16 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "A Chinese humanoid robot has demonstrated its acrobatic capability by performing three consecutive aerial flips, extending the technical benchmarks for bipedal machines.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "acrobatics",
+      "bipedal robotics"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUJ1NW1jcFE4SkJ5dTJfQ3MwVl9DbW11Z19qNlhJV21vSXh5b196cXFfUkpoWmYzQllFZk9KUzRXYUpvQWZxTkdDdXp6b3RYenZZN2FUSHFWOHhmcXJqcEM4c2Q0OTUwbEJpVHpObWRMb2ZvOFVpWENBVEwxSUE0UExWY01EbHQ2V2pheDNYay1NMTVpZWFleTgzMk1SM0tob2ktMDBZa0lCaDg0WWVnNzE4aXNlczVmVjlIYg?oc=5",
+    "title": "X-Humanoid unveils TianYi 3.0 wheeled humanoid robot in Beijing",
+    "source": "Robotics & Automation News",
+    "published": "Sun, 20 Dec 2026 15:13:49 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "X-Humanoid unveiled TianYi 3.0, a wheeled humanoid robot designed for industrial and commercial tasks, at an event in Beijing.",
+    "companies": [
+      "X-Humanoid"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "wheeled robot",
+      "industrial robotics",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUFB2RjJaVnNrUU5GWW11bG9aY2dPMjBrY3pzTm9jb01veXh2R1dlaWhVbjRsRU5sMktjU0s1b3NwS3hVazR3Y1lNZnJmMWNhVzV4Vko5ZjhMN3J6TVpJNU9BVnhUTnZTNGMzS3djek1EMHUxOHI1VDJXN09wemN0WW5vYUM3ejZSYUk4MUFLSjdERjhUdW5OSUdKbTF1ZVVscXhrbXdlLWllZF9Dem9UNkFSMmlXS216S2RvVXQ1TXlBTndu?oc=5",
+    "title": "Agility Robotics to demonstrate next-generation Digit humanoid at CES",
+    "source": "Robotics & Automation News",
+    "published": "Sun, 20 Dec 2026 16:06:12 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Agility Robotics will showcase an upgraded version of its Digit humanoid robot at CES, signaling continued progress in its bid to commercialize bipedal logistics machines.",
+    "companies": [
+      "Agility Robotics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "bipedal",
+      "logistics"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzNYZHVFckhMNjlNUnBMUG44QlRZRHZ5T2ZHdFo3eHlWU19JZDJfM0FqQnNhNXZiXzBuamZaTEdlT05zaGdMT3VRUlB5WVNMRlFWWDlySnRSQXhiWjh3Z2NwSDJkd21PTVBLbkpQVjFDRUZCRXRja1pmREVSWHM4WThGcUx5aDdERE1qNE9WUDVhSlpzYzBXUFZCLWZjZF9UQ2thOFhB?oc=5",
+    "title": "The Next Humanoid Robot Winners May Not Build Robots at All",
+    "source": "InvestorPlace",
+    "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "An investment analyst argues that profits in humanoid robotics may flow to suppliers and software makers rather than the robot manufacturers themselves.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "supply chain",
+      "investment"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1dmN3Z0Sjd5QXZicFdLeEtlaVJQOE1JbzhrdlE1Nmx6TlpDakMydFViQ1RnUUZvQTRqbWJuMkZiTVV0aHc4NmhzMUNMR29Zcmwyb013dGRoNHcwMm9NakRvQ2F5U21rcmY3YVZIMmhCMFljNElNX09NaVBMUUItMFplVFk2YjgtNmtsTjY1R1F2NnR6TDZXX2VuSFB0aE5TWjRCTEh3UUV3V2o0TFpnQzRxWjVYYXRlRFkydnpDdnlVam03VFJKZUFR0gHKAUFVX3lxTFBLTG5adWJCVnkxLWstTlItSlNSazRsYTBhSzNVZmxQWkNsTTh0RTAybUR3RjdpUGV2Q280MkJ1aGRCNi11a3ZESzIzY1NCd3YtX0dKNERCMWZicXp0dlhERnVXdmdVT1ZYUlM1VGR6ZHJXbHJwVjl6WWFvbHRHSEtDclJ5TXZyZ1d6eWpCaERZZmJZaE5ha1k4dGVEeWZ3X0ZkLVM5RDFldC1wcHpxLVczLXBIcWRqcEQwaGFCSWlhRFdMMEVOQ3NsWVE?oc=5",
+    "title": "World badminton champion Shi Yuqi outlasts robot in real-world AI showdown",
+    "source": "South China Morning Post",
+    "published": "Sun, 20 Dec 2026 11:00:14 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "World badminton champion Shi Yuqi defeated a physical AI robot in a competitive match, demonstrating the gap between machine coordination and human adaptive play.",
+    "companies": [],
+    "people": [
+      "Shi Yuqi"
+    ],
+    "themes": [
+      "physical AI",
+      "robotics",
+      "human-robot competition",
+      "embodied AI"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kMUtyU0VZU1d6VFQ4dHc2YXUtYnVaZmxGQzRQMDRSWTMycVlaSGVWTGQwSmpHLVpTSFZBTVF6dlM3d0oxaHpfeGVCZEo2cHJBUVBXUGt6X04tVU5rNzlwNU53?oc=5",
+    "title": "Human-robot badminton match hailed as 'AlphaGo Moment' for embodied AI",
+    "source": "Global Times",
+    "published": "Sun, 20 Dec 2026 08:30:00 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "A team of researchers orchestrated a human-robot badminton match, positioning the feat as a watershed moment for embodied AI akin to AlphaGo's chess breakthrough.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "embodied AI",
+      "robotics",
+      "human-robot interaction"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFpQWUE5MTl5US1YUzhuMTh4cTlaZHdJUXZ4MFlpYmY4MmdqZzJBSTFzcE5IaEtQQ0RWOGgydkdLanhhWXh1MFF3RktyNzllM0NlQ21Ha0VhcV9lR3VHZmFTblJBeHBvQk9YUnBkU0lzcmdwYXJYaDZWX2ZVVk9YeGNGUXhxTkU1aHZHS2hTTjFsc1VndXNmT0Q1cXFQazBGb2pv?oc=5",
+    "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+    "source": "TechCrunch",
+    "published": "Sun, 20 Dec 2026 17:05:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "TechCrunch publishes a profile or retrospective on how someone pivoted from casual logistics to founding a driverless trucking company.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous trucks",
+      "logistics"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmJ2MjBOV2gzbk5YZWVHZmFlZXUzMTc2VkJ1TVh1QkxJTEFkclprUzNPSnlPT25XRExBdXVIZFd4T3pOS3RpZ0IwVzZNeTRJNGZSRTNiTUZqeEVfTTE4S2NsZ1VkZkdfbG45ZFhuZEplSlYwWEFOODhaekMtS1o2UVRkWGFFVk83U2tZOFhzOGRRbzVTQlNfdDJScHIxUGtSR0c0QWxKY3p3dw?oc=5",
+    "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+    "source": "24/7 Wall St.",
+    "published": "Sun, 20 Dec 2026 17:28:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A financial analyst speculates on how Waymo's robotaxi ambitions in New York might affect Uber's stock valuation.",
+    "companies": [
+      "Waymo",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxis",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2hST3ZtUENDTWNYZVN0UW95eko1YkhOTkVRRVlxZDVFS2xNMHR0Y2t6MTZhMzNveEZ1M2pfdnZuQWlaRFlSV1E0RlpVd1FPNU1tM3E2UG4taVVZRUxWQlBMbTJuM1dGNlpGckNZaDYzV1FvSDlYcWhEb0ZOd05Gb0hnRG1VSWNlejZRUkJUSEdJVGhBZWp5c0RpOVZocDlPZW94S3E1a2R2ZkZKWWdZ?oc=5",
+    "title": "Waymo's Robotaxi Push: New York Ambitions, Dallas Safety Data",
+    "source": "Dallas News",
+    "published": "Sun, 20 Dec 2026 13:02:12 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's expansion plans resurface in two different guises this week. In New York, speculation swirls about what a robotaxi entry could mean for Uber's stock, while in Dallas the company released new safety data offering a rare, concrete look at how its driverless cars actually perform on Texas roads. Together the items show Waymo navigating both investor optics and the harder work of proving safety on the ground.",
+    "companies": [
+      "Waymo",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "safety data",
+      "robotaxis"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2hST3ZtUENDTWNYZVN0UW95eko1YkhOTkVRRVlxZDVFS2xNMHR0Y2t6MTZhMzNveEZ1M2pfdnZuQWlaRFlSV1E0RlpVd1FPNU1tM3E2UG4taVVZRUxWQlBMbTJuM1dGNlpGckNZaDYzV1FvSDlYcWhEb0ZOd05Gb0hnRG1VSWNlejZRUkJUSEdJVGhBZWp5c0RpOVZocDlPZW94S3E1a2R2ZkZKWWdZ?oc=5",
+        "title": "Waymo's Robotaxi Push: New York Ambitions, Dallas Safety Data",
+        "source": "Dallas News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmJ2MjBOV2gzbk5YZWVHZmFlZXUzMTc2VkJ1TVh1QkxJTEFkclprUzNPSnlPT25XRExBdXVIZFd4T3pOS3RpZ0IwVzZNeTRJNGZSRTNiTUZqeEVfTTE4S2NsZ1VkZkdfbG45ZFhuZEplSlYwWEFOODhaekMtS1o2UVRkWGFFVk83U2tZOFhzOGRRbzVTQlNfdDJScHIxUGtSR0c0QWxKY3p3dw?oc=5",
+        "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+        "source": "24/7 Wall St."
+      }
+    ],
+    "body": "<p>Waymo spent this week being two different kinds of company at once. In Dallas, it released a fresh batch of safety data detailing how its driverless vehicles have actually performed on Texas roads — the sort of granular, mile-by-mile accounting that regulators and skeptics have long demanded. In New York, meanwhile, the company was mostly a rumor: word that it has designs on entering the city's streets sent financial analysts scrambling to game out what that would mean for Uber's stock price. One story is about braking distances and incident reports. The other is about multiples and market share. Both are Waymo.</p>\n\n<p>The Dallas release matters because Waymo has spent years asking the public to trust it on faith, backed by selectively shared statistics and a lot of corporate reassurance. Actual operational data from a market with real traffic, real weather, and real Texas drivers is a different proposition. It lets outside observers — reporters, city officials, competitors — check Waymo's performance against its promises rather than its press materials. For an industry still haunted by the specter of a single bad headline undoing a decade of goodwill, that kind of transparency, however incremental, is the actual currency of legitimacy. Cruise's suspension after a pedestrian-dragging incident in San Francisco showed how fast public trust can evaporate when the data isn't there, or isn't believed. Waymo publishing numbers from Dallas, unprompted by scandal, reads like an attempt to get ahead of that dynamic rather than clean up after it.</p>\n\n<p>New York is a different kind of test, and a tougher one. The city's density, its yellow-cab economy, its regulatory thicket, and its sheer unforgiving geometry have made it a graveyard for mobility experiments that worked fine in Phoenix or Austin. That a Waymo entry there is still speculative — more analyst daydream than filed permit — hasn't stopped Wall Street from pricing in the threat to Uber, whose stock has long been a proxy for the assumption that ride-hailing margins improve once you stop paying human drivers. If Waymo becomes a plausible competitor in the largest taxi market in the country, that assumption gets more complicated, and so does Uber's valuation story.</p>\n\n<p>The two storylines are really one story. Robotaxi companies need investors to believe in their scale and inevitability, and they need the public and regulators to believe in their caution and accountability. Those two audiences want different things delivered at different speeds — Wall Street rewards expansion announcements, city halls and skeptical residents reward restraint and evidence. Waymo's week suggests it understands it has to keep feeding both constituencies simultaneously, trading hard data in Dallas for the credibility it needs to make speculative headlines in New York seem less like hype and more like destiny.</p>",
+    "slug": "waymo-s-robotaxi-push-new-york-ambitions-dallas-safety-data-62bee3"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWVrTUtkbC12azdSb0ZNTTh6WTFrQWhnWGdjNFNOZ3ZSMTdweE1RV0haRjZoTTdnaExyLS0zeWo2YWVGekhXcUtXZ2x1UW9UaDZZRU4wd1lfWUtQWkpvUWtwSDNCeVZxMENSMDdYajRJbldnYVhQZnRBX09BUHQ1VlF4d1RadGtCcjRRLW5XcHlFVkJnQU5v?oc=5",
+    "title": "Tesla's Robotaxi Numbers Get Scrutinized Against Waymo",
+    "source": "Coinpaper",
+    "published": "Sun, 20 Dec 2026 18:35:43 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A data analysis stacks Tesla's robotaxi program against Waymo's across 339 million driverless miles, underscoring the gap between Musk's promises and what's actually logged on the road. Benzinga's weekly TSLA roundup adds context, noting robotaxi demand alongside unrelated wins like the Cybertruck's bulletproof demo and a European regulatory nod for Musk.",
+    "companies": [
+      "Tesla",
+      "Waymo"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWVrTUtkbC12azdSb0ZNTTh6WTFrQWhnWGdjNFNOZ3ZSMTdweE1RV0haRjZoTTdnaExyLS0zeWo2YWVGekhXcUtXZ2x1UW9UaDZZRU4wd1lfWUtQWkpvUWtwSDNCeVZxMENSMDdYajRJbldnYVhQZnRBX09BUHQ1VlF4d1RadGtCcjRRLW5XcHlFVkJnQU5v?oc=5",
+        "title": "Tesla's Robotaxi Numbers Get Scrutinized Against Waymo",
+        "source": "Coinpaper"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNFZMYm45Q0MxeFlTNmtta0Z2UVVwcFFLQXBfaWNNVThXaTBqbFhtbGVCZzMxOXJjcHRDZTd1ZVFPTElBZDVVMVQzNGhfdWpvOERWOTBqNXZjLXF1akFLQVRhQXRsTHpBbER2R2JGZXJFMzMtTkdTVVRFQU5nNUc5SjZ0LXlBbm1qekd3bHE0OGlIUGtnX2dyTGppQXpEY3N6MFRWQWJpbHotenFtcDUtRzZ3eWRwY29ITkNQTVpHcWZjSEVkUUlCWUM5TktRcWd3eC1YNWNvSUt3Z004Z3c?oc=5",
+        "title": "This Week in TSLA: Robotaxi Demand, Cybertruck's Bulletproof Moment, Musk’s European Win and More",
+        "source": "Benzinga"
+      }
+    ],
+    "body": "<p>A data analysis published this week by Coinpaper put a hard number on something Tesla watchers have argued about for years: how far the company's robotaxi ambitions actually extend down the road, measured against the fleet that has quietly been doing the work. The comparison tallied 339 million driverless miles accumulated across the two programs, and the bulk of them belong to Waymo, which has spent more than a decade running vehicles without a human behind the wheel in cities including Phoenix, San Francisco, and Austin. Tesla's own robotaxi rollout, launched this year in Austin with safety monitors still riding along, remains a rounding error by comparison. Benzinga's weekly Tesla roundup folded that scrutiny into a broader ledger of the week's news — robotaxi demand signals, a viral demonstration of the Cybertruck's bulletproof panels, and a regulatory nod for Elon Musk in Europe.</p>\n\n<p>The gap matters because Musk has spent the better part of a decade promising that full autonomy was imminent — a claim that has underwritten Tesla's valuation as much as any quarterly delivery number. Investors have been asked to treat \"robotaxi\" as a noun describing an existing business rather than a pilot program with safety drivers, and the mileage math is a blunt corrective. Waymo's 339-million-mile-plus track record wasn't built on announcements; it was built on years of methodical expansion, regulatory filings, and incident disclosures that let outsiders audit the technology's actual performance. Tesla, by contrast, has leaned on camera-only sensing and software updates pushed to consumer cars, a cheaper approach that Musk has argued will scale faster — but scale is precisely what the mileage comparison says hasn't happened yet.</p>\n\n<p>For the robotics and autonomous-vehicle industry, the stakes go beyond one company's stock price. Waymo's data trail has become something like the industry's reference library, the dataset regulators and competitors use to judge what \"safe enough\" looks like at scale. Every mile Tesla fails to log in that same public ledger is a mile of ambiguity that skeptics — and regulators — can point to. That ambiguity has real consequences: cities deciding whether to permit expanded driverless service, insurers trying to price a product with a thin track record, and commuters deciding whether to trust an empty driver's seat.</p>\n\n<p>None of this erased what was, by Tesla's own telling, a good week otherwise. The Cybertruck's armor-plated demonstration gave the company a viral moment of the sort that plays well on social media, and Musk picked up a regulatory win in Europe that could ease the path for future vehicle approvals there. But stacked against Waymo's decade of accumulated road experience, the week's highlight reel reads less like evidence of a robotaxi business arriving and more like a reminder of how much runway — literal and figurative — still separates Tesla's promises from its odometer.</p>",
+    "slug": "tesla-s-robotaxi-numbers-get-scrutinized-against-waymo-0b3ce2"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNFZMYm45Q0MxeFlTNmtta0Z2UVVwcFFLQXBfaWNNVThXaTBqbFhtbGVCZzMxOXJjcHRDZTd1ZVFPTElBZDVVMVQzNGhfdWpvOERWOTBqNXZjLXF1akFLQVRhQXRsTHpBbER2R2JGZXJFMzMtTkdTVVRFQU5nNUc5SjZ0LXlBbm1qekd3bHE0OGlIUGtnX2dyTGppQXpEY3N6MFRWQWJpbHotenFtcDUtRzZ3eWRwY29ITkNQTVpHcWZjSEVkUUlCWUM5TktRcWd3eC1YNWNvSUt3Z004Z3c?oc=5",
+    "title": "This Week in TSLA: Robotaxi Demand, Cybertruck's Bulletproof Moment, Musk’s European Win and More",
+    "source": "Benzinga",
+    "published": "Sun, 20 Dec 2026 13:39:44 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Benzinga rounds up the week's Tesla news, touching on robotaxi demand, Cybertruck durability, and Elon Musk's European regulatory developments.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "robotaxi",
+      "driverless",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEJHM2h6cnl5ZkhpNjRBWlU1SHVleFRNNDkwUnl5UUFmZFZVMGloWlVCVWRId2d3My1Od2hVbkVkdnNDczNQU0thcEpYUk5qb1NvQnBjV0NBQjRhNVpaamtsZUFzWnZ5QjYyOThTZ205QzRnZzlKcXVEMUlxVTZlbTRiMmNFTUVEZFVVVDViLXhDVS14dFZyLVRSOElsVWpxZWpGWVR4RFZsdVF3?oc=5",
+    "title": "Rivian Robotaxi Keeps Steering Wheel at Uber’s Request, May Drop It Later",
+    "source": "Electric Vehicles",
+    "published": "Sun, 20 Dec 2026 10:41:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Rivian is building a robotaxi for Uber that retains a steering wheel for now, deferring the fully autonomous design that the two companies may pursue later.",
+    "companies": [
+      "Rivian",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicle"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Qcmx3eXIzcUdkZXZMM3lPdXZwMDRSZGFYX3hjOUM2cElJU3YwR3Q5Z1JNc2VLT1o2cXZFemlCU3JfaDF6bElGeHFYSjJjRGlMeW4ydVJ3MUlvdDluZXI0YVZaWFhrQU41aTk5dzlEUE1YUHBVdHAtYg?oc=5",
+    "title": "Waymo lobbies New York to lift restrictions on driverless robotaxis",
+    "source": "Drive Tesla Canada",
+    "published": "Sun, 20 Dec 2026 15:57:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo is pushing New York regulators to remove caps on its robotaxi operations in the state.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "regulation"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQYnRUczF2WFNpWjA2SWQycjRGcTNDZ3Y3MUlianlYZGpKQWFycXhXYnlxVWJsdGNRT2tGUnRsajVtc0xBWXoxOElheDNtSE1LcGFfQmF3a3FzamhIVWIyUHp1NkwwbDdfTkt4WnF6akxKbFQ3dWk5bVVWR2JUM251OVc0enhSN3Raa2wycThvVmVnRjZYTGMyd3RSd2MxVjVmc3p6OUdXLUlmN0cyQ0w2ZGZLMG1lWU9QOU0tUHE1X1dMNjJ5V2RWMUtzeVlUR1B2OWtrSkh1azdmMGljeDBxRXc4Ykk4XzFDX25vZWdIUEVlUHMzRDFYYzJiLThjbnNaT2otUnBLOXlXYXpwb0lscmZDNWZXdUdpMENwZkNBTnZOcGRtRFpsaDM2ZnduUEVfdnRTa1YtbFItWko2RExzRG9R0gHHAkFVX3lxTE9Yd0tUcVF2b2E2bkRyRHViUGRaRzYtSFZhSGszVFFTeDBmUHdoR1dPbngtZmxRX3lCMmg2aHlKOEowQlpRNlFTTUR3X2plRklKWUxsTmhCMFV0WDcyazdmci1LSE1IWWx6d0RLRmpZSU1zUGRXdTZBZ2ZHQjFscEhxcy01NVB4S29YcEFJOEN2N1J5V1VUWnAwdnVfV1lWSFR6Z0EwMjJUNUdOSzBWbWQxRmZyRjNUQnFLZlZKSjZtdWh4VXFXeXJXTTQ4LVVUY09zaUpGZ0tvX3RJaE1FUkVBM1lCRUhBb1JIZU16UTRQLU1idExsREQyRnZNZ2FlN1JrLWhydUdwZzFabXVnQzBDVDRlOHRMT08zSUpZVlFnVkRJU0hoZ3JqT3ZDNURhVEFyMDFjMEdnb0pRWXI3NTRsRldLTno5Yw?oc=5",
+    "title": "Elon Musk responds as Alex, a Neuralink clinical trial participant, shares how he uses his implant to des",
+    "source": "The Times of India",
+    "published": "Sun, 20 Dec 2026 04:41:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "opinion",
+    "one_line": "Elon Musk comments on a Neuralink trial participant's account of using the brain implant, in an exchange that amounts to company narrative management rather than reporting of a clinical development.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk",
+      "Alex"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "clinical trial"
+    ],
+    "first_seen": "2026-12-20T19:00:16",
+    "week": "2026-W51",
+    "why": null,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
