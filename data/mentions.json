@@ -147259,7 +147259,7 @@
     "first_seen": "2026-12-14T05:24:47",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -147365,7 +147365,7 @@
     "first_seen": "2026-12-14T05:24:47",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -148302,7 +148302,7 @@
     "first_seen": "2026-12-15T11:48:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -148495,7 +148495,7 @@
     "first_seen": "2026-12-15T11:48:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -148614,7 +148614,7 @@
     "first_seen": "2026-12-15T11:48:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -149969,7 +149969,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -149996,7 +149996,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -150049,7 +150049,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -150240,7 +150240,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -150711,7 +150711,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -150813,7 +150813,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -150980,7 +150980,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -151141,7 +151141,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -151237,7 +151237,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -151332,7 +151332,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -151462,7 +151462,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -151604,7 +151604,7 @@
     "first_seen": "2026-12-18T19:27:53",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -151981,7 +151981,7 @@
     "first_seen": "2026-12-18T19:27:53",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -152604,7 +152604,7 @@
     "first_seen": "2026-12-18T19:27:53",
     "week": "2026-W51",
     "why": "Amazon choosing Zipline as a nationwide delivery partner is a serious vote of confidence in tethered-drone delivery over rival designs, and it puts pressure on Wing and Walmart's own drone ambitions to show comparable scale. The 2027 timeline gives regulators and competitors a clock to watch.",
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -152823,7 +152823,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -153404,7 +153404,7 @@
     "first_seen": "2026-12-20T19:00:16",
     "week": "2026-W51",
     "why": "Agility is using CES to remind the industry it still leads the commercialization race even as Figure, Apptronik, and Chinese rivals crowd in. The real story is whether the next-gen Digit closes the gap between warehouse pilot and warehouse standard.",
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -153560,7 +153560,7 @@
     "first_seen": "2026-12-20T19:00:16",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -153600,7 +153600,7 @@
     "first_seen": "2026-12-20T19:00:16",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -153721,7 +153721,917 @@
     "first_seen": "2026-12-20T19:00:16",
     "week": "2026-W51",
     "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbG45YTd0aFV1a0FZTEUzbHpRaEljQlkwSmp2aXFTTjRSOE1ZUXRYVEUwMWtUYlhKNWJZdldROEdMYkk3MXVwU0ktRzQwWWFpSl9ROE9hM29aOUNfblZUVVlhVTZtNEtmMkVweDJ3YVBEY0lPQjh0dDVabEdhdE5JcXEtS00tcnYwcFBoTXIxZkRFamc?oc=5",
+    "title": "Robot data is ‘expensive and rare’, says CoreWeave’s Richard Ahlfeld",
+    "source": "The Next Web",
+    "published": "Mon, 21 Dec 2026 17:01:13 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "CoreWeave's Richard Ahlfeld argues that the scarcity and cost of robot training data remains a fundamental bottleneck for physical AI development.",
+    "companies": [
+      "CoreWeave"
+    ],
+    "people": [
+      "Richard Ahlfeld"
+    ],
+    "themes": [
+      "physical AI",
+      "robot training data",
+      "data scarcity"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
     "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2pCNWtla1RheGN2dFVKYno3S1gzZ0YtSXE1clp3bTVXR3RZR1pYYnY2MTFlOHFZR1V0cUF5TmpkTXdQZUN6TkVFenlvR1R0dWJvSU9qQWE2dXdydXVybzdZeGZqQ3Qta2JYYnZ3MUpDS05YWVZBcjJZNzdjUUp3djhhby1mRElDNExKenM0YmppWmJ0VjVDbFdDRU9ZOGZWckZwcGlrSUFldUoyaTI2RlNIRFlJSHBIV3c3andERG02SnhPYzRHcm9JaWZrQjgyNVR4N0FheW9nT0R0QkY5LUJEekYyUFk?oc=5",
+    "title": "Physical AI manufacturing: EU has world-class know-how, but risks falling behind",
+    "source": "EU Science Hub",
+    "published": "Mon, 21 Dec 2026 15:54:48 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "The EU Science Hub warns that European manufacturing expertise in physical AI risks being overtaken by competition from the U.S. and Asia despite existing technical strength.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "manufacturing",
+      "competitive positioning"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOW5zZjlEQ1RMMmR2aE5vcWRzMHl0QmN4YzJBc0p6ZG1lQXgtcV9VYlpkb2ExMjZnUWo3VUwwd05QNnRsZjN1eUhOWGNHcnZxSldBNTZwb29MZl9OSW9QTUcxUmpJekhfaHZQQkp4eXdkX3M2STg2ZFgwLXFoTGRKOU1GOFM1dkZrRU8yR3p2M3dPRFpwTFpKNlFCNVpOSEgyeTRhbHZZS3lIZHB2SUg3cFdnZEs1cE9WR3U2TXhqdTZodTdoOWRF?oc=5",
+    "title": "Investors Give Agility’s Humanoid Robots 2 Opposable Thumbs Up",
+    "source": "The Daily Upside",
+    "published": "Mon, 21 Dec 2026 05:01:00 GMT",
+    "topic": "Physical AI",
+    "category": "funding",
+    "one_line": "Agility Robotics has secured fresh investment for its bipedal humanoid robot, which features opposable thumbs designed for warehouse work.",
+    "companies": [
+      "Agility Robotics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "warehouse automation",
+      "funding"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWVRta3V3NHV6NmxDQ0tmUnlQUlN2a1dadi1DQU5nREFCQ25zVFBMa0NudTZHVWVsZlBNZUU0UGFEY0lINDdZOVhFSnUtdDJJaVlEa0JNYURGYUlqdTNTR1hDYzNweW5qQ0JqRXBZUTlnbE45djItZWZGSGg4SDlmZDVucWJVYWc5MlV3UFV1OUdwbEpabk03aEVKTlg0cmZRcVk5bk5LNlNYcC0wek8yZmI1Z1hiZ2QxNld0VFVn?oc=5",
+    "title": "A Pixar Animator Helped Bring This $20,000 Robot to Life. But Is It Worth the Hype?",
+    "source": "Inc.com",
+    "published": "Mon, 21 Dec 2026 18:15:42 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Inc.com profiles a $20,000 humanoid robot with Pixar animation expertise, framing the question of commercial viability rather than reporting a concrete product launch or deployment.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pY0xoam11blhoMHN4cFI3NmlKLUQzSTJnaVRYN1h5alRCUFppcm9BMTI5eGJwQXhiM0IwQlJQZldUckZZNHNRWTJhTUpVaERXMS1LczNyMTltall3VFp3MnI2eElNYTRqOUpqWEFFZy1lYk1rTEs1R1E5WWdXdw?oc=5",
+    "title": "X-Humanoid launches $447m plan to boost embodied AI",
+    "source": "China Daily",
+    "published": "Mon, 21 Dec 2026 11:02:12 GMT",
+    "topic": "Physical AI",
+    "category": "funding",
+    "one_line": "X-Humanoid announced a $447 million investment plan to accelerate development of embodied AI robots.",
+    "companies": [
+      "X-Humanoid"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "embodied AI",
+      "physical AI",
+      "funding"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2NMYjZQY0k5MEhXVlo2aTRYdHFZX1FIM1c5SGVkVF9lZ2JFaEZMcXV3eF80bWZNX09hUnFzQS1HVjRyZ0VrQmNsX2IxZTdWT24tRlpMbkNMNmhmMHpjVmljR1VJYlNWaEJPRnRUZmhHYkgtcmgyUS01a2s2cVJ3RlFESWpnTEtBVkdmX0hGS1dCOUJKUGVWaFJYTmJxZ0pUeVpkaDBPMXF3VERFZjh2VFZ1WUdiek0?oc=5",
+    "title": "Jensen Huang Thinks Robots Will Be Nvidia's Next Big Market. Here's What $10,000 Invested in the Chipmaker Today Could Become.",
+    "source": "Nasdaq",
+    "published": "Mon, 21 Dec 2026 17:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Jensen Huang projects robotics as Nvidia's next major market, prompting a speculative investment analysis.",
+    "companies": [
+      "Nvidia"
+    ],
+    "people": [
+      "Jensen Huang"
+    ],
+    "themes": [
+      "robotics",
+      "physical AI",
+      "market forecast"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnhSaUZxdVRLLWxKeUVOSjZIcGV3VTNwa1JGdVAyTFJFSDRwOW1Mb21OWXk2RFFodDJteTdHSlRYVTNjSFluZG5vNzl6YTRnNHJ5VjZmTUZoVFZoaF9rY050WUZGQ2kyOEhILTVIMlJveTZVbGw1UUtkZWY3N1BQZkdFWWtibjZ0aEJpbVh1MXFxSDZqaVN4X2h6YzE0TmdsWTBaZHVhTjhfQWlaaDJhR0ZxU2I?oc=5",
+    "title": "Agility Robotics wants humanoid robots to stop dancing and start working | CES 2027 interview",
+    "source": "GamesBeat",
+    "published": "Mon, 21 Dec 2026 14:32:52 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Agility Robotics executives discuss their vision for humanoid robots focused on industrial tasks rather than demonstration performances.",
+    "companies": [
+      "Agility Robotics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "industrial automation"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYnctTmkzdXNKREF2WTAyeVNFekpVb2R6cVBQWUI1MURGUWswNW9RV3RieDk0amVZNm1IZmlra29pWjZsYlR6c0ZRVF84ZDVRSktRYTBDTDYtVVJNN3hxcVh6M1NyaHA4Nk9Eak03ZzU5dU9aLTQ3SnZGUE55SG9NcjhDSXh5UTQ?oc=5",
+    "title": "Humanoid robots can dance and work, but getting them into your homes presents more issues",
+    "source": "Yahoo Finance",
+    "published": "Mon, 21 Dec 2026 11:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "A Yahoo Finance analysis examines the gap between humanoid robots' emerging capabilities and the practical barriers to residential deployment.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "home automation"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xYjFmUHZTU3BHYVhJb19DQjJGWC1QUm1FZXlkSi16aEVkM2JGLU1jcTVfM3RkTXJMaGpqUjJoVm9KVnVHcFdLbXdTTDR0UHFQVmJub2Z6aTVwZlp0c05XWVhNcnR1YU9aOTdXVVVMbzhLWkYzVDZ6NjVLbw?oc=5",
+    "title": "China targets 100 humanoid robot standards by 2028",
+    "source": "TNGlobal",
+    "published": "Mon, 21 Dec 2026 06:54:14 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "China announced a plan to establish 100 humanoid robot standards by 2028, signaling state-level push to shape the emerging physical AI sector.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "standards",
+      "regulation"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbUJtZjYtQjVJejQwV21EN3NwdTNyOE5lRk1Fd0pDamhxU1RSMzQ4OUJDODA0NHNJLWdGNGpEeWc5d08yUEpibHBnRnhFN3NJRTRJbWRmbWtOX0VxTDh3MHBWLTM3akFKNWhpRTJFeHlJXzFUZVduVHFqaEVqemhsVkI2aHo2bFM1ZjlPb2lGTzNDRVY3T05IZUduVF9iTDJ2R3dhbWZZOU94RzMySjZWdzZ3ZVlNcUpPTzhiNw?oc=5",
+    "title": "Kia, joined by Atlas humanoid, to bet on logistics robots at CES 2027",
+    "source": "Korea JoongAng Daily",
+    "published": "Mon, 21 Dec 2026 06:40:15 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Kia will showcase Boston Dynamics' Atlas humanoid robot for logistics applications at CES 2027, signaling the automaker's push into physical AI for warehouse and supply-chain work.",
+    "companies": [
+      "Kia",
+      "Boston Dynamics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "logistics",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSDFySVpxaWJtd0tPSVJDYXE5TzNIV0tVN0ZXOTNlTUEtTjh0SVFpM19FRktGdFIzN01kUy1lQmRybGE1dXQ5VjE2NzV4d1FjSGprWVNXNzREQWVUZGhXTTFNN1JZSGV1UThHVFR2a3hXVnFDU0dsdlhLNDdTSS1SZ2tFbDFKd2ZnQl9fWHkzbHdRN3hpLWU5djBDd1hjbmV2ZHA0WnlxM2RnZVFtdy0xWXJKbGl2Zi1UX1N6Qk9kejA4TGxKZ0trbGlKSlAzZFJCU0Rib1E3Q3JsRjRBbW1BYXprYlVCMU1STnc?oc=5",
+    "title": "Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus: What's Going On?",
+    "source": "Benzinga",
+    "published": "Mon, 21 Dec 2026 17:55:44 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Agility Robotics' stock price climbs as Morgan Stanley includes humanoid robots in its market outlook, though the article offers market analysis rather than concrete company developments.",
+    "companies": [
+      "Agility Robotics",
+      "Morgan Stanley"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNem9lMGFEQU1hNEZ6WjFoSUdJZWVSWDF0aWVGTVZBU1JDT1NYX1BJS0kxQ1JaNmFlRUJLbGczbmhRRk5lVFRaUlIxUzJ2WURqNXBxaXlNejZRb2FudU1rNTNhZFVwTzZmeUplTm9YN2tIZVQ3Q3N4b2lQelFQa0ZPTk1uWUgyV2dibG5PRjlFWU5udkdtQVlDaTAxV21wR1NjV3VBV2d1dXpCekplQXJ3bUMzMEg2TXgxWkE?oc=5",
+    "title": "NXP Unveils Unified Robotics Platform to Speed Trusted Physical AI Deployment",
+    "source": "RFID Journal",
+    "published": "Mon, 21 Dec 2026 14:01:20 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "NXP announced a unified robotics platform designed to accelerate deployment of trusted physical AI systems.",
+    "companies": [
+      "NXP"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics platform",
+      "trusted AI deployment"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByRDhHUU15cHRJbDdDOVowaFc2MlU4dWFZQ0ptTzZaRERPV09aZ3VTMlUxRGRPZm1PMVhSNkVoR0pkZGkzdFdXYUx5b3lIME13S1VN?oc=5",
+    "title": "Thematic Symposium on \"Guidelines for the Construction of the National Humanoid Robot Industry Standard System (2026 Edition)\" Successfully Held in Beijing",
+    "source": "36Kr",
+    "published": "Mon, 21 Dec 2026 03:03:10 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "China convened a symposium in Beijing to draft national standards for humanoid robot manufacturing.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "standards",
+      "manufacturing"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWluZ3lReFRfR21SeUw3bmNJS05LQXpYMl9KVGdBT280UGNzWFN1X2dwUVZtZUk1UzBxSDZUS240dDVmMi1fVGpCNWZ0Slp2R2pHdy02ZHhxMTBWQlE1MVc5Sl9rQTRoOTRVZzBmVHZjTW05Y19mOG9fQ0NEV1FSWThXakJwUy1sNzBYaFB6dmFOalRmdlpZ?oc=5",
+    "title": "Waymo's Robotaxi Stumbles Ripple Across Wall Street",
+    "source": "Yahoo Finance",
+    "published": "Sat, 19 Dec 2026 13:50:51 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A rough stretch for Waymo: Wells Fargo estimates Tesla pockets nine times the profit per ride that Waymo does, pointing to steep cost disadvantages at Alphabet's self-driving unit, while in New York City Waymo has only eight test cars on the road and still no permit to charge for rides. Meanwhile, Wall Street keeps taking it out on Uber, slashing its price target for the third time in ten days on fears that Tesla and Waymo will eat into ride-hailing demand. The common thread is a market recalibrating who actually wins the robotaxi race — and increasingly betting against both Waymo and the human drivers Uber still depends on.",
+    "companies": [
+      "Tesla",
+      "Waymo",
+      "Alphabet",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "profitability",
+      "competitive threat",
+      "autonomous vehicles",
+      "regulatory"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWluZ3lReFRfR21SeUw3bmNJS05LQXpYMl9KVGdBT280UGNzWFN1X2dwUVZtZUk1UzBxSDZUS240dDVmMi1fVGpCNWZ0Slp2R2pHdy02ZHhxMTBWQlE1MVc5Sl9rQTRoOTRVZzBmVHZjTW05Y19mOG9fQ0NEV1FSWThXakJwUy1sNzBYaFB6dmFOalRmdlpZ?oc=5",
+        "title": "Waymo's Robotaxi Stumbles Ripple Across Wall Street",
+        "source": "Yahoo Finance"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOE9XNG44aG1iM3Z3QmNvNEY1SlduWVVYakVxUUhhcU9vT1BNZzZNWmZYU2JndXFMMkZJYVFHUGRIMzY3VFNLcEtiWVVneDRHXzgxd19zcm9iNGFTWnBKME4zcE10RGJ5YkxpOWV5bXRnNG45c3ZqR1pzRl80M0RQRE5SdFBWQ00zcld3NWhaODZoZ2F5UE5fY3d5ZzYtRDNWQXlzYXlR?oc=5",
+        "title": "Uber Gets Third Target Cut in 10 Days on Tesla, Waymo Robotaxi Threat",
+        "source": "Electric Vehicles"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHJvaFl4Um9KZ2dHOW5MYTNGcFdJNHdjc2FuWFRiWnRsZ2VRMHM3VDFsVVE2Z1hkT1dBMWNEVjBkUUxXX1JoZzZfNWlac2drZ0dkVTZER0xKQkN5LXVJREpxVHNNLXlnS1g1S0JjbjN2eE5tWlI1aGc3MXFIRTBxR3VhY3hTaUI4ckxFNkpCakN4Y2UyNC1YeW5obzJXVDBTNV9Cd29nX3VQX3BnelE?oc=5",
+        "title": "Waymo’s New York Push: 8 Test Cars, 0 Paid-Ride Permits",
+        "source": "shattered.io"
+      }
+    ],
+    "body": "<p>Eight cars. That is the sum total of Waymo's robotaxi footprint in New York City as of this week — a fleet you could park in a single Brooklyn block, still gathering street data under a test permit, still barred from charging a single fare. Meanwhile, three thousand miles away, Wells Fargo analysts dropped a number that landed harder than any regulatory setback: Tesla, they estimate, earns nine times the profit per ride that Waymo does. And on Wall Street, Uber just absorbed its third price-target cut in ten days, as analysts bet that the ride-hailing giant is caught in the crossfire of a robotaxi war it may not survive in its current form.</p>\n\n<p>None of this happened in a single press conference or earnings call; it accumulated, the way bad news does when a narrative tips. Wells Fargo's math is the most pointed indictment: Alphabet has poured more than a decade and untold billions into Waymo's sensor-heavy, lidar-laden approach, and the unit still can't match the margins of a company that bet on cameras and neural nets instead. Tesla's cheaper hardware, mass-manufactured at scale, appears to be translating into real unit economics — the kind that compound, ride after ride, long after the robotaxi novelty wears off.</p>\n\n<p>Waymo's New York predicament is a smaller story but a telling one. The company that essentially invented commercial robotaxi service in Phoenix and San Francisco is, in America's densest and most lucrative taxi market, still stuck running eight cars around for research purposes, unable to get the city or state to grant a permit that would let it collect a fare. It is a reminder that autonomous driving's hardest problem was never entirely about the technology — it's about bureaucracies, insurance regimes, and curbside politics that no amount of Alphabet engineering talent can shortcut.</p>\n\n<p>For Uber, the squeeze is existential in a way that three target cuts in ten days makes vivid. The company has spent years building a two-sided marketplace of human drivers and riders, and now watches two deep-pocketed rivals — one from Detroit-adjacent Austin, one from Mountain View — threaten to automate away its core labor supply. If Tesla can run robotaxis more profitably than Waymo, and Waymo still can't get paid in New York, the market's verdict seems to be that the robotaxi race has at least two very different winners emerging: a low-cost disruptor and a regulatory-constrained incumbent, with Uber's driver army caught in between, suddenly looking like the expensive option.</p>\n\n<p>The stakes extend well past quarterly earnings. Robotaxis promise to reshape urban mobility, labor markets for millions of drivers, and the economics of city streets themselves. A market that is this quickly re-pricing who wins — and how much human driving survives the transition — is, in effect, placing early bets on what American cities will look like a decade from now.</p>",
+    "slug": "waymo-s-robotaxi-stumbles-ripple-across-wall-street-b5f151"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXRVVDZKamYxWWRlY0V2aHRiWHB5ZUEwZDZQR29XSHdPOG1ORW8yWTVxSEhRcEdiRzRNbzVnN1Nfd3VuOGtILWE0a2g3SmpFUWs5ZF92bXUwVk1vbVJVS2o2ZkxpUEQ5bHhNTkNYYXdqQkdtM1NZOFNfRlFfQ3UzcS1ZNDdrTXViZEE4TUl6WkFlOExVeWpwaEJNdld2ZlVxRzFaR1pJQQ?oc=5",
+    "title": "EVs With Survival Instincts? GM Patent Proposes Self-Driving Away From Fire",
+    "source": "The Drive",
+    "published": "Mon, 21 Dec 2026 19:16:47 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "General Motors filed a patent for autonomous vehicles that detect and drive away from fires, a speculative safety feature still years from practical deployment.",
+    "companies": [
+      "General Motors"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "safety",
+      "fire detection"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHJvaFl4Um9KZ2dHOW5MYTNGcFdJNHdjc2FuWFRiWnRsZ2VRMHM3VDFsVVE2Z1hkT1dBMWNEVjBkUUxXX1JoZzZfNWlac2drZ0dkVTZER0xKQkN5LXVJREpxVHNNLXlnS1g1S0JjbjN2eE5tWlI1aGc3MXFIRTBxR3VhY3hTaUI4ckxFNkpCakN4Y2UyNC1YeW5obzJXVDBTNV9Cd29nX3VQX3BnelE?oc=5",
+    "title": "Waymo’s New York Push: 8 Test Cars, 0 Paid-Ride Permits",
+    "source": "shattered.io",
+    "published": "Mon, 21 Dec 2026 13:49:52 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo has deployed eight test vehicles in New York City but remains unable to secure permits for commercial robotaxi service.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "robotaxi",
+      "regulatory"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jbXk1SWs2YWhGcmpvT1c5NEtqR19XUUZ5dS1VNk5vam9RXzd6amtHTlRFeU1Nb2Q2NWVHSEtlbTVZRjBJNE1wa0ZVbjNreHpTTXdqWDJsVDh2a3lTS3UwMWhB?oc=5",
+    "title": "Tesla’s Autopilot and Full Self-Driving names are ‘misleading,’ judge says",
+    "source": "CBT News",
+    "published": "Mon, 21 Dec 2026 11:45:29 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A federal judge ruled that Tesla's Autopilot and Full Self-Driving names are misleading, potentially limiting the company's ability to market its driver-assistance systems under their current branding.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOF8tTXJ6Ti1KaER4STBnSGczbU9tQUYtUG1NSTZnUW96ejJGMnVMN1dWT2dxbU1HQ0lTZmlLejNwYzNsWHRaRXp2NUFMSEUweTd1SV9oeHFjRUFMUmZBZWlhU08zWjV6cDFEa3pUcXNOb1laNEFreGFqeGVDVG56S2VVU1JVMTJkYWdsV05LLWgyeEcxc21veDBvcWlfd0JKandmUw?oc=5",
+    "title": "Pony AI & Verne to Expand Fully Driverless Robotaxi Coverage in Zagreb",
+    "source": "Future Transport-News",
+    "published": "Mon, 21 Dec 2026 19:02:02 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Pony AI and Verne are expanding driverless robotaxi service to Zagreb, extending their European footprint beyond existing operations.",
+    "companies": [
+      "Pony AI",
+      "Verne"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "geographic expansion"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOE9XNG44aG1iM3Z3QmNvNEY1SlduWVVYakVxUUhhcU9vT1BNZzZNWmZYU2JndXFMMkZJYVFHUGRIMzY3VFNLcEtiWVVneDRHXzgxd19zcm9iNGFTWnBKME4zcE10RGJ5YkxpOWV5bXRnNG45c3ZqR1pzRl80M0RQRE5SdFBWQ00zcld3NWhaODZoZ2F5UE5fY3d5ZzYtRDNWQXlzYXlR?oc=5",
+    "title": "Uber Gets Third Target Cut in 10 Days on Tesla, Waymo Robotaxi Threat",
+    "source": "Electric Vehicles",
+    "published": "Mon, 21 Dec 2026 14:44:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Wall Street cuts Uber's price target for the third time in ten days, citing existential competition from Tesla and Waymo's robotaxi services.",
+    "companies": [
+      "Uber",
+      "Tesla",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "competitive threat"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM25PWmZuV0F0d3Q3R2VIdm15cGYwN0F5OW9KN1M3OGduZ2V6aU5GUjVXYmpubm96c0Q4elRmUUFYay1KZEhxTHJlZmxYc3pEWFdXTElSVmE2by1walVycWhfNGNYWjQtenNxc0EyZE5CQ0c3VkdWalJaeEgtc2lHcno5ZmE4V1ln?oc=5",
+    "title": "In 1966, the \"great-grandfather of self-driving cars\" was born in the Bay Area—now, SF has to answer the pressing question: who should be blamed when AI goes wrong?",
+    "source": "Secret San Francisco",
+    "published": "Mon, 21 Dec 2026 16:35:51 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A San Francisco publication traces the origins of autonomous vehicles in the region to 1966 and poses an accountability question about AI failures, without reporting a specific development.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "AI accountability",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYm1oLWttS1gwc19SMktPbVUzRTNiRk1zY1NuOTE0Ujc1UV9JaURCWWJWRk1Fb1QxdDE0UmRKcEpLcFhJZmhOUlNXRGRZeTJ0WGtGTEJvSVloU0MzZHJRQ1VTbjlnbklmTG5xNENSTXItczV5Q2lpSVJ3ellTNDlhOXk2cWlnMzEzZEE3S01sa0I0TDNtZU5KcWhrTGhIR1Mxa1VyUnZ3?oc=5",
+    "title": "The Self-Driving Revolution Was Supposed to Be Here by Now. Scientists Think They Know What’s Holding It Back.",
+    "source": "Yahoo Autos",
+    "published": "Mon, 21 Dec 2026 15:00:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Scientists identify technical obstacles explaining why autonomous vehicles have failed to meet early deployment timelines.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUUZabnJjdjdUcDJTS3gwZllkcG1Cb3FpRUUyeVQ2UmV3Yk1FU3R6NEpaYnFQYTJaVlZQT3FGYjM0NkZSNEVRTzZoSDRhSUg2dUVwb3hsVHplOV80S0pqVERkU0JNVFdpS0JmZk9mZGRLTzNwVk9pODd1OENpbGZKWjNGZmxvbTBVTUROaC1VZ0hwakVKRkhYOVNYUklZOXIyWldteUQwMGUxUlhSQTNrMXRYYUgwMnNLVEttX2ozeVNfbzhkNnl4WGxXYkJLSmlhTHBnRkxsYkpfUl8yeUd2WWpIcUdYc3RzLWVBRHRGVnp4T180VF9PZjVsSXZfLXR1S3htN25yeWpkY3M?oc=5",
+    "title": "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
+    "source": "Stocktwits",
+    "published": "Mon, 21 Dec 2026 21:07:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "An analyst cuts Uber's price target over concerns that Waymo and Tesla are moving faster on robotaxi deployment.",
+    "companies": [
+      "Uber",
+      "Waymo",
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnhRMWRZdjluMkljYldHb3g4VVpYQTgxdVBIejBvMUQ0ZG9EOVJCaG1YTHZCZXkwS3F0bno2WXd2Rm1rcjE4RDRQSU80VENlRmM2OWdjSlhvUmxhRnhLaU5ub1NWYkY0Q3BKRHZrWjZRb1JZRG92QlZWSFREaHF4UHlnem53LThXNTFDUnhVektVUmdqM3JJUXlSeDQyTW8?oc=5",
+    "title": "Pony.ai Robotaxi Goes Driverless in Zagreb on 100+ km",
+    "source": "shattered.io",
+    "published": "Mon, 21 Dec 2026 12:03:13 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Pony.ai launched fully autonomous robotaxi service in Zagreb, operating driverless routes exceeding 100 kilometers.",
+    "companies": [
+      "Pony.ai"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SN1pHMmliNkd0dklEc2cyRG9FbVJEU3BrZlk1VjlCSWc1dVlKVXlDM0pyV3VOTzBKUDNpZVVwQzRPS0h6WURRaGFxakpvOFIxNl8yeGo4SVlEc3oxWjdJOVEtd2dWa2lteVQ4MzdrVGxSZw?oc=5",
+    "title": "Waymo renews push to legalize robotaxis in New York as city forms task force",
+    "source": "Quartz",
+    "published": "Mon, 21 Dec 2026 12:44:20 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo escalates its New York regulatory campaign as the city assembles a task force to study robotaxi legalization.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "regulation",
+      "New York"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTEzSjlNZXBQc3ZhamIzREw4dVB4NHk1OXJvd180UEowNGNZZkplT242LVgzbjVNWXA4VUtqZFJrejcwcWpFby1wS0l3LW9veDBGR3Y2X2Y3T2dmajZBYXRkUFg3UjBiQmV6YWhxN0ZtQ3Jkd0NUbFNMWTNLc1kwemg4UkFGLXU3NFNqa0plQ1ZCb2RzWWExdGJOV1dhSENJMHY1a3lGTG5pUC1sZEJiV1R6T1g?oc=5",
+    "title": "Amazon Deal Will Launch Autonomous Drone Deliveries Across U.S.",
+    "source": "Tomorrow's World Today",
+    "published": "Mon, 21 Dec 2026 15:41:24 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Amazon is launching autonomous drone deliveries across the United States following a regulatory deal.",
+    "companies": [
+      "Amazon"
+    ],
+    "people": [],
+    "themes": [
+      "drones",
+      "autonomous delivery",
+      "logistics"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oT2l2bHdodXFEc3hMTUtJOU9icmZaRUlrRFRyczJIUVNna1ExejVRZDViZjUzaFhXTjY5eU9XOEdrT1BFaFRiOXJzM0JNYUxYSW4zQm13RGJQU05OT3VKRmh5RHoxMDlzY2x1N2FB?oc=5",
+    "title": "Amazon partners with Zipline to bring drone deliveries nationwide",
+    "source": "DroneDJ",
+    "published": "Mon, 21 Dec 2026 18:35:00 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Amazon and Zipline are launching a nationwide drone-delivery partnership, moving the company's logistics network into the air.",
+    "companies": [
+      "Amazon",
+      "Zipline"
+    ],
+    "people": [],
+    "themes": [
+      "drone delivery",
+      "logistics",
+      "autonomous delivery"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOG9WcmxoMk5PaXlOUmVvUUdNVHpOTzNFT0F0elRldktKa3g1TnY2U1JkU3htVzUyS190bjc5WXktUXhTRzlMR2hzcGo1TkwzSWNzcXdBRHI0LXRwbkd6bHhEdVlGMVB4RzRHNks4UzNFYmY3VERIYkN4Y0Z5cFo1aUpOUTJpQWhsbDFocUZhSGp1YVlFWFItQ2JUOXNUNHI4Vm4xcGRXTHdjQQ?oc=5",
+    "title": "Detroit Drone Maker CEO Says Car Parts Could Help US Match Chinese Drones on Price Within 2 Years",
+    "source": "Military.com",
+    "published": "Mon, 21 Dec 2026 10:00:15 GMT",
+    "topic": "Drones",
+    "category": "opinion",
+    "one_line": "A Detroit drone maker's CEO argues that repurposing automotive parts could help American manufacturers compete with Chinese drones on cost, though the claim remains speculative.",
+    "companies": [
+      "Detroit drone maker"
+    ],
+    "people": [
+      "CEO"
+    ],
+    "themes": [
+      "drones",
+      "manufacturing",
+      "cost competition",
+      "China",
+      "supply chain"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjFVWDVzeUlxdDhNbXl5NU5jcFVGbTZWUzZiall6bDhpd2E0Vl9zUHRsUGlEMjYtS3IxRHpYVnZQR1MydEs4d25yOUh1dlhNRmNqSm51S2RVenZaV3Y4SXEzYnpMN1dId0ZpWVd6NzkzcVN6WW9DY2FFbUhBTWJxcVJMTldsZzlHYTNIb3g0b0EycmxnTm5oVHhEd0IzUWpHQTdaTUFUQlB0TndCa0JjUmVDbUpqR0VFaktLMjN5dDVIbFBDTFpRNXA4TGhQZw?oc=5",
+    "title": "Ondas Holdings Gains Momentum as Its Defense Drone Business Takes Flight",
+    "source": "TradingView",
+    "published": "Mon, 21 Dec 2026 18:15:00 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "Ondas Holdings' defense drone unit is showing commercial traction, though the article reads more like market commentary than a concrete business announcement.",
+    "companies": [
+      "Ondas Holdings"
+    ],
+    "people": [],
+    "themes": [
+      "defense",
+      "drone"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdTFzNjAzRlhrVG14bjlNaTZTM3hSRncwYTRnV2FyWXVvS3VkLTFKVXpIVmY2Q1FFazRGQU1XU2pYdFREVTBNSk5kMmd1UmRDQ3ZkNHB4UFdCeExBT2NYU3J1LTY0S3ZOM1VrNXZfWXoyT0M4TGlNOU9XaWVFcmdWUVJiWEdFaG16cmlfcGQySzdLSHNMY2ptNTN0MGFBR29FaTZZbXNvWGJKMFd0UEF0TGFyVnpmV3hfcGZyS1FQSXRJQ2pfZDhfV2VJNHpoX01oU2c?oc=5",
+    "title": "Abu Dhabi advances autonomous healthcare logistics through drone delivery of medical samples",
+    "source": "مكتب أبوظبي الإعلامي",
+    "published": "Mon, 21 Dec 2026 08:43:20 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Abu Dhabi is deploying drones to deliver medical samples between healthcare facilities, automating a logistics chain that typically requires human couriers.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "drone delivery",
+      "healthcare logistics",
+      "autonomous systems"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRUs4b0JaMV9zTDVRRkc0c2RfQU5IZjBPQ3hnblJnQzVkRnNianZ2QmRaNGtjcDVVTmFoYlFQNHFESXlsRjJFQXllOGdWbmxoeVVCUmxDODZSWklyMXFNSjZOZjJ2VFNtbEp0ZnhYaGRQQXFZbG5tS3lBQTdqZnF5enAxRUFHR2p1NXFQVTZ1N2RaaDF5ZEp4clBQaThrb3B0THhQR2c4bFhaMFFIdWRUOUFR?oc=5",
+    "title": "ParaZero Demonstrates TillOnAIR Autonomous Counter-Drone System",
+    "source": "Unmanned Systems Technology",
+    "published": "Mon, 21 Dec 2026 06:49:43 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "ParaZero demonstrated TillOnAIR, an autonomous system designed to detect and neutralize rogue drones.",
+    "companies": [
+      "ParaZero"
+    ],
+    "people": [],
+    "themes": [
+      "counter-drone",
+      "autonomous",
+      "drone defense",
+      "counter-UAS"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVE4yLXM5aVhVdXZ0aHNnQ2pGcUJfaWlBWUhQSHBzRE5lcXpJejB5SFNtTU5tMEs2YWdjVWRralpucWNSVEw0UUVnQ0lwN1cyVTFPRzlMVUhVWC1PamlV?oc=5",
+    "title": "Design and implementation of a Pareto front-guided fuzzy logic controller for optimized path mapping in autonomous drone navigation",
+    "source": "Nature",
+    "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+    "topic": "Drones",
+    "category": "research",
+    "one_line": "Researchers present a fuzzy logic control system designed to optimize autonomous drone path planning using Pareto efficiency principles.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "path planning",
+      "control systems"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHMwSWVFS19NUWFHSkc4dElnSnFSbkM1S043YVZWWkFSekZVcDdINmp3SDlnSEFYZVdXQ3E4dERlblFwc3E2NmRhUjlIUkZER1VxOHdWOFpiRUItbVF5a081d1hWcjVvVUtyMzYyc1NuZTlSeTVpeG1jb3oycmh6Y0pTODNtYVNPVGNXRThINFJ2dDJObGQzdlRBMEdlTFFnYjVZaHk2NWNNZ2dlWmpGZHdEUmNoR29qb3c?oc=5",
+    "title": "RocketDNA (ASX:RKT) Rises as Autonomous Drone Services Expand Across Mining Operations",
+    "source": "Kalkine",
+    "published": "Mon, 21 Dec 2026 02:30:00 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "RocketDNA expands autonomous drone services across mining operations, lifting the ASX-listed company's stock.",
+    "companies": [
+      "RocketDNA"
+    ],
+    "people": [],
+    "themes": [
+      "drone",
+      "autonomous",
+      "mining"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWg1c0VZMzJSZWtxM2ZhNU9OZFFCRmxNOXg1SnlHc1YxQkFNbFgwcjBCLXpHekZrQkhlWHNvUVYxRkVLT2hxWjN1dnNIUXRSbXRmYzU1OHVheTFhWUw1TXp6OUZ0elJrYVMtSGctMERseDFqb1ZVMENCd1ZkQzNRNnJTM1ZSaFRSeXhCcmRpaE1hMFBaSmFMckhB?oc=5",
+    "title": "FDA approves broader eligibility for brain-computer interface trial",
+    "source": "ALS News Today",
+    "published": "Mon, 21 Dec 2026 18:55:37 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "The FDA has expanded eligibility criteria for a brain-computer interface trial, potentially opening the study to a wider patient population beyond its original scope.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "FDA approval",
+      "clinical trial",
+      "neurotechnology"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yUWF6anBNLTJMZjNQc0VWTXNfQ01PZEhQR1J1NkVLR3FfMHVXdnhxYTR4VDRVc085eVprVW4ycmRiWmVMZmFCaDI3VlBrVnhkcTI5YUhPOG5ZNWs?oc=5",
+    "title": "Ashlee Vance: Neuralink Has Passed 30 Patients, and It Is the Surgery and Software—Not the Demos—That Matter",
+    "source": "BigGo Finance",
+    "published": "Mon, 21 Dec 2026 15:08:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Neuralink has implanted its brain-computer interface in more than 30 patients, with Ashlee Vance reporting that the company's focus remains on refining surgical technique and software rather than producing eye-catching demonstrations.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Ashlee Vance"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "surgical technique"
+    ],
+    "first_seen": "2026-12-21T22:21:02",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
