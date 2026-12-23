@@ -149215,7 +149215,7 @@
     "first_seen": "2026-12-16T07:16:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -149369,7 +149369,7 @@
     "first_seen": "2026-12-16T07:16:23",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -149969,7 +149969,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -149996,7 +149996,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -150212,7 +150212,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -150240,7 +150240,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -150654,7 +150654,7 @@
     "first_seen": "2026-12-16T22:29:10",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -150869,7 +150869,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -151166,7 +151166,7 @@
     "first_seen": "2026-12-17T19:29:46",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -151954,7 +151954,7 @@
     "first_seen": "2026-12-18T19:27:53",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -152298,7 +152298,7 @@
     "first_seen": "2026-12-18T19:27:53",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -152850,7 +152850,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -152876,7 +152876,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -152957,7 +152957,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -153532,7 +153532,7 @@
     "first_seen": "2026-12-20T19:00:16",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -153721,7 +153721,7 @@
     "first_seen": "2026-12-20T19:00:16",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -154089,7 +154089,7 @@
     "first_seen": "2026-12-21T22:21:02",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [
       {
@@ -154288,7 +154288,7 @@
     "first_seen": "2026-12-21T22:21:02",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -154896,7 +154896,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -154952,7 +154952,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -154979,7 +154979,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -155006,7 +155006,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155031,7 +155031,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155165,7 +155165,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155278,7 +155278,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155582,5 +155582,1329 @@
     ],
     "body": "<p>By the end of 2026, Waymo's white-and-gray Jaguars and Hyundai Ioniq 5s had become a familiar sight in 15 American cities, up from just five at the start of the year — a tripling of its footprint that put more than 7,000 driverless vehicles on public roads and pushed the company's cumulative autonomous mileage past 420 million. It was the most aggressive growth spurt in the short history of robotaxis, a bet that the technology was finally ready to leave its California and Arizona comfort zones for the messier streets of the rest of the country.</p>\n\n<p>But New York City, where Waymo has been running supervised test drives rather than full commercial service, offered a small, pointed reminder that \"ready\" is a relative term. According to city officials, the company's vehicles logged zero crashes during testing — a genuinely good result in one of the most chaotic driving environments in the country. Yet human safety drivers had to take the wheel eight times specifically at red lights, moments when the car's software apparently hesitated or misjudged what a disciplined human driver would do instinctively at an intersection.</p>\n\n<p>Eight interventions out of a testing program is a small number in isolation, but it lands at an interesting moment for Waymo's larger story. The company has spent years arguing that its sensor-heavy, highly mapped approach makes it safer than human drivers on average, and the New York crash-free record supports that case. The red-light stumbles complicate it slightly, because intersections — not highways, not open roads — are where autonomous vehicles have always had the hardest time. Traffic signals require a kind of situational judgment that's easy for a person who's been driving for twenty years and surprisingly hard to encode into a model: reading a flickering yellow, anticipating a jaywalker, knowing when \"technically legal\" and \"actually safe\" diverge.</p>\n\n<p>That distinction matters enormously as Waymo moves from a handful of forgiving Sunbelt cities to a true national footprint. Phoenix and San Francisco have wide streets, predictable grids, and relatively polite pedestrians. New York has none of that. If the industry leader — the company with the most miles, the most data, the most regulatory goodwill — still needs a human hand at red lights in Manhattan, it suggests the remaining five or ten percent of the self-driving problem may be the hardest part, concentrated precisely in the dense urban cores where robotaxis would be most useful and most profitable.</p>\n\n<p>For riders, investors, and city regulators watching this expansion, the message is mixed but not alarming: the scale-up is real, the safety record is largely intact, and the technology works in more places than it ever has. But the eight red lights in New York are a small asterisk on a very large number — a sign that before autonomous vehicles can claim American cities wholesale, they'll need to learn to do something every nervous teenager eventually masters: trust the signal, and go.</p>",
     "slug": "waymo-s-big-expansion-year-comes-with-some-red-light-jitters-6c0202"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
+    "title": "Europe bets on factory know-how in AI robot race against US, China",
+    "source": "Reuters",
+    "published": "Wed, 23 Dec 2026 17:16:50 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Europe's industrial heritage offers a potential advantage in the global competition to build AI-powered robots, though the continent still lags behind American and Chinese investment.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "manufacturing",
+      "robotics",
+      "geopolitics"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2phMjg3WFJxcC1YSXNzVlNzWDFVdnZXeGpmeHRsd01FSmVuNEdTWXBwSDNKTms1SEF5Qm04cVRuZFNBU0JmZzNhRmxpUTFncEVSYjZRZGhlS3JhTWRKekk2ZHpaV0JLWEloOC1IaVkyT2VIZXlBdzJOMXduOHN2dkpmUUNZaElEXzhGOGN6OW13YWRvSVlSOTN6U29NNkEyWFR3bDJCUk9McEpVOG4yLVpIRk1WdWViSUhtSG5qSUPSAcABQVVfeXFMTlZPZU5HUzM4ZUF4VnFCWHpDS25YRUdJR3FteXNiMEFqSVBfOUZZUnIzZ2ltMkVKT0g5Ql85bFVyaUljOUtpWWswZkVQZW0wUDZtdWFPdWp5bFpJMG1Gc0xaYkZmQ3JTYnF3TkhhZi0tMmhqODMwZVZ5bjk2ZFkzaUo5cnl3NkEwdmFTVnRLYTJsNkEwaEMycDFzemotRmVfRXFRQWtlTk1QYzlvRDZmSkJlS214eGs5TnZReHNkUlFS?oc=5",
+    "title": "China shows off helmeted humanoid robot soldier, but real combat is years away",
+    "source": "South China Morning Post",
+    "published": "Wed, 23 Dec 2026 01:00:06 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "China unveiled a helmeted humanoid robot soldier designed for combat, though military deployment remains years away.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "military",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2dHY1JOZk9rZjc5WjhOZnJlSHlQd21QaVh2WjJQT3BEU3hWcG1yYU9ISnlQMmxCeW5tZTlfSG5FMTB5QUV4eFdueTF0bjNmN1FzWVdKQ3RhVmkxMjNfV2VSTWpGVjFBeTBuQVRhd0JyNVRKWjZ2SWdhTy13MmZZeUFNQm12RzBpUTNiVDNCcFFmSGZDRlFqTG5lV0JKUTNvRlltODBmNFFyeVM4bVNEM3lTWjRBbjQ?oc=5",
+    "title": "At NeurIPS 2026, Intel Demonstrates Scalable Physical AI with Autonomous Robot Recovery",
+    "source": "Intel",
+    "published": "Wed, 23 Dec 2026 14:03:36 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "Intel unveiled a scalable physical AI system at NeurIPS 2026 that enables autonomous robots to recover from failures without human intervention.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "autonomous robots",
+      "robot recovery",
+      "scalability"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSlc0UEh4Z0RuU3ZQZ1A2Ny1kSk9uQ21SbGVEMFoweXB6RkJjdGpWM2Ewb2tCS2pxdk03M0JvblFRVTMxUExOd01xN3djZk1oT1VCQXpUS2JNNVlVYklpUTU2c0FVTG9fRXg1dDNfWElIXy01My1qeV9zanctLWR0cGhrbTFlNGhDSW5jcE01dw?oc=5",
+    "title": "Humanoid Robot Reaches 12.44 m/s and Completes Two Track Runs",
+    "source": "Bioengineer.org",
+    "published": "Wed, 23 Dec 2026 07:09:11 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "A humanoid robot has demonstrated sustained sprinting speeds of 12.44 meters per second across two consecutive track runs, marking a notable advance in bipedal locomotion performance.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics",
+      "locomotion",
+      "speed"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXIyTDN1aHA4UDczSjN4dnBlMmgzY3VFVWZkUWdpU0pxNWp5bDJqUE5Qc3JZNjlVLS03cXE5Y0dxbEJkdDlfeE1UdTRtWXFqMTlDZ252SE1GeXJidjZ0aUVudkJmMU5IdkpmaGxKSHQ5TUtHcHBsazVKSXd6dWFpSG40WktuRGFCNFRQNTFyTUtTR0VDbWtrU3YxOUVVcUNzUEZrdjlITQ?oc=5",
+    "title": "400 Humanoid Robots Learn Dishwashing at Figure",
+    "source": "Technology Org",
+    "published": "Wed, 23 Dec 2026 15:43:00 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "Figure has trained 400 humanoid robots to wash dishes, moving physical AI systems from simulation toward real-world kitchen tasks.",
+    "companies": [
+      "Figure"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "task learning",
+      "domestic robotics"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUJNN2Z5NzlPaE9HX3lQTVBQR2Nyd0FXeWNqTVBxdEM5RklNbnBTQTFoVlotOG53MTRhMVBOU1ZrVGU1eGFaaHBMa01ZVHM3cHc0M0JJc05GVk5GeVFjYjZuRlFuSkQtemhHakxraU1sZUo5Wk5PZzVYYzkxYW5HV1ctX0loVDlQMThReWstUEdER3pwTUZOTw?oc=5",
+    "title": "Physical AI ambitions outpace manufacturing readiness",
+    "source": "TechTarget",
+    "published": "Wed, 23 Dec 2026 16:09:22 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "TechTarget surveys the gap between Physical AI industry enthusiasm and the factories' actual capacity to build robots at scale.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "manufacturing",
+      "robotics production",
+      "scaling"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDNxWG5Ya0tyMEx3Tk5ZaEVxeU12LVRvUGFuN0h1aTZiLUF4WFgtSHdCSjRWTDg0aUxkR1NaU1c1NVh1R1otT0pNOWVIcklTc0xJRGU3X245dmFQZnJoQUQ4cEFpd3lCNnk0T2FqbDhTRm1KSU8xNzUtMFhBbHJrVl9wNXhiSWpSTUQzcFVUSUI1VkVzV2VndUl5TXBObU1ORGw2ZkYxTlh1b1U2emg5anNFT2gtVzNCT2xiMFB6TG5obXctdVpMMUlmZW4?oc=5",
+    "title": "Figure AI Puts 400 Humanoid Robots on Dishwashing in The Loop but Publishes No Success Rate",
+    "source": "Tech Times",
+    "published": "Wed, 23 Dec 2026 15:16:11 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Figure AI deployed 400 humanoid robots to dishwashing tasks but withheld performance metrics from public scrutiny.",
+    "companies": [
+      "Figure AI"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "deployment",
+      "robotics"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kbkNGR1ZpampqYTJLb0xyRGtIdnU0NTUzMGQ5YTNjV0tJVi1DVzdic01mM0JOeVJTMlI5WlAxMENaTUJ1MnJuZmlXblBYOS0yb2ducHRhNGNGNTNMRUJWem9R?oc=5",
+    "title": "China’s first standards framework paves way for large-scale robot deployment",
+    "source": "Global Times",
+    "published": "Wed, 23 Dec 2026 14:03:00 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "China released its first technical standards framework for robot deployment, potentially accelerating adoption of physical automation across manufacturing and service sectors.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "robotics",
+      "standards",
+      "automation",
+      "physical AI",
+      "deployment"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDZkZzFVTFBFZjhtRjJUUzBBd0NlaU5zOFRUV3dYa0dHalZKUWpyczJPSnM1bHd3SzhDSEFXcGRjWG0xSzdVOERCQm9ZcUpBd2lhSTBmMlRueU1NYzJMNzVJOTRHcjlucXZtQXpfa21pNTZIMkRzTk85YUkyZ2hDcnBkcWg0OHhoZWtMUWxXVklCSnZhNkpHdThUWGdRcXlQT3N5Mk15WlU5Wmg5VTZEVm5Ydm5yWEVvb3RyVW9Pb2tMZEd1X1FWZHlnOHRfY3R1R1VmcnpjTk80Y0hzWEhjUw?oc=5",
+    "title": "Haply Robotics Adds Force Context to Robot Workcells and Physical AI with HARP at CES 2027",
+    "source": "Florida Today",
+    "published": "Wed, 23 Dec 2026 14:50:08 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Haply Robotics is unveiling HARP, a force-sensing system designed to give industrial robots better tactile awareness, at CES 2027.",
+    "companies": [
+      "Haply Robotics"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics",
+      "force sensing",
+      "industrial automation"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEFrTDVsUEFQRHhZWDR0N1ZFVGsxbnNGUENoZjRkYi12SnA2ZWx6RWZKNzRxV2t6VmtON0pIOVFtYU5yMTJMSENiazFmLVVldUh3NldUYkNxVVJMTE9xV0VkMURXbHJKcVB4MUJ3UlJTc1FqSnhlMlJDV3h3Q1FCUGd3akdTRlU?oc=5",
+    "title": "Wheeled Alpha robots log 222,000 runs across three factory tasks",
+    "source": "Interesting Engineering",
+    "published": "Wed, 23 Dec 2026 09:37:00 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "Boston Dynamics' Spot robot has completed 222,000 real factory runs across three different manufacturing tasks, marking a significant real-world validation of wheeled mobile manipulation at scale.",
+    "companies": [
+      "Boston Dynamics"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics",
+      "manufacturing",
+      "autonomous systems",
+      "mobile manipulation"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONUdOVlp5YWozaXR6dGhBZEhHN2MxY0pNYkVLNUVzaXBIMlN4SERiNk43YlUwMW5LeEItMU9rUVZQOGpIMVYxWS0zXzM3d0k5MEdsdDRFYl9YSEwyMEM3QTZhTy1IZ0R3QXRFNFhWZEQteC0tT2dSSnZpUEh6OXZTMFNtd215ME5CQjZ4ckJ0THJ6OEdxeDFncTN5WUFweDUxSHc?oc=5",
+    "title": "'Dystopian' humanoid facility sparks I, Robot comparisons as tech boss says ‘nobody knows what's coming’",
+    "source": "LADbible",
+    "published": "Wed, 23 Dec 2026 11:55:24 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "A tech executive's vague comments about an unnamed humanoid facility trigger internet speculation and sci-fi comparisons, but no concrete development is reported.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWp5aDJNdHQ3cmdna2tpelR5V2luY0hUUFVLTlp5NlV1emdIQ3A3cHRqZ2xpNnN5cTZsQ24tU1VFa0xlY2hyaDRfUWFILWg0Yi0xbFB5X1JpbUZMOXo5c0FCOVNxV2hac2hQYmdTU1RFb1lTWE04eWJsdVF5T202RWRhcW01YXIxQVQtT3h4U2V2S2V6OFI0dVh2ckc?oc=5",
+    "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+    "source": "Figure",
+    "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Figure introduces The Loop, a system for training humanoid robots on real-world tasks through reinforcement learning across its robot fleet.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "humanoid robots",
+      "reinforcement learning",
+      "robot training",
+      "fleet learning"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNG9waFk2QWJYSnFQMW9WVnpSWnVBeDVaNkphRGo5SER2OEppTTU0SGl3YUR0ZlFwemZXOElWNFhLNTZVUnlMR3JHTGxmc3NTMFNaYnFTWVdsajN2WDN6eUVSdUdYdy01WW5zZUxGNFhNVXFnSW1wcHZCTFFwZEI0WnJVYmFQb2ZCTkpFLWxxLW8?oc=5",
+    "title": "Europe bets on factory know-how in AI robot race against U.S. and China",
+    "source": "The Japan Times",
+    "published": "Wed, 23 Dec 2026 06:17:00 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Europe's manufacturing heritage offers a potential edge in building industrial robots as the U.S. and China race to dominate the physical AI market.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "industrial robotics",
+      "manufacturing",
+      "geopolitics"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNM0FTZzFaNGhsRVI0S3lGMHVwTmFXV2taMUoxZmQ0Tnl6WXlteTFvNjFjcHRROGlJQ2hKdFFWT2ctY2h1X3JjYUVLNlN0MlNsUm1ub2JnMWIzdU5WY2ZPa1RrbnJqSlQwRHhsY0wzS1N3RzZTUkRySVgtNVhiTzRiQUZWVllHM2d0YnFmaE1HejhIcmxLdUtQZ2pxTjlpSklHNlN2MnRKY2pPUV9JVUJPQm1DNXFaNVR4bVIzSUlPaTJnNGVkTlVVemZpUmZEVnRURVZRWUFnSjUxZF9wdjA3bllkLXFfaFh2Zng1bFRtM09DR0RCQXEzRQ?oc=5",
+    "title": "Europe bets on factory know-how in AI robot race against US, China",
+    "source": "The Lufkin Daily News",
+    "published": "Wed, 23 Dec 2026 10:16:38 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "European manufacturers argue their industrial heritage gives them an edge in building AI robots, though the story offers analysis rather than concrete development.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "manufacturing",
+      "industrial robotics",
+      "geopolitical competition"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZ0dnenp4aXN4Nmlnb3RHay1GSXY1bmowTUJKYlJLVHFyUExYQk5adjZwckF1Zmk1VlNIanhWd0dBa2ZaTkZzMzFsemNMOG9jMTJkVGVxMUJ3Z1FXLXVTZm9ZMVd2S05QUXlnY1hHa0VRdHNr?oc=5",
+    "title": "JS Link Secures 10 Billion Won Humanoid Robot Magnet Deal in North America",
+    "source": "Businesskorea",
+    "published": "Wed, 23 Dec 2026 02:44:43 GMT",
+    "topic": "Physical AI",
+    "category": "funding",
+    "one_line": "JS Link closed a 10 billion won deal to supply magnets for humanoid robots in North America, betting on the region's robot manufacturing ramp.",
+    "companies": [
+      "JS Link"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXQwVVVHbUg5S1I5NzEwSDhUYkxiSWg3UWVLZWJLVU9sekxxVldXRTN0d3dqN0NCR1ZDY2FLSldlNlZsaE1jODJMbjVQQXo0eFI2V2VGSHBnQzFIaWdEM3dPTWtXZ0ZhaVJzbzR2ekxuZHFuN002STZGSFlQTHJRYmk0ZG1QM0VsMDFJRlhsMzNTR2liRkVrNUNNdnpYMGxndV9USk14U2ZuTHlaM1d1ZjlialdTazM1ZDg4U3N5UQ?oc=5",
+    "title": "California proposes $2.5 million penalty on Waymo over transporting minors",
+    "source": "Reuters",
+    "published": "Wed, 23 Dec 2026 10:43:26 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "California's Department of Motor Vehicles proposes a $2.5 million fine against Waymo for transporting unaccompanied minors without proper permits.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "regulatory",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjlPeExCbXRnZnI3VXdxdkZIVm9uSlFpeDQyTmh1VlMyN2hSX2dtUlQ0YnVMWGgyRXBVMDlBazd2SkxqZlpCX2J2dzRzdnl2U0R5NUdZcmZHSjdrY1VNMXJ2Z01LQl9KT0o1OEdlV1ZtR3JTYmp5VkhMczRkeXU4ckk5bjZTTXg2?oc=5",
+    "title": "Tesla’s Self-Driving Technology Is About to Face More Scrutiny",
+    "source": "Barron's",
+    "published": "Wed, 23 Dec 2026 19:23:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Tesla's autonomous driving capabilities are drawing increased regulatory attention, though the article offers analysis rather than concrete developments.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous driving",
+      "regulation"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVVR0VTVhWXRlNUx1cGs4YWlJYXFsdEpzTkNJN3JBOWljVUdmQlozUThVSkc1X1I5Z0hyNjJzTE9GOFlhZ1UyeWpzSXE0UkZITTdaY2ppUENBS3dqQl9PZkJySnplM29vWWNIN0JRREgzS0twV1ppRVRnMnFJcmExdTctLXZxUGNqZFB5cGI5RS1JZERYNWwyVnhWY1VOTjlDOTd1ZUtfT3lLSmVsVUlR?oc=5",
+    "title": "Waymo could face $2.5 million penalty for transporting minors",
+    "source": "Los Angeles Times",
+    "published": "Wed, 23 Dec 2026 19:33:42 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo faces a potential $2.5 million penalty from California regulators for transporting unaccompanied minors in its driverless vehicles.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory compliance"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HZkVTNXJDU2VmT1Zjd19kZTJadmo3T2J3dHIyNWZtZFR5LTFMaEpLV2pNRVUtS3QwVjVqU2N6SkZ0d1JWOXFnS09TcHJhZ29Bb3RTSjAzWURYUWZRcEV2dnFNUUhkR29TZlFfbGhBLXR1RlZUVDhjUGRRVnZ6dw?oc=5",
+    "title": "Waymo now runs more than 7,000 robotaxis across 15 US cities",
+    "source": "The Next Web",
+    "published": "Wed, 23 Dec 2026 16:19:17 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo has expanded its robotaxi fleet to more than 7,000 vehicles operating across 15 U.S. cities, marking a significant scaling milestone for autonomous ride-hailing.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "ride-hailing"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORTVCdkhRUzg4cDhxZlpvX0VrMHR3M2JaNDBFRjBYZC1oQlhhRDZUYlFadkhLbnd2djRLVHlQLVpQSFVlYUxVaXQxc1RfTGppRVhfS3FYaWhseExTQTVmSTJNclE2Z2gydnJzajhHNGRNSlpSYklUSGJseVJ0TXJvRGNERk1OS09oaF9zYzlyVVVvODlqaklkd3VSOTEtcUFSYzh2dDV2NmlmQm94?oc=5",
+    "title": "Tesla's Cybercab Rollout Accelerates — and Hits Its First Pothole",
+    "source": "Yahoo Finance",
+    "published": "Wed, 23 Dec 2026 18:05:21 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla handed over its first Cybercab to a private buyer and padded its Texas driverless registry with 416 more Cybercabs, signs that the robotaxi program is moving from demo to deployment. Overseas, the company is in talks to bring the service to Hamburg, where officials are mulling a 100-vehicle cap on any pilot. The expansion came with an early stumble: a Tesla Robotaxi in the U.S. kept driving on a bare rim, sparks flying, after losing a tire — a vivid reminder that the automaker's self-driving fleet is still working out its reflexes.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicle",
+      "Cybercab",
+      "autonomous vehicles",
+      "robotaxi",
+      "safety"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORTVCdkhRUzg4cDhxZlpvX0VrMHR3M2JaNDBFRjBYZC1oQlhhRDZUYlFadkhLbnd2djRLVHlQLVpQSFVlYUxVaXQxc1RfTGppRVhfS3FYaWhseExTQTVmSTJNclE2Z2gydnJzajhHNGRNSlpSYklUSGJseVJ0TXJvRGNERk1OS09oaF9zYzlyVVVvODlqaklkd3VSOTEtcUFSYzh2dDV2NmlmQm94?oc=5",
+        "title": "Tesla's Cybercab Rollout Accelerates — and Hits Its First Pothole",
+        "source": "Yahoo Finance"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd01mVVZCRENfbW9DN1BvYmsyVWFJenZtR000S0tyUFppdnhsSzVENTRRc05TWFY1Mm9OYlVSVUJ4T2w5QmFjRWZvS0YwZk9tX3ZFWThxZHhQN2hLWnRmUmNncmQyMjlPRzRoUHc2cENTdWJDZE0xTVFRdnFSb19NdFRxNlprN1V2VF9jWFJRemh1Nm5xdnE1VQ?oc=5",
+        "title": "Tesla Adds 416 Cybercabs to Texas Driverless Registry",
+        "source": "shattered.io"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHdsRnNnejF3RkFUTjM1cW0zakxQa19lZjFpZ19RRWh0NWtJOVNvRWRaLXBrQkhyQU1qb1dlVDFLZnhMUWpJNS1oakYzaXFVYzBVelNCNVMzM0FVU05xaC1pZ2NqVFJ1YmFLWVV1RWFPUE9BYTNFV2FQWURFRWs3cQ?oc=5",
+        "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
+        "source": "Electrek"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFozR3VHbXEzUFFvek9mYzB3anl0ekhubFhVWHJiem92eDV4YUFKWE9tUzV2R1NTWXRJYUl0dzN0NWZxRk5SOHlrdHMyZUZiejl5UUdzR2dFSWUzZDVKd1N4Z1QwS0VYa2l1TWRfYWZrMXpaTlY5QnYxODdESE90QXJBN1dDcG9uaGhkSUNKTE9Ra1h5ZXdTaDFSbUtKWHg4?oc=5",
+        "title": "Tesla Joins Hamburg Robotaxi Talks as City Plans 100-Vehicle Cap",
+        "source": "BASENOR"
+      }
+    ],
+    "body": "<p>Tesla delivered its first Cybercab to a private owner this week, a small ceremony with outsized symbolic weight for a company that has spent a decade promising a car that drives itself for a living. The handover coincided with a bureaucratic flex in Texas, where state filings show Tesla has registered 416 additional Cybercabs for driverless operation, swelling a fleet that just months ago existed mostly in investor presentations. Across the Atlantic, Tesla is in talks with officials in Hamburg about launching a robotaxi pilot, though the city appears inclined to let the company in only partway: current discussions point to a cap of 100 vehicles, a notably cautious number for a company that likes to talk in the language of exponential scale.</p>\n\n<p>The timing of the good news was awkward. Days before the Cybercab delivery made headlines, a Tesla Robotaxi operating in the U.S. lost a tire mid-drive and kept going anyway, rolling on bare metal as sparks sprayed from beneath the chassis. No one was hurt, but the footage circulated quickly, a reminder that a car which cannot feel pain or embarrassment will happily continue a trip that any human driver would have aborted at the first thump. It is the kind of incident regulators and skeptics have been waiting for — not a philosophical argument about trolley problems, but a plain demonstration that the fleet's emergency reflexes are still being tuned.</p>\n\n<p>Taken together, these four data points describe a company trying to walk and run at once. Handing a Cybercab to a private buyer gestures toward a future where autonomy is a product you own, not just summon; the Texas registry growth suggests Tesla wants a visible, numerous presence on public roads before regulators or rivals can object too loudly. Hamburg's proposed 100-vehicle ceiling, meanwhile, is a preview of how European cities intend to let Tesla in — slowly, with a leash, rather than the blanket rollout the company has sometimes imagined for itself.</p>\n\n<p>The stakes extend beyond one company's stock price. Robotaxis are being pitched as the mechanism that finally makes autonomous driving pay for itself, a shift that could reshape urban transportation economics, insurance markets, and the livelihoods of millions of professional drivers. But that transition depends on public trust, and trust is not built by a car dragging itself down a boulevard on a naked wheel rim. Every sparking rim and every capped pilot program is a small negotiation between ambition and caution — and for an industry trying to convince the public that software can be trusted with two tons of steel and a human passenger, Hamburg's skepticism may prove more instructive than Austin's enthusiasm.</p>",
+    "slug": "tesla-s-cybercab-rollout-accelerates-and-hits-its-first-poth-235eaf"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43UDBscUF4ckNPY1hpbjVPVXEydmxwQnBWNGZJVnBqTEdfSG8tdTJUT0pJdUc2Tk54X09FeW45cWR1MEJSa1dTRDJLd0ZhY1drZUFCS19MYnhUeXNpTTAwdld6czA0VExVV0ZkMy1vNHR4QjN0VmUw?oc=5",
+    "title": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer",
+    "source": "InsideEVs",
+    "published": "Wed, 23 Dec 2026 17:21:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla delivered its first Cybercab robotaxi to a customer, marking the company's initial step toward commercializing autonomous vehicles.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicle",
+      "electric"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd01mVVZCRENfbW9DN1BvYmsyVWFJenZtR000S0tyUFppdnhsSzVENTRRc05TWFY1Mm9OYlVSVUJ4T2w5QmFjRWZvS0YwZk9tX3ZFWThxZHhQN2hLWnRmUmNncmQyMjlPRzRoUHc2cENTdWJDZE0xTVFRdnFSb19NdFRxNlprN1V2VF9jWFJRemh1Nm5xdnE1VQ?oc=5",
+    "title": "Tesla Adds 416 Cybercabs to Texas Driverless Registry",
+    "source": "shattered.io",
+    "published": "Wed, 23 Dec 2026 17:16:35 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla has registered 416 Cybercabs in Texas, expanding its autonomous vehicle fleet ahead of commercial deployment.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFozR3VHbXEzUFFvek9mYzB3anl0ekhubFhVWHJiem92eDV4YUFKWE9tUzV2R1NTWXRJYUl0dzN0NWZxRk5SOHlrdHMyZUZiejl5UUdzR2dFSWUzZDVKd1N4Z1QwS0VYa2l1TWRfYWZrMXpaTlY5QnYxODdESE90QXJBN1dDcG9uaGhkSUNKTE9Ra1h5ZXdTaDFSbUtKWHg4?oc=5",
+    "title": "Tesla Joins Hamburg Robotaxi Talks as City Plans 100-Vehicle Cap",
+    "source": "BASENOR",
+    "published": "Wed, 23 Dec 2026 16:06:44 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla is in talks with Hamburg to operate a robotaxi service in the German city, which is considering a 100-vehicle pilot cap.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnNPQ0JUWG5KRGpWN2ZiZUw1dFVlc3VpaElaUGJfV0s2d084QjdsQUxuMWNaVnF5NWhuYkRwT2JZbkk4VTNzUHMtc1lDZnJkQnlFWjVuNFNMUnlvSFB0elVNck1BYXFwODlaT3M3emd2Z3ZnRGppSkJXc29CZlRudHh6Z29NOFZnaFU2ekgtOFYzSzctSl82VlpSUG1jcHpOejA0?oc=5",
+    "title": "Waymo vows to fight $2.5 million fine after probe sparked by shooting",
+    "source": "The Independent",
+    "published": "Wed, 23 Dec 2026 14:52:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo said it will contest a $2.5 million fine imposed after a regulatory investigation into a shooting incident involving one of its autonomous vehicles.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "regulation"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kalF3N2tLVTZCeTYteDhFMnhaUTk5T2dES1VmZ0UtWmhwN0ZzQThLRlNtUFhveDlEM0J2Y2V5Ny1kY1R6YlpWYkVEaW5IcE1SMUticUVUQWJhaThrZWZ4aEt2RVVBZWhtMmpxcVpXZw?oc=5",
+    "title": "Waymo Now Has Over 7,000 Driverless Taxis Across 15 U.S. Cities",
+    "source": "InsideEVs",
+    "published": "Wed, 23 Dec 2026 09:55:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo has expanded its robotaxi fleet to over 7,000 vehicles operating in 15 U.S. cities, marking a significant scaling of its driverless service.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44YVRhaTcwRk92TG5iSW1aUVJyX1dNSjNCSzE5TldlV1l2czZidGhvck5UTUVKU1Z3NU1HdjZ4UXd4eWd0cm4tLTk0S3lPN1hQbmhZajd2OEYtVVVEMlNIWEtmN3NaSjE2Q3g2YnUxOTBBN3J2Y3RycllLU3JoQQ?oc=5",
+    "title": "Berlin robotaxi plan targets driverless rides by the end of 2027",
+    "source": "The Next Web",
+    "published": "Wed, 23 Dec 2026 11:39:17 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Berlin is planning to launch a robotaxi service with driverless rides by the end of 2027.",
+    "companies": [
+      "Berlin robotaxi service"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORW1rNXYyZTJrMmlhNlVsd0lqZ1Z1cGExLW5QcXhOQS1aNm9KQ3hfRHFtQ2t2cVc1dGhyZGU0R3hybmdpTlNmVVBmOUVONFBuT0M0Q2JxN1NfbC02Wkd3bmJaYnJ6ZU5WbDhQYXp1bTNBRXNqRDlfcUd6cExZQkdpZUZBN2lxVXl0Y1E?oc=5",
+    "title": "Waymo Passes 7,000 Robotaxis Across 15 U.S. Cities",
+    "source": "shattered.io",
+    "published": "Wed, 23 Dec 2026 10:43:26 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo's fleet of driverless taxis has grown to 7,000 vehicles operating across fifteen American cities, marking a significant scaling milestone for the company's commercial robotaxi service.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5",
+    "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+    "source": "Reuters",
+    "published": "Wed, 23 Dec 2026 18:11:14 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla handed over its first Cybercab to a private customer as federal regulators continue scrutinizing the company's autonomous-driving capabilities.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicle",
+      "robotaxi"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXlGVlp1Zjh6a21xMVcwY01PZTBkakJvNlVwQ0UxeW9XbGZLX0ZZRmhpeDhOMlB3MElJc0NPV2xDbU5vQ3Y4ekkzOHdTWVMxQUlabVBtRlR6MnF2QkpiZEV5OVpxYlRqYlpSazRpcENqMzRfbWhGUHYwZFBKcTZJMGNkTUJHNHJhVlRfaFZXSnE0eW54OHFDZDdGYw?oc=5",
+    "title": "Lucid Robotaxi Production: 35,000-Vehicle Uber Order",
+    "source": "shattered.io",
+    "published": "Wed, 23 Dec 2026 14:43:26 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Lucid will build 35,000 robotaxis for Uber, marking the luxury carmaker's bet on autonomous ride-hailing.",
+    "companies": [
+      "Lucid",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHdsRnNnejF3RkFUTjM1cW0zakxQa19lZjFpZ19RRWh0NWtJOVNvRWRaLXBrQkhyQU1qb1dlVDFLZnhMUWpJNS1oakYzaXFVYzBVelNCNVMzM0FVU05xaC1pZ2NqVFJ1YmFLWVV1RWFPUE9BYTNFV2FQWURFRWs3cQ?oc=5",
+    "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
+    "source": "Electrek",
+    "published": "Wed, 23 Dec 2026 15:02:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Tesla Robotaxi continued moving on a bare rim after losing a tire, an incident that raises questions about the vehicle's emergency response systems.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzJ5cEhuY25wR2ZqLVAwb0ROVGpjMVhDMTFhZjZyZlZuN1hScUJsb0NCalBjdkc3YU1xbUR5WFpGWUxLQm43VVQxWHUxOE9fcHJnYjVxMWVZbTZRWFhMWHN3N2Q1dkVfbEFiWHlZYVNVSXg1Wm5hVDlaZ3dCS0Z6bW1lT09hdnNaTG5lZVRzQ0lVYzEwaENRMEEwVVEwZ2stdDh1YkNmZ2VDWlI4X0hR?oc=5",
+    "title": "Uber Widens Robotaxi Push With Lucid Supply Deal and Berlin Launch",
+    "source": "Benzinga",
+    "published": "Wed, 23 Dec 2026 15:54:06 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Uber is racing on two fronts to build out its autonomous fleet: it has signed Lucid to build 35,000 robotaxis, a surprising pivot for the luxury EV maker, while simultaneously eyeing Berlin as its next European robotaxi market beyond existing US operations in San Francisco and Phoenix. Together the moves suggest Uber is trying to lock down both the hardware and the geography needed to make driverless ride-hailing a mainstream business rather than a pilot program.",
+    "companies": [
+      "Uber",
+      "Lucid"
+    ],
+    "people": [],
+    "themes": [
+      "robotaxi",
+      "driverless",
+      "autonomous vehicles",
+      "Europe",
+      "expansion"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzJ5cEhuY25wR2ZqLVAwb0ROVGpjMVhDMTFhZjZyZlZuN1hScUJsb0NCalBjdkc3YU1xbUR5WFpGWUxLQm43VVQxWHUxOE9fcHJnYjVxMWVZbTZRWFhMWHN3N2Q1dkVfbEFiWHlZYVNVSXg1Wm5hVDlaZ3dCS0Z6bW1lT09hdnNaTG5lZVRzQ0lVYzEwaENRMEEwVVEwZ2stdDh1YkNmZ2VDWlI4X0hR?oc=5",
+        "title": "Uber Widens Robotaxi Push With Lucid Supply Deal and Berlin Launch",
+        "source": "Benzinga"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXlGVlp1Zjh6a21xMVcwY01PZTBkakJvNlVwQ0UxeW9XbGZLX0ZZRmhpeDhOMlB3MElJc0NPV2xDbU5vQ3Y4ekkzOHdTWVMxQUlabVBtRlR6MnF2QkpiZEV5OVpxYlRqYlpSazRpcENqMzRfbWhGUHYwZFBKcTZJMGNkTUJHNHJhVlRfaFZXSnE0eW54OHFDZDdGYw?oc=5",
+        "title": "Lucid Robotaxi Production: 35,000-Vehicle Uber Order",
+        "source": "shattered.io"
+      }
+    ],
+    "body": "<p>Uber is doubling down on autonomy, and this week it put numbers and a map to the ambition. The company has signed a deal with Lucid Motors to build 35,000 robotaxis, and it is now eyeing Berlin as its next European launch city for driverless rides, extending a footprint that currently runs through San Francisco and Phoenix.</p>\n\n<p>The Lucid order is the more surprising of the two moves. Lucid has spent its short life as a public company chasing a different kind of customer: the EV buyer cross-shopping a Mercedes or a Porsche, not the fleet operator counting cents per mile. A 35,000-vehicle commitment reorients that story. It gives Lucid a guaranteed buyer at a moment when luxury EV demand has been soft, and it gives Uber something it doesn't yet have at scale — a dedicated supply of vehicles purpose-built for driverless operation rather than retrofitted from someone else's showroom floor.</p>\n\n<p>Berlin, meanwhile, is the geography half of the bet. Uber's existing robotaxi operations in San Francisco and Phoenix have functioned largely as proof-of-concept theater, carefully bounded pilots in cities built for driving, with wide streets and forgiving weather. Berlin is denser, older, and governed by a regulatory culture that does not share Silicon Valley's appetite for \"ask forgiveness, not permission.\" Choosing it as the next step signals that Uber wants to show robotaxis can work somewhere that looks more like the rest of the world's cities than like a Sunbelt suburb.</p>\n\n<p>Taken together, the two announcements read less like separate press releases than like a single strategy finally cohering. For years the robotaxi conversation has been dominated by whoever had the flashiest self-driving software — Waymo, Cruise, Tesla's promises. Uber, notably, builds none of its own autonomy stack. Its advantage has always been the network: the app, the riders, the pricing engine. What it has lacked is control over the vehicles themselves and a plausible path to operating outside a handful of friendly American cities. The Lucid deal addresses the first gap; Berlin addresses the second.</p>\n\n<p>If it works, the implications ripple outward. For automakers, it's a signal that building for a fleet customer — rather than an individual buyer — may become a legitimate business line, the way Lucid is now testing. For cities, a serious robotaxi push in a place like Berlin forces regulators to answer questions about liability, labor, and street design that Phoenix never really asked. And for riders, it means the driverless car stops being a novelty you seek out on a sunny afternoon in Scottsdale and starts becoming, for better or worse, just another button in the app. The hard part — making 35,000 cars behave safely on Berlin's tram tracks and cobblestones — still lies entirely ahead.</p>",
+    "slug": "uber-widens-robotaxi-push-with-lucid-supply-deal-and-berlin--72ca79"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWJaV2tMWU1qMU9fdjJDRUc1SDJVSjQ3VnFWbV9sYTMxOGU1WE15TWRRTm5LWmV0N01jR2QyNEwwdmdnd3hQeF9TSWZPa3ZMZlYtZjhnT1lIcUNlc05WbzZmS1k2NjVmMkhwbDNQbm9aQThaZjQxOF9lOFQ0ZVZNMGZjUG1XU2xTZDk2V1lFdFZPZmZVNFczRUdRSlVkcU14NWlKTFFB?oc=5",
+    "title": "Uber, Pony.ai and Verne Plan Berlin Robotaxi Rides, Testing in 2027",
+    "source": "Electric Vehicles",
+    "published": "Wed, 23 Dec 2026 09:06:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Uber, Pony.ai, and Verne are planning to launch robotaxi services in Berlin, with testing expected to begin in 2027.",
+    "companies": [
+      "Uber",
+      "Pony.ai",
+      "Verne"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hM3VUVjlNZjVTeUV2cW8yeHdDX1ZUMnNFNm11REQ4UVlDdmpjSVBPbDRDR3BMRUVnem1DenA4QzMzcVZBVHZVMkdxYW9WdV9lU2hMUXN3?oc=5",
+    "title": "Waymo’s driverless push leaves rideshare and taxi drivers fearing what comes next",
+    "source": "Fox News",
+    "published": "Wed, 23 Dec 2026 17:41:55 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Waymo's expansion of driverless robotaxi service stokes fresh anxieties among human rideshare and taxi drivers about employment displacement.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "labor",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTjA3Q2c5OEdfZGVIdTg1a3JUR1ZPZjdfaVIzclRyMnJ4UTVZQVJORmQxekZKemV6UW91WC1LdG54WG1rdDJZSkxNUlFaUUxnQm42UlJ0aldyTGFrcUQxcy1lZkVxSi1XRE5QRHhhWlVqUHlhVUNPRXRQb0t3TmhJZEtFVQ?oc=5",
+    "title": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
+    "source": "Dronelife",
+    "published": "Wed, 23 Dec 2026 13:54:46 GMT",
+    "topic": "Drones",
+    "category": "research",
+    "one_line": "Czech researchers have demonstrated working autonomous tilt-wing drone technology, a hybrid design that could extend flight range and endurance.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "drone",
+      "autonomous",
+      "tilt-wing",
+      "vertical takeoff"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02akxhbW5IdzdHLWt4TXdTckRqaUN0NnNZMkxFRHlWV043bFpJUFlnN0lIYVVPTnNOZ1N3NlRkRXZwakpYUV9DemEzMmlvbVk?oc=5",
+    "title": "Are Drone Swarms Ukraine's Next Big Weapon or Just Hype?",
+    "source": "Kyiv Post",
+    "published": "Wed, 23 Dec 2026 09:03:39 GMT",
+    "topic": "Drones",
+    "category": "opinion",
+    "one_line": "Kyiv Post examines whether coordinated drone swarms represent Ukraine's emerging military advantage or speculative thinking.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "drone swarms",
+      "military deployment",
+      "Ukraine"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOemhqdk1iUG9fTkNyZzRQRGlIMk15a3dONGlvZEVEeUQybFE3UHJvZWRRMFFLRnhnVUFXem0wVC1BQlhwOUhYWmdsUWNtT1ZCS1dFdHpvU1RXX2htQTk3YThSa3FlNzZDdVdrU3ZITjViS3EyODgwYzlBSWlGMG9qSjM0MzB3Zw?oc=5",
+    "title": "Strydent Tests Explosive Payload on Autonomous Underwater Drone",
+    "source": "The Defense Post",
+    "published": "Wed, 23 Dec 2026 09:14:29 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Strydent has tested an explosive payload aboard an autonomous underwater drone, marking a step toward weaponized autonomous systems in marine environments.",
+    "companies": [
+      "Strydent"
+    ],
+    "people": [],
+    "themes": [
+      "drone",
+      "autonomous",
+      "underwater",
+      "weaponization",
+      "defense"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTkJJbHhtWUlKOXRSZjJmcVRWUWpYb0JyeFFrSU1hMmNBMXdtVmgzek1zVnlLZlZ3MzNDbDhBdUdKZEtUTmZXNU1DS0ttTGtmUktoNnJwcENzY2VRamZVRklndkFVVFowRVc4cktOdHJXaW5sZlZmZ2FhUnVrM3NENXpSQklsQS1vblJ6bjRHTzluamZrTEhrWjV6VWtQTWFZSmk0OFpFNmp4ZE1JOTl2Sk0wMkhIY3RzNm0xT2V4aVAzQzQ0TnNnOE9nQkplZ0JOa25Xbw?oc=5",
+    "title": "BETTA Demonstrates Flooded Member Detection & Autonomous Offshore Inspection Capabilities",
+    "source": "Unmanned Systems Technology",
+    "published": "Wed, 23 Dec 2026 05:22:49 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "BETTA demonstrated autonomous drone inspection capabilities for detecting flooded structural members in offshore environments.",
+    "companies": [
+      "BETTA"
+    ],
+    "people": [],
+    "themes": [
+      "drone",
+      "autonomous inspection",
+      "offshore",
+      "structural monitoring"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMjNQTkpNaFB5RDh4R0FOQzdKMTVjVVdycVZwZWxiVDJXNTRxYlZOVXY1TWhOTjN0QmVtNHV5ZGdicFVKVDdvVGtJaHJWVHFqdjROUUw2U2F1bkVBbS0wWHJ2cnl5amJKTHRadmpVZFJGWmVtWVJJSG9lcnhTTFdhTXRjbGRTendDNks4cEFlWXZGeExjSTd3QlU2anpMcXRYY3huSVRETXgtMEQ0ZGFuWUNfY29qdldrQmpWVEJVTWNmbWoyakM3NUxzTjlGcjM5TzdTOEpob3k1UGdhLUp4MXROOGdka3hicUYzdmhsWXR4TjRBbFJBQkxpY2FpZTdYRDNreTBsLUZ6Tm5yOWdDOENR?oc=5",
+    "title": "Autonomous drone aiming for 350 km/h among first projects of Czech university's privately funded interdisciplinary grant",
+    "source": "Montgomery Advertiser",
+    "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "topic": "Drones",
+    "category": "research",
+    "one_line": "A Czech university has launched a privately funded research project to build an autonomous drone capable of flying at 350 km/h, among its first efforts under a new interdisciplinary grant program.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "high-speed flight",
+      "research"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2xKYXEyc2xxazlUaHplem9zOU5fVUFoTm5zMGZuQ0Zxemh1UGs0eU8xN2I5NDg3UWF0RDdpUlhGSTZFQWRHZVNpRmRkdnVNQ1ktam1KSnc2OHd5cDBwQ2xheTdIWXBOSUFXWkVPcDdKdjJfeHRpQThmaTEzdjBrazdrc0IwczV1UG1LTzJQVGdHdzdz?oc=5",
+    "title": "Elon Musk Says Neuralink’s Blindsight Brain Implant Is Ready for Its First Human, Pending FDA Approval",
+    "source": "Yahoo Tech",
+    "published": "Wed, 23 Dec 2026 15:12:10 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Elon Musk announced that Neuralink's Blindsight brain implant has cleared technical readiness for human trials, awaiting only FDA sign-off.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "blindness restoration",
+      "FDA approval"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVC02NlV5M1RENkRHTGxMSGt3MF9KdmZ5VENFUG1sNTVRZkdOa3VfTzAwUTBSUWVIT04waHBpenU3VUNPMUtIRVNmUHY1Sm90Z2NEWS13UDRZZ3V5V2ZXbnc0ZFdUVGlWSjUxUG5meDlLa28tcjlhV21oRXJJeE5EWFlvZVJIdFZpZHNDdF9tZkY3Z2t5VEdhR2h3dVpIdksxbDVlUmF0QzBrWm81ajh5ZzlKWXhlaVNVOTNyd2piWnp5eHhXWm1CWExtTmtadExrejkyaFVyWmlWcjc3WnYxaQ?oc=5",
+    "title": "First Neuralink Patient Noland Arbaugh Says Neural Data Is Too Personal to Sell on Tomorrow, Today",
+    "source": "The Journal News | lohud.com",
+    "published": "Wed, 23 Dec 2026 18:40:06 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "opinion",
+    "one_line": "Noland Arbaugh, Neuralink's first patient, argues that neural data should not be commodified, raising ethical stakes for brain-computer interface development.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Noland Arbaugh"
+    ],
+    "themes": [
+      "brain-computer interfaces",
+      "neural data",
+      "ethics",
+      "privacy"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaW1DSEJSNmllalBOSE9WdG5iYXRydExQQmVpcWRIcldkZk1CV0E3NVlYSnZhb0xzUkZIWWpxVmp5Rk5BRkRhZ0F6aVh2VHdsMHFNLVdjRUFOd0Vrc1ZSa2NzazdWdzczS2pGOUQ3QmlBVEZLY1I1ZHY4MDcxZzdLb0NKUTRqeXhaQ3RIb1ln?oc=5",
+    "title": "Paradromics: Participant speaks using brain implant",
+    "source": "Denkstrom",
+    "published": "Wed, 23 Dec 2026 17:24:41 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Paradromics demonstrated a brain-implant user speaking through a neural interface, marking a milestone in converting thought to intelligible speech.",
+    "companies": [
+      "Paradromics"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural decoding",
+      "speech synthesis"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNbGJnQ2NsRlZMZ2V2ZFZ4ZWFGejVEenNTWVBiYzE0amFpRWVmOF90SzhVdDByLWVPNXVpcDhFMjlNUlhWM0RMNGhtbUxXc0ZydHpCVGJIYndsbFltb2pmWlhTX2x0dF9fdFZadkplSnBPUS1lMk5wZFY1V2tNSzFrbV90X2ZUUEFIQjFKM2l1UHoycnV6MnJWM2ZJVlFBd24zejZCVmxCN3BfdFMzWnN1VmFPN084eU04ZWEzMWc4M1l2YWs0VFhIYVFTS0dsS1B4d1JXQVRsbENwTmgzemppeU12c3puUXllVmJPOGlFSWQtamFJemoxcnhCa0NROWZwbk9mN1NlWVkxS3pfNk1Td0plVDdLWTBBZHhRNlVKdm4tVWdtbDFUcURMRQ?oc=5",
+    "title": "Elon Musk Says Neuralink’s Blindsight for Restoring Vision Is ‘Ready for the First Human Implant’ After 5",
+    "source": "Benzinga",
+    "published": "Wed, 23 Dec 2026 09:33:02 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Elon Musk announced that Neuralink's Blindsight system, designed to restore vision to the blind, is ready for its first human implant after five years of development.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "vision restoration",
+      "medical implant",
+      "neural prosthetic"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTXBaazItMVVSZmprY18zYjFxSkpvR0lWMHlPdE9lbzVkeVNyaDl4QVV0MHM4VDd5ZG5INktWeFB0Y0I1VS1KNzNoMU9QX3N0VlRsYmhkcl95bi1LTlNHWXJLVmxWVExsa3FTMmJxS2lSRGdTM1pweUh3WEdjY01XNklrWTZ1RUJGUWEwaExubGlia2cwMWZVQlpmcHFodVdyTkpjcjVuRHh6SnhFWnlWelNJUVpXOE1FbzU4V0xVcFlJWDFSeV9oUVJWTURJNFUwV2hKRzN3bC1HcWFVNmJQNzBSaUpGZDRKLTFFZmxBdDI4dTFHVXNQZ09WTlZ0VjJsal9Ncm9tbzNkSmZmbGZ5YkdNeTlncHFpaHRMWHNkaEFSbUZ5NS14Zlp1d3hTdTBPNHBaSA?oc=5",
+    "title": "Elon Musk Says Neuralink’s Blindsight for Restoring Vision Is ‘Ready for the First Human Implant’ After 5 Years of Testing in Monkeys, Awaits FDA Approval",
+    "source": "TradingView",
+    "published": "Wed, 23 Dec 2026 09:33:02 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Elon Musk claims Neuralink's Blindsight implant has cleared five years of monkey trials and stands ready for human testing, pending FDA sign-off.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "vision restoration",
+      "neural implant",
+      "clinical trials"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkJycE9pS3hMbWNmNDhQVTZpcWN5eWFVU19UUHMzYkJrNVU5dmdMcno5UmtRTmM5UE5VRXY5UWdURDFPcGxBZi1OZTQtUjRWSzJoLWZpaDVwTm1iRnJuUEgzZmQ5SEtsdDJFZEtsZUFDSUZHZzUzRlFEbGlycVd1Q1pqblJQWEk1dl9vUGNlSEUtYWRiVHMteDg3WnMxX1FVaFZn?oc=5",
+    "title": "Neuralink's Blindsight vision implant ready for first human trial, awaiting FDA approval",
+    "source": "CEO Economy",
+    "published": "Wed, 23 Dec 2026 00:56:04 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink's Blindsight implant has cleared technical readiness for its first human trial and now awaits FDA approval to restore vision to the blind.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "vision restoration",
+      "neural implant",
+      "clinical trial"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56d2JueTEwQ3pnVlpzclRYaElxbXA3YmF5UzdqaU1taUJEaFpWbDhSQTdDY0IwNGd3dzBTbU5Ja0RPLWt5dHlaM0xrclNyeUtvRkhyYWtqbnF1Z2lRNXN6UVNFd19vODRMb2FHTURDS0lMYVV6M3c?oc=5",
+    "title": "Neuralink's Twin Milestones: Patient Ethics and FDA Timeline",
+    "source": "BigGo Finance",
+    "published": "Wed, 23 Dec 2026 06:25:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "As Neuralink pushes toward its next frontier—seeking FDA clearance for 'Blindsight,' a vision-restoring implant Elon Musk says is nearing its first human trial—the company's original patient, Noland Arbaugh, is raising a quieter but no less urgent question: who owns the data streaming out of his skull. Arbaugh argues neural data is too intimate to be bought and sold, a caution that lands just as Neuralink's ambitions expand beyond paralysis treatment into restoring sight.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk",
+      "Noland Arbaugh"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "vision restoration",
+      "FDA approval",
+      "neural implant",
+      "brain-computer interfaces",
+      "neural data",
+      "ethics",
+      "privacy"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56d2JueTEwQ3pnVlpzclRYaElxbXA3YmF5UzdqaU1taUJEaFpWbDhSQTdDY0IwNGd3dzBTbU5Ja0RPLWt5dHlaM0xrclNyeUtvRkhyYWtqbnF1Z2lRNXN6UVNFd19vODRMb2FHTURDS0lMYVV6M3c?oc=5",
+        "title": "Neuralink's Twin Milestones: Patient Ethics and FDA Timeline",
+        "source": "BigGo Finance"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVC02NlV5M1RENkRHTGxMSGt3MF9KdmZ5VENFUG1sNTVRZkdOa3VfTzAwUTBSUWVIT04waHBpenU3VUNPMUtIRVNmUHY1Sm90Z2NEWS13UDRZZ3V5V2ZXbnc0ZFdUVGlWSjUxUG5meDlLa28tcjlhV21oRXJJeE5EWFlvZVJIdFZpZHNDdF9tZkY3Z2t5VEdhR2h3dVpIdksxbDVlUmF0QzBrWm81ajh5ZzlKWXhlaVNVOTNyd2piWnp5eHhXWm1CWExtTmtadExrejkyaFVyWmlWcjc3WnYxaQ?oc=5",
+        "title": "First Neuralink Patient Noland Arbaugh Says Neural Data Is Too Personal to Sell on Tomorrow, Today",
+        "source": "The Journal News | lohud.com"
+      }
+    ],
+    "body": "<p>Neuralink has asked the Food and Drug Administration to clear \"Blindsight,\" a brain implant designed to restore vision in blind patients, Elon Musk said this week, describing the submission as the final hurdle before the device reaches its first human trial. No date, city, or hospital has been named for that trial, but the filing marks a significant widening of ambition for a company that has, until now, built its public identity around a single use case: letting paralyzed patients control computers with thought alone.</p>\n\n<p>That original use case has a face — Noland Arbaugh, the first person to receive a Neuralink implant, who has become something of an unlikely company conscience. In recent remarks, Arbaugh said the data streaming out of his own skull is too intimate to be treated as a commodity, a comment that reads less like a talking point than a warning shot aimed at the industry he's now embedded in, literally.</p>\n\n<p>The timing is not incidental. As Neuralink pushes from restoring motor function into restoring sight, it is also pushing into a category of information more revealing than any password or purchase history: the raw electrical chatter of a human brain. Arbaugh's argument is that this is a different order of data entirely — not behavior inferred from clicks, but something closer to the source code of a person — and that selling or licensing it should not be treated as a routine business decision made in a boardroom far from the patient.</p>\n\n<p>For the broader robotics and neurotechnology industry, the two developments are really one story told in two registers. Regulatory clearance is the language of capability — what the hardware can do, how reliably, under what clinical conditions. Arbaugh's objection is the language of consequence — what happens to the person, and the information generated by their nervous system, once the device works. Brain-computer interface companies, Neuralink chief among them, have mostly been judged so far on the first register: can a paralyzed man move a cursor, can a blind patient perceive shapes of light. The second register — data ownership, consent, resale rights — has lagged, largely because there have been so few implanted patients to raise the question.</p>\n\n<p>That is changing. As Neuralink's trials expand beyond paralysis into blindness, the number of people carrying its hardware, and generating its data, will grow, and with it the stakes of getting the governance question right before the business model hardens around it. Arbaugh is, in effect, arguing for guardrails from the inside, from the one vantage point — literally inside the device — that regulators and investors do not share. Whether the FDA clearance for Blindsight arrives on the timeline Musk suggests remains to be seen. What seems more durable is the question Arbaugh has put on the record: once a company can read a brain, who gets to decide what's done with what it reads.</p>",
+    "slug": "neuralink-s-twin-milestones-patient-ethics-and-fda-timeline-3c1ac4"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSV9hNm5QRnprWTNDVHNlRkFCdFNldFpSWExCRTk3NXJ2Qlp5V1poMnBiUkE2WFl4NmRCSmR3QVdCTDV4bW9zQVd0WDFJblJrTFl4cnM2ekZQTV9TZnh4M0JsV0pONUVsVDRmV2J5Uy11bjUtdTBZNXYwS05UamxWSGcyVnkwSGpxTkV1eQ?oc=5",
+    "title": "Elon Musk Says Neuralink's Vision-Restoring Brain Implant Is Ready After Five Years of Monkey Testing",
+    "source": "www.techtimes.co.uk",
+    "published": "Wed, 23 Dec 2026 15:31:28 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Elon Musk claims Neuralink's vision-restoring brain implant is ready for human trials following years of primate testing.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "vision restoration",
+      "neural implant",
+      "clinical trials"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSFI4VFlrdm1QZHQzdUNjRXZwUDEwZ1owY3dsRV9tdklKYTh4WUhBdGhMUWJLZDBJS050WlJvQ1Y3aFItOWJlUnQ0dnpqbzNzNXZsanV0TGlnb1VUZUxaaXNxZ1p4U1pyODNObGctNkxnZlJrZVl6MktkU0dkZDFFQnN6V1czWmVKU25iR1I4ODdaUWQ5SW9WaUZCMFlKTTBkQkw5VFNBZ0hvbXRGZ3lZ?oc=5",
+    "title": "Neuralink Blindsight is ready for its first human implant, Elon Musk says",
+    "source": "Green Prophet",
+    "published": "Wed, 23 Dec 2026 12:09:57 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink's Blindsight device has cleared readiness for its first human implant, according to Elon Musk, marking a step toward restoring vision through brain-computer interface technology.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "vision restoration",
+      "neural implant",
+      "human trials"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJTEJlcDVWcWFwQW00a051UjNwTTRmVm1yWWlBSzZVWXVnbTZnMFhRUjdiY3g3LXE0a1BXT1UtZTBHOHVkSXIySkZoZlVwQUFoaWtXWG9n?oc=5",
+    "title": "Neuralink says Blindsight is ready for first human implant, pending FDA approval",
+    "source": "Cryptonews.net",
+    "published": "Wed, 23 Dec 2026 04:33:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink says its Blindsight brain implant is ready for human trials, awaiting FDA clearance to restore vision to the blind.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "vision restoration",
+      "neural implant",
+      "clinical trial"
+    ],
+    "first_seen": "2026-12-23T20:25:22",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
   }
 ]
