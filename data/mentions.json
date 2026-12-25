@@ -152008,7 +152008,7 @@
     "first_seen": "2026-12-18T19:27:53",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -152298,7 +152298,7 @@
     "first_seen": "2026-12-18T19:27:53",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [
       {
@@ -152850,7 +152850,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -152957,7 +152957,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -153721,7 +153721,7 @@
     "first_seen": "2026-12-20T19:00:16",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -153823,7 +153823,7 @@
     "first_seen": "2026-12-21T22:21:02",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -154007,7 +154007,7 @@
     "first_seen": "2026-12-21T22:21:02",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -154241,7 +154241,7 @@
     "first_seen": "2026-12-21T22:21:02",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -155626,7 +155626,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -156096,7 +156096,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [
       {
@@ -156196,7 +156196,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -156379,7 +156379,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -156602,7 +156602,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -157275,7 +157275,7 @@
     "first_seen": "2026-12-24T20:26:45",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -157637,7 +157637,7 @@
     "first_seen": "2026-12-24T20:26:45",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -157854,7 +157854,7 @@
     "first_seen": "2026-12-24T20:26:45",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -157965,6 +157965,678 @@
     "week": "2026-W52",
     "why": null,
     "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ralY1WTI5bDNXV0FMcG1sTVlZb1FJY3FPV0hTSkRwMkZwSDFVaF9rZ3FZWlRwc0EtWGRZcFZRSE5yRWZ3bXNaWUZRd2JDNEtSVVNleXdKR1E?oc=5",
+    "title": "Turkish tech firm to unveil homegrown humanoid robot by late 2027",
+    "source": "TRT World",
+    "published": "Fri, 25 Dec 2026 18:37:28 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Turkish tech firm announces plans to unveil a domestically built humanoid robot by late 2027.",
+    "companies": [
+      "Turkish tech firm"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTY5SmFaS3ROYU83TEd3XzVNSlRwN19GRGNTMkM0RkhmVUpQZFlKRG5YMXhuaFpqZ2NtUGwydW9MRzZoeGQyWklmbWEyc1NpemlibXNudkg2SzlDVDVIbW1fM3JWNWt3cDZ2YzdZOGtDc0hWbXlVWktIS3hQXzNUSlMwZFhGU1NRd25DeG11a3ZZMU1ReXhSak5JRDJOUVozUXc?oc=5",
+    "title": "XPeng Powertrain Chief Moves Full-Time to Humanoid Robots: Report",
+    "source": "Electric Vehicles",
+    "published": "Fri, 25 Dec 2026 14:08:00 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "XPeng's powertrain chief has shifted full-time to lead the company's push into humanoid robotics, signaling serious commitment to embodied AI beyond electric vehicles.",
+    "companies": [
+      "XPeng"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUt6NE95U1liZFZScGFsaUhsdlhTbmhjQnVVQ3pVRGplOXNlYy0zRnNVRFJhc3JVWlZtdE5mdm96TXFrSWp1MmwtOHRRNENDLTVLUDVkZnV2Nll5elNJSE0xM1YwbU5VMHFESjdUWVlFUU5BVHdCdTlGT0VscUlNZllQc0FFX185bnMwZDVTRmJtNkhTdk1uMzZwZ3BrUWY2R1BvQW9MRW1PQQ?oc=5",
+    "title": "FT Says China's 50,000-Robot Humanoid Market Flashes Bubble Signs, 30 Firms Closed Since 2025",
+    "source": "AI Weekly",
+    "published": "Fri, 25 Dec 2026 19:56:20 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "China's humanoid-robot market, which shipped 50,000 units, is showing signs of a bubble as thirty firms have shuttered since 2025, according to the Financial Times.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "market consolidation",
+      "China",
+      "bubble"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUcwcmNHUTZxVUc0NHZsWWc2UHRSRkJybjZpcU1aaFRJSGxCX2J3ZHpGcmZhbHg3OEw1X1o5LUhqLUFKX2ZncE1uZ2FmNDFEVzRvc2JFWlpmWm14Y2hFaFVNakR1aXRVbVNUeVFaWmw3ZVpKOGM5ZXN2cjFNWE9mTzJ6SUJjOTRvSWpab2ZrQk1KWEk4UzJsR1NOQWN3VTdDVDBidWpPNnU4V3RwUExGR1M3WFQ2WEJxMkpCZjM3TQ?oc=5",
+    "title": "Renesas and Atom Sign Humanoid Robot Chips Deal, Starting With 2024 Processor",
+    "source": "Tech Times",
+    "published": "Fri, 25 Dec 2026 11:07:02 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Renesas and Atom have partnered to develop specialized chips for humanoid robots, with their first processor arriving in 2024.",
+    "companies": [
+      "Renesas",
+      "Atom"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "chip design",
+      "robotics hardware"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHZsV0JSY28zMjVpeF9Ia1RWQTBtTWhMd0tKakNwa3FTcHJtNnFjRWZQV3ptNHQ1YkpxR0NaUlQ2V0J1VGdDaExnZ3VmTUR1eGYxRXdsNlRBXzF4N2ZUcVAyLTdPdGpvWmNzcHFrSWc5ejIyMlFtVUptT0xVM2JzUmRaWUdaR1dLMVhiYWh1UkFLN3JBNzR0aWFrTzJmTDBydzk3MEMyNDlXWTg?oc=5",
+    "title": "Video: 400 Figure humanoid robots learn to wash dishes together",
+    "source": "Notebookcheck",
+    "published": "Fri, 25 Dec 2026 17:39:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Figure has deployed 400 of its humanoid robots to learn dish-washing tasks in a coordinated training scenario.",
+    "companies": [
+      "Figure"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robot learning",
+      "collaborative robots"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vb2VIM1FsM2RSZ1BQTjBXbnlSMFFaeG9SUVRZczJjSE52eEFmWXU3Q1BMbEVnOV9sZm1rZ3QwTWw1THRtdFBIY29XRWZJYWtmWk9YZjg1Tjl1eGFkM1dYQ2xFMC1aVEVtQ0tMMDlxSlhYTnZMcG93?oc=5",
+    "title": "Unitree brings humanoid robots to a car parts line as it pivots to industry",
+    "source": "The Next Web",
+    "published": "Thu, 24 Dec 2026 23:37:19 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Unitree has deployed humanoid robots on an automotive parts assembly line, marking the Chinese robotics maker's shift from consumer hardware toward industrial manufacturing.",
+    "companies": [
+      "Unitree"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "deployment"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2JIVG95aUVHS3lYc1p3UmdpUzJ2VHhDUy1fRlVLUnNwRE9XQmZSSmMyaFl6SXhJUG9EenhRV01VWHpCc2ZTTmxsdDlHaVFTTmxnZmloanphdnVZWkFHenZIMW8wdDFhM0NTX2VycnlJbmNkOU52eVpvdXhVdnVUQWlGTE5zLWgxanN6a0xSWjdCd3BycUFqSDFR?oc=5",
+    "title": "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces",
+    "source": "Fortune",
+    "published": "Fri, 25 Dec 2026 08:29:00 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Intel's robotics chief contends that healthcare robots need faces to win patient acceptance—a design insight dressed as market wisdom.",
+    "companies": [
+      "Intel"
+    ],
+    "people": [],
+    "themes": [
+      "healthcare robotics",
+      "human-robot interaction",
+      "robot design"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMUFdoMkk1TnVadjZ2elAyUVJKVVY3SGp0bjVqcXNBcEhBdGNuWm5DQS1LT1BydmdCSHl6a2o1eXlwN1hMQThDc0pyQTBFYmhwb3lLclUtalV3Q0VSOWpCRzU1VmI3LS1Pb016VzR5Yw?oc=5",
+    "title": "The Waymo Wars Are Just Beginning",
+    "source": "WIRED",
+    "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Waymo faces intensifying competition in the autonomous vehicle market as rivals scale operations and technology matures.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "competition"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXlrVkk4U0d5MzR4cG14QjJkenVVSWxDOWUzdXJqNXhPaVB5Q1pXYzRlY3lqQlJNN1V0YU1hekRfY2FOejZUZDBKeEdzVW55ZWZtMlRkd056dnllTF8tWHZTdWlUeXZoWDliaUVjZVU4U21aYUNFNTV1anlwcTlQT29oWFRvNkZQcG9kb1VaWTRLMUlKWVY4SjZ4RWpyNzhQaEE?oc=5",
+    "title": "Waymo's Lead Looks Shakier as Tesla's Cybercab Looms",
+    "source": "Business Insider",
+    "published": "Fri, 25 Dec 2026 09:39:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A pair of retrospectives suggest 2026 was the year Waymo's early dominance in robotaxis began to feel less inevitable. WIRED frames the autonomous-vehicle market as entering a genuine arms race, while Business Insider argues Tesla's Cybercab announcement effectively stole Waymo's thunder, reshaping how investors and riders think about who's actually winning the driverless race.",
+    "companies": [
+      "Waymo",
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "competition"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXlrVkk4U0d5MzR4cG14QjJkenVVSWxDOWUzdXJqNXhPaVB5Q1pXYzRlY3lqQlJNN1V0YU1hekRfY2FOejZUZDBKeEdzVW55ZWZtMlRkd056dnllTF8tWHZTdWlUeXZoWDliaUVjZVU4U21aYUNFNTV1anlwcTlQT29oWFRvNkZQcG9kb1VaWTRLMUlKWVY4SjZ4RWpyNzhQaEE?oc=5",
+        "title": "Waymo's Lead Looks Shakier as Tesla's Cybercab Looms",
+        "source": "Business Insider"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMUFdoMkk1TnVadjZ2elAyUVJKVVY3SGp0bjVqcXNBcEhBdGNuWm5DQS1LT1BydmdCSHl6a2o1eXlwN1hMQThDc0pyQTBFYmhwb3lLclUtalV3Q0VSOWpCRzU1VmI3LS1Pb016VzR5Yw?oc=5",
+        "title": "The Waymo Wars Are Just Beginning",
+        "source": "WIRED"
+      }
+    ],
+    "body": "<p>By the close of 2026, the robotaxi business looked less like a one-company coronation and more like a genuine scrap. Two retrospectives published this month—one from WIRED, one from Business Insider—arrived at the same basic conclusion from different angles: Waymo, which has spent years quietly accumulating miles, permits, and a reputation as the only grown-up in the room, no longer has the driverless field to itself. Business Insider's accounting of the year credits a single moment with reshuffling the narrative—Tesla's Cybercab announcement—arguing it altered how investors and riders alike think about who is actually winning. WIRED, surveying the broader landscape, is blunter: the \"Waymo Wars,\" as it calls them, are just beginning, with rivals now scaling operations and technology fast enough to make Waymo's lead feel less like a moat and more like a head start.</p>\n\n<p>Neither piece claims Waymo has been overtaken. What both describe is a shift in perception—arguably the most valuable currency in a market where almost no company is yet profitable and nearly all of them are burning cash to prove a point. Waymo built its advantage the hard way, through years of methodical expansion across cities, careful regulatory courtship, and a sensor-heavy approach that prized caution over spectacle. Tesla's Cybercab, by contrast, arrived as an event: a glossy reveal that, according to Business Insider, managed to steal Waymo's thunder without yet having to prove it could match Waymo's safety record or operational footprint. In an industry still establishing what \"winning\" even means—miles driven, cities served, rider trust, or simply investor enthusiasm—a well-staged announcement can do real damage to a rival's story, even before a single paying passenger climbs in.</p>\n\n<p>That distinction matters beyond Silicon Valley boardrooms. Robotaxis are one of the few robotics applications most Americans will encounter directly, on a street corner, waiting for a car with no one up front. How that encounter is framed—as evidence of inevitable Waymo dominance, or as the opening skirmish of a crowded, competitive market—shapes public comfort with the technology, regulatory appetite for expansion, and the capital flowing into rival bets. A genuine arms race, as WIRED frames it, tends to accelerate deployment timelines and marketing claims alike, which raises the stakes for safety scrutiny just as oversight is still catching up to the first generation of driverless fleets.</p>\n\n<p>It also reframes the economics for everyone watching. Investors who had treated Waymo's position as close to unassailable now have reason to price in real competition, which could mean more funding flowing to challengers, more pressure on Waymo to expand faster than its cautious instincts prefer, and more scrutiny of whether any of these companies can turn driverless miles into driverless profit. For riders and city governments negotiating permits, the lesson is similar: the robotaxi map of America is no longer being drawn by one company on its own schedule, but by several, each racing to define what the technology—and the winning—actually looks like.</p>",
+    "slug": "waymo-s-lead-looks-shakier-as-tesla-s-cybercab-looms-c62520"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc180NnBBN3lCN0hqNEh0LVduT29jdk9VRkZNSW5BOFNVRHpKSFhRTHdTMDFHVDdzVTJkblh6NmM1RlRYaGw1Sk9lYVNocFVIeVJQWmJDM1pTLWx4T0ttZDE4Zlg1Q3lsMFlUNVR4MS1KWDVwRlNFSzdlVnFLUTRBUGJzQjJRV2FLX3htY0syaEl6WUFCR2FUcUVXV20?oc=5",
+    "title": "Stamford wanted driverless shuttles. Connecticut’s pilot never began",
+    "source": "CT Insider",
+    "published": "Fri, 25 Dec 2026 09:05:29 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Stamford's planned driverless shuttle pilot in Connecticut failed to launch, leaving the city's autonomous transit ambitions stalled.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "public transit",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVzlxbEl5bUZkeG1rbDRkRG8tdTRvVzQ3d0pYMkk0MF9aRHpZbWl5QWhnMXhjNUxDWmRFWWhoVzlISWROMjRJSXVNU1FURDg1cVN0R0x3eWlSSlZjbXEwX2tkeDVGRDFIUng1WEIwUjNlNy1DeUlsV1Y2dUt5Z0hVQTM3OFkxVUhaVFhab2Jn?oc=5",
+    "title": "Audi Gets Green Light to Test Driverless Cars at 81 MPH",
+    "source": "Autoblog",
+    "published": "Fri, 25 Dec 2026 14:00:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Audi won regulatory approval to test autonomous vehicles at highway speeds up to 81 mph on German roads.",
+    "companies": [
+      "Audi"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "testing",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa1N6Qzc5SGpzaDZWVUpDNzVsdURxdW5EMEp5TlRUbVJndGpsNzB5T0VyVmJJaGgybmhuTk5FMnI5Um9hRDdLUWd6TWhPbVZrRUpoai1sNUt4emQ1RXdXaFZMdGRMenZBQUM5OFR3bUQ1WXlreG1tRklfZHBQcGh5aTVBaWFWWHE1T2wwYWNrSXJIZURhTEgyUA?oc=5",
+    "title": "Get-a-Waymo 2: S.F. burglary suspects used a robotaxi to flee — again",
+    "source": "San Francisco Chronicle",
+    "published": "Fri, 25 Dec 2026 12:07:26 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's robotaxis in San Francisco have now been used twice by burglary suspects as getaway vehicles, underscoring the company's operational vulnerability to criminal misuse.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "robotaxi",
+      "public safety"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDBGY05VSk8tT1gxWFBBVjZpQ0M1UjlMaUtTbjY2Y3pSRGlTZlpPUFFYN21JaUdoM0tWcVRIVUZFWkJCaWZEbmdaelRGd0d4MWl0ZUxEQ21nSzRDWHBKNU5uWU5lRXZhSUlfVThWVTM3RVUzYVVubVpZSi1MdmswU3hpMkhqd0lmMjdnNmkxT3RxcmZJbGgtV0lJSTdnTTQ?oc=5",
+    "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
+    "source": "Teslarati",
+    "published": "Fri, 25 Dec 2026 11:36:37 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla's Full Self-Driving v15.2 adds manual parking spot selection and orientation controls, narrowing the gap between autonomous and driver-guided parking.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous driving",
+      "Full Self-Driving"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUm1fb1R3YkpfbVRvSnlGSllBc1ZNMVk2aXlKZmF0algzNFVaUzlSNzBmOHFRUTFkN1I1Y1Nid21JZHhjMG9Yd3loNFkzWmNFX3pVaEhGc1YwYXN4bVkxVndYbmxhMm9qRGp5cjNmZnVzMWVpN29TNnJQcnFsMDBrWHVHNA?oc=5",
+    "title": "Will driverless cars work in Toronto winters? Experts say it'll be a challenge",
+    "source": "CBC",
+    "published": "Fri, 25 Dec 2026 10:05:41 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "CBC convenes experts to debate whether autonomous vehicles can navigate snow and ice in Canadian winters.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "winter conditions",
+      "technical challenges"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVzl6WXhqVUVyWEdwYUxOSnpJdktvdmNzcGZWOVN5YzhvYXJyNUFpdWRIVmhfeEtMQXRNV2FZZWFlWnB5VTRJTXhkam93U201YWg1RndYaWN1SndySkFUOThFTDF1UUhIWXN4bEcyY2hfV1BTYXJnalh4NWN1a1Z6NXNqZnV6RlByRk5nRnVraXF5Qnp5NmcwTHp5WmNlRWhKdjdWbUdn?oc=5",
+    "title": "Verne, Pony.ai and Uber Plan Robotaxi Service in Berlin for 2027",
+    "source": "Electric Cars Report",
+    "published": "Fri, 25 Dec 2026 12:26:56 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Verne, Pony.ai, and Uber plan to launch a robotaxi service in Berlin by 2027, staking another claim in Europe's autonomous-vehicle race.",
+    "companies": [
+      "Verne",
+      "Pony.ai",
+      "Uber"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRmJQaTZWVW9OdUppaGhUOUZTelN6TTMtaFRaT0VSeUctNkxQMUV5RnV0LVRpVjFXSHFROVM3RTU0STZzSXZqNk5pcDBNWUdRdW5PUV9ZY3hBUi00S2JmLUJoNFRxZ0pCMFNueVdXdmJVZ0VzdEtldUdSdUxnR21vSHg2UzU1elBzaFVYZlZMa0JZSjJKbnlRU2wwejBGaWoyS1ZUX2FNVzV3QW9hWGtFdUw0VmREVC14N1JPZnh2c1A2MHRnVmF5UHNRcFpOdWNBOE9Nc2txYS05SUk?oc=5",
+    "title": "Waymo faces a $2.5M fine for allegedly serving unaccompanied minors",
+    "source": "USA Today",
+    "published": "Thu, 24 Dec 2026 22:18:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo faces a $2.5 million fine from California regulators for allegedly picking up unaccompanied minors in its driverless robotaxi service.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "regulation"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02WUJNazYyZzRBaUFFRTUxNjUzOUpYLXZpNGJ0YmF1S3dZVGthLUJ5THRCQmpGVVV2TzNWTUZ6MExVSy1mZ3lrNThpbUdKbjdFRDQ2ck93cjI3cy0yVWZMalF5SkloVnFhU3JVaXhGOXNjdURqWkFlc3l3?oc=5",
+    "title": "Man tests Waymo in California twice in the space of 10 months and the difference is stunning",
+    "source": "supercarblondie.com",
+    "published": "Fri, 25 Dec 2026 10:03:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A YouTuber documents his subjective impressions of Waymo's autonomous driving across two test rides ten months apart.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWmtLc0QyN2NlaXlkYmtZeE1yV2RCUUtvcnBmUnktMm5Oa0ozbUhHYmdNSzJHUlJyb1N4eHNVNTJVX2R6TzNSZGc1c0Q4TDh1UE1PWnB5VGdWQlZGMjI1dTRSOWtuMnJ6NW1nU2lnYlhEZFZwcWZFRFlXclBjcDNudVcwMHlaNnlCZUEzZm84bHotUHowWTRYNmxjTFJ3M19fYVdTcVFybjYza1BXeDdDdnlXenU?oc=5",
+    "title": "Waymo to Fight $2.5 Million Fine for Allegedly Transporting Unaccompanied Minors",
+    "source": "KQED",
+    "published": "Wed, 23 Dec 2026 22:58:19 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo is challenging a $2.5 million fine from California regulators over allegations that its driverless robotaxis transported unaccompanied minors without proper oversight.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "regulation",
+      "safety"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEtpR2hUNG1MVzBjazNiZ3VIWnNjSkZKRjNqc0JFLW1jVXRYTnhZMHM1cmJ6Ykc3SFI2Z2o3WG1DMzROY1VJWFdIVHpaNGVsT0lVRk1pNXViQkxHZFJmMW4zcXk4ZWdtV0JlSWt0WHJ0T0FhZk54WkFaZ2RnUnZ0ZXdMeFBTREhXQnNIeVdITFB6R1JHVk9LY0pTQnN2bFZhQldJSGt6VFBMTWJxZEliTGktcnpDaGNQdnJZ?oc=5",
+    "title": "Army testing drone ship in Caribbean amid Cuba tension",
+    "source": "Washington Times",
+    "published": "Thu, 24 Dec 2026 19:58:00 GMT",
+    "topic": "Drones",
+    "category": "other",
+    "one_line": "The Army is deploying an autonomous vessel in Caribbean waters as geopolitical tensions with Cuba intensify.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous vehicles",
+      "military",
+      "maritime"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaHVwYkYzTUJyY3ZVY0JBbFgwYm9YRDdhWUNyX0FQd01pdFVDSjNuMkZ1NkVWd2ZjNlBiOWdqekU5SHBNdmRQRUxfX2x6WHQ5cXRNUHRidm9rM2FEYlM3ZHpnYldEejVaVkxxMjNKY2FtaWRDNjBhZWM1azFiU2RsZHJ2TFkzY1RuSzdRazh0bDRtLUFTM2NqYUFQcXl4b0NVdzhkejg3ZlJHdGEtRmRvVnc4S0tGNGluOTNoTXM5MmFqWE5NY1NZTnllanNqMlNxVEE2ZWxFREtyelHSAegBQVVfeXFMTk5KVVVjWU9mN3N3VDBfeEFDTmxOd1dMcXlfclFMb3dfNFFTS3llQVJYNkRDRDhFUjktNWhualRnc3BSX3JzUHRGQ2tjeGhzcjNCTXRNQ3VYbnRrNnVabThLSGxBMnU1T0pQVG5NUHVtNWdOVl90aXA5SnBIcXZPWlRVdjBOWHVKS0oxU29KM25nQ2NIVlhsbXI0QVVDSXdNQUFIUXBNZ001c29YS2ozeWtxTXFvVVNqenZHbEF2cTBRbWZjUXF4OWJLWlgxWnBQMHhSNl95NEtRampFTE9tYmN3alZYQlY3NA?oc=5",
+    "title": "DRDO completes three-day sea trials of indigenous autonomous underwater drone in Arabian Sea",
+    "source": "The New Indian Express",
+    "published": "Fri, 25 Dec 2026 11:26:52 GMT",
+    "topic": "Drones",
+    "category": "research",
+    "one_line": "India's DRDO completed a three-day sea trial of an indigenous autonomous underwater drone in the Arabian Sea.",
+    "companies": [
+      "DRDO"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous underwater drone",
+      "military technology",
+      "India"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOHNGS0VfeEs3MnN5ZzFybFdqcEk2OVh0VzNkZXZqZm5Ddjk1c0MtelVkQkVsTEVqRmQxdUFRcFY3YU9QOUt4czFiR1NESmZLS0dQbkE3TEpPMFlfNWFHaG9McjVubWlNZGF2XzV3Vm9HMmd4TlFBcUU1THowVTJwX0x1bEgwcmhEUklDeg?oc=5",
+    "title": "Patton AI launches Duck Puck, a soldier-worn counter-drone sensor",
+    "source": "DroneXL",
+    "published": "Thu, 24 Dec 2026 15:21:00 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "Patton AI is releasing Duck Puck, a wearable sensor that lets soldiers detect approaching drones in real time.",
+    "companies": [
+      "Patton AI"
+    ],
+    "people": [],
+    "themes": [
+      "counter-drone",
+      "military",
+      "wearable sensor",
+      "drone detection"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcDNSVEFQN1NOdW5IUUxMQlVwZjNzVlJEUDM1N25PTHg2eTNrempBV0JCUmFYM2I2QTByLVdMd1kxV1JGZTdpQWF6ZFdlTko1VGxTM296MjVTZk1DR1AtZzYzeWJyRExOeXJOeUdYTFEtNDJSTXBPYTdBdnB3b0NHY3M3dnhEb0NsT2dsRUF2aGxORUZycEVIOHJGU3BPMGxmQzZF?oc=5",
+    "title": "Neuralink implants first patient in pivotal ALS brain-computer interface trial",
+    "source": "CEO Economy",
+    "published": "Fri, 25 Dec 2026 16:04:08 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink implanted its first patient in a clinical trial, a person with ALS who will test whether the brain-computer interface can restore communication.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "ALS",
+      "neural implant",
+      "clinical trial"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNM1Y2UUlOQVpRME15LU1oNlp5dlN3cXVyWDNhU3VSRWcyZUFnSXRlS2kwMGZrMS1wNWR2SkJRd0stVGQ1UDRMdDEyRkJUSHRIYlhpbV9UOGdzNDBrb0FtZ0ZhN3RaRzZad29oSThOQ2JrV1VSTkw0MGczS0JUYTNRZks4N0k0aFc5TERVdUEyUWg2WUN4Vmo0OUtZRDZTbWRKNmo0ZngybEJiNDNkU3V0VkZDb1NEQ3kyUHVvazVZNFZUWDlTNzhndHI2Z1JDUXo5bUF0dGEzZjMxNXlSR2oybHRSME5meDVUenJYamdQNjM?oc=5",
+    "title": "First Neuralink Patient Noland Arbaugh Says Neural Data Is Too Personal to Sell on Tomorrow, Today",
+    "source": "The Des Moines Register",
+    "published": "Wed, 23 Dec 2026 18:31:04 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "opinion",
+    "one_line": "Neuralink's first patient, Noland Arbaugh, argues that neural data should not be commodified, raising privacy concerns about brain-computer interface data ownership.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Noland Arbaugh"
+    ],
+    "themes": [
+      "brain-computer interfaces",
+      "neural data",
+      "privacy",
+      "data ownership"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGMxR1NrZkRLc0FDVXYxZGtPZTBNVVVoZlVhMlhHSmdVUFE0RkZPM2sxb3AxVHVIT3ZITVJHNEFhcUp1allmOWh6RklHMmRHSmpLeml6VzhwdktBRkFZejBwcmpsbWotN0QyUnI3X0RYZjJRQkVxVDlSQ09UaDdMdXdFWTlDR2FldnRyWEsyZmpsOWlIb1Q3ZWNGVzFzajlKdmw0ZWN1ZW5LTjkxUTFlR1owcFhtYTNDOUFrRjJDYlNRZTlxNnhjRUxlVVdnTmc0QmdwYQ?oc=5",
+    "title": "Neuralink Implants First ALS Trial Patient, Plans FDA Filing 90 Days After Twentieth",
+    "source": "Tech Times",
+    "published": "Fri, 25 Dec 2026 09:23:31 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink has implanted its first ALS patient in a clinical trial and plans to file for FDA approval ninety days after reaching twenty total implants.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "ALS",
+      "clinical trial",
+      "FDA approval"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XMS1QeXZfdy1EZzNXdEZteVJfYk55OGJBMm13Q3VHTGdSem9xc0tBUzNVSFBCUXQzb3BEb21vSTdTZHMtbF9oTFF6dnphdVZ0SENRZThzeHJ0cUEzOGNRTC1XVU1YUjBIOEtkN1lzWnpnS1RzNkE?oc=5",
+    "title": "Neuralink Completes First Implant in Pivotal ALS Study as Brain-Computer Interface Enters Pre-Market Validation",
+    "source": "BigGo Finance",
+    "published": "Fri, 25 Dec 2026 01:55:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink implanted its brain-computer interface in the first patient of a pivotal ALS study, moving the technology toward regulatory clearance.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "ALS",
+      "neural implant",
+      "pre-market validation"
+    ],
+    "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
