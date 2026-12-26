@@ -152657,7 +152657,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -152682,7 +152682,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -152876,7 +152876,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -152957,7 +152957,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -152984,7 +152984,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -153108,7 +153108,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -153214,7 +153214,7 @@
     "first_seen": "2026-12-19T18:59:12",
     "week": "2026-W51",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -154089,7 +154089,7 @@
     "first_seen": "2026-12-21T22:21:02",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -154241,7 +154241,7 @@
     "first_seen": "2026-12-21T22:21:02",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -154288,7 +154288,7 @@
     "first_seen": "2026-12-21T22:21:02",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -154578,7 +154578,7 @@
     "first_seen": "2026-12-21T22:21:02",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155006,7 +155006,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155082,7 +155082,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155477,7 +155477,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155602,7 +155602,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -156379,7 +156379,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -156715,7 +156715,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -157275,7 +157275,7 @@
     "first_seen": "2026-12-24T20:26:45",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -157854,7 +157854,7 @@
     "first_seen": "2026-12-24T20:26:45",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -158609,7 +158609,7 @@
     "first_seen": "2026-12-25T20:22:56",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -158634,6 +158634,575 @@
       "pre-market validation"
     ],
     "first_seen": "2026-12-25T20:22:56",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNem5BT01wWDdQV0s4a2o2dXl0cjVHeVlnY0VyTHNkb1AtY3BiZHE0OVVaTkp6TmhNaXhIZUxMbFFuMWEwOTFISWx4YnFPTDd2bE9SVVI0YTVma09LVUxicnBueVNUamFzNjU0eElsQWZVdnhQV0pxazE3b1JfcFBfTTQxQlpxN04wYWstWnFhSnRteG4tLUVqdmFmdnJ0S0ZhR2ZYQ2wyMTNuYWhmU0hjSEpkWWI?oc=5",
+    "title": "Japan’s Atom & Renesas Partner on Humanoid Robot Chips and Factory Applications",
+    "source": "AI Insider",
+    "published": "Sat, 26 Dec 2026 13:36:50 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Atom and Renesas have partnered to develop chips for humanoid robots aimed at factory work, targeting Japan's labor shortage.",
+    "companies": [
+      "Atom",
+      "Renesas"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics",
+      "manufacturing",
+      "chip design"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TN0NCTzgyOEhFU0hHUE1GMDNCRUdCQml5bzlYSVZDQXpCVzI1eWJ3bEU2MTR3dzVuMm9fN09fdXlUakdESnFJZkpBQUoxRVYxUXl6M0ZRNVNLck1XUVEtT2F6YmtmTWxOSkpxbW9fZVhQQkg4S0hkNm83Rjc?oc=5",
+    "title": "Humanoid robot shows off balancing skills on a rolling ball",
+    "source": "Xinhua",
+    "published": "Sat, 26 Dec 2026 11:35:15 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "A humanoid robot demonstrates balance on a rolling sphere, a technical feat with unclear practical application.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics",
+      "balance"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnRhWDN6MXVEQzh2M1JDU0xldjM1aFB1UjhTYmVjYXBCbHJqcEJWLVR6X2xWWk5YRFlBMVVoSHM5ZTREbTNtLTI2TVdPaUcyeTVlS1NDRkxFZDRTbXZsN3UzVGRSaXU4ZTNIbk5iZ294MTY3d3BZSmVkUVJOTnN0eGpXdk9RdWVK?oc=5",
+    "title": "South Korea unveils 2.9-meter humanoid robot capable of lifting 600 kg",
+    "source": "UkrMedia News",
+    "published": "Sat, 26 Dec 2026 11:05:44 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "South Korea has unveiled a 2.9-meter humanoid robot capable of lifting 600 kilograms, marking a substantial step in industrial physical AI.",
+    "companies": [
+      "South Korea (government/research institution)"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "industrial robotics",
+      "strength"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEZneEc5azdYMThXbXd0XzY2ZWk2S2RhSzFQYThNTVJWeGpUUGZWSmlfaHBiYWQwME92TkUycUkzZEN1M3pVT3c3ZHRCem12QjJlangyTGdXQTRzQjlsemNhWmpmZllDUk80Zkowb20wYXlWbXNqeTd5Z0YtUXRSRXFqbl83LXFJLW55b2FSUGV3a2JRNkZ3?oc=5",
+    "title": "I Touched the Future With Robotic Hands at the Humanoids Summit",
+    "source": "CNET",
+    "published": "Sat, 26 Dec 2026 13:32:07 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "A CNET reporter describes hands-on experience with humanoid robots at an industry summit.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmFRUE1IUkM5UmwtREM3TWtUcmtUVXZSOVpvY0VUNVBQc0FjMmRSUUk2TElYX2ZjTDFmNWU5UDlJVlA5X19ZbFB6cnVaWXA0a0sxZ3RvcVNicXA1SkFmNExvOHZiNWN0VnlSNWp4ODJOZzNvaXpNZXVOSE9kN3B6ZElfbHRJNTJqZ2UzY1Q4MVBkYXZ0VE55dXN3YU5SWDJlN2lOcUQ4eWhwTnJSQ2VTM0piN3VsaVBi?oc=5",
+    "title": "China's humanoid robot output expected to top 100,000 units in 2026",
+    "source": "巴士的報",
+    "published": "Sat, 26 Dec 2026 13:21:00 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "China's humanoid robot manufacturers are projected to produce over 100,000 units by 2026, signaling rapid scaling of physical AI hardware in the world's largest robotics market.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXg4Zi10OW9qcERwZ0ktTXI4bUVUMlBRakhVYnJ2eV94ZUdSRkxDeFBTbzJGTS13QkxsaTl0NFFseEpTeDI1OWlmcEEzOTNMUjVsTzFvWFZTODEwOEhKd0dYX1BVRU0xSWRfYW9xRUpSMDlHNERrTFBYZXZVS2hQeEdkVkNqV09CUEk4WXh1bFNHQQ?oc=5",
+    "title": "SOOP Demonstrates Supers Humanoid for Event-Based Streamer Support",
+    "source": "Unite.AI",
+    "published": "Sat, 26 Dec 2026 14:30:08 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "SOOP deployed its Supers humanoid robot to assist streamers at a live event, marking a commercial application of embodied AI in content creation.",
+    "companies": [
+      "SOOP"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "event support",
+      "embodied AI"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVY0aGU5WGNqOHllUHlVMWFzS0pMNDZjNUlnMlNsb0FJZVlLUkZWbW03NlhWMWxMZzhIY2FWVEVyZWdLSHY2TlRsTXhRVDh3WkdDZERvdU9tcDZTTW54T0paWkFJdUZySXNETEZsNV9pa3hSNWFOWTZHZGZmZkVLQzBPUDRSMjVTYnNFNkQ5SkQ3N2k5eEZoNVhQZC1mQ2VzVW5vUUFENlJ5MTJSMElLWldCdDd5UmlBTENhWm9qRWJXWVFiaUhEdlFRNNIB0AFBVV95cUxOWUFLNnh4WUJycFMyaDBZWElzRXZwRzVNdnlDeTIyWEtDb1FGVXdwajQ2eEZQNXFWUW94UmQ1ZEdLU0FjeDFjRWhsemwyMHFIRWVVYkplenUwTkFDaFhiMm9SdEhJU3ktc3hYOGNQbzE0M3VJcno0NTc3d2hBSEtpMk5xN1NGV1d0X210SnhFU0kxOXdseVR5WUJIQTVDcll2VjJlc1RWUzN1UXVqUTZuUlFia1ZnM2dNRTRCRWdfU3ZSQk05SC1VcjZ0NFl3dkNq?oc=5",
+    "title": "Waymo facing $2.5 million fine for allowing at least 400 minors to ride alone in its driverless cars over 2-year period",
+    "source": "ABC7 Bay Area",
+    "published": "Thu, 24 Dec 2026 04:49:04 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo will pay $2.5 million after regulators found it allowed at least 400 unaccompanied minors to ride its driverless cars over two years.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory compliance"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HN29Dem9OR1AteFl6c1FDcmRKMDNvdGJhSE0yQzA2SWVUQ01JYTZabkgzQnk5T2xudlB6R0s3U1BZQVlBVnd1a3lfYlpObkhtQ0VCWmJRT2xoMFZNNGlfSEg5c0RRNVF5RUd0cjBudw?oc=5",
+    "title": "Waymo wants to come to Illinois, but autonomous vehicle legislation stalled. What’s next?",
+    "source": "Chicago Tribune",
+    "published": "Sat, 26 Dec 2026 11:00:09 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Waymo's expansion into Illinois remains stalled as state legislators struggle to pass autonomous vehicle regulations.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "regulation",
+      "legislation"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTllJZDNSUlBtUXROcjBuVnhPVUpIdVdwaE9KOWd5dl9kWXlFbTdnQmdvbE02UXJjSVpIZUxSc0UwZzBjN3NDeGZ6cUF6VGtWaGtvVS1rbEVJVXBDUGhSUjVkZ3hpQjhJcFByZEl0VjVJSDJuTzNWcm8wa3dySWVEYko3Tzg3TC1OVUlF?oc=5",
+    "title": "Waymo applies to operate in Pa., could start running fully autonomous taxis next year",
+    "source": "90.5 WESA",
+    "published": "Sat, 26 Dec 2026 19:00:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo has applied to operate autonomous taxis in Pennsylvania, targeting service launches as soon as next year.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous taxis",
+      "deployment"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTHlaVHlJSFlEYnhka21xX2w1X2huSDlBa3hyQmp3NGFQRUU0VmVObGl3czhQclVzNnl5MXNHX2NkVGVFNXA5c3FKanJaYW4tbGJWM044RVdKZG5xUlY0TzZGRW1SVExxZ25ZZFlGVlpiUG5CZnNZMmo0S1I5TEZ3QmVNTlVVektGSDZUZFg5UUgtanFhMVZMNFBhd1BGV2xMaU5UODMzbFdEcDJUZF9uYXFPMk9CSVNSNHBPUVgzUm9udUFIa3hIcl83WHFTQQ?oc=5",
+    "title": "Waymo and Tesla Face Off on Texas Streets",
+    "source": "The Detroit News",
+    "published": "Sat, 26 Dec 2026 05:03:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Detroit News reporters hit the ground in Texas to size up the robotaxi rivalry, hailing both Tesla's Cybercab and Waymo's Zeekr minivans. One dispatch pits the two services head-to-head, while a companion piece zooms in on a Dallas ride in Waymo's autonomous minivan. Together they offer an early, on-the-pavement verdict on how the two approaches to driverless taxis actually feel from the back seat.",
+    "companies": [
+      "Tesla",
+      "Waymo",
+      "Zeekr"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "ride experience"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTHlaVHlJSFlEYnhka21xX2w1X2huSDlBa3hyQmp3NGFQRUU0VmVObGl3czhQclVzNnl5MXNHX2NkVGVFNXA5c3FKanJaYW4tbGJWM044RVdKZG5xUlY0TzZGRW1SVExxZ25ZZFlGVlpiUG5CZnNZMmo0S1I5TEZ3QmVNTlVVektGSDZUZFg5UUgtanFhMVZMNFBhd1BGV2xMaU5UODMzbFdEcDJUZF9uYXFPMk9CSVNSNHBPUVgzUm9udUFIa3hIcl83WHFTQQ?oc=5",
+        "title": "Waymo and Tesla Face Off on Texas Streets",
+        "source": "The Detroit News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX2RHNjViT284TERuOHBOb2tKMW93VG5BMm9wT0NES1BKMkZVSUNyb3RwcjJmZmdWVjlPT2c4cUFRY3UxWG4xZUJfdlZvYzNjUm9TQnlPOWZHaUE4UEc3ZnVvQXZUS0JNZHhYdC1DVzRZM1RERWxEVTVJbEtyVjFNTVlVTHlfb2dnaGd0cnFsS2wyS0t6dzNfNW1TczhsT05zQ25Fc1NjZ3RpSlZiR0k2bFd0T1U3UFkwNmJiSVRHbk5OZS16LTF6MlZQc3FDY001TllF?oc=5",
+        "title": "Aboard a driverless Waymo Zeekr minivan in Dallas. What it's like",
+        "source": "The Detroit News"
+      }
+    ],
+    "body": "<p>Reporters from The Detroit News spent several days this month riding the two most-watched robotaxis in America, hailing Tesla's Cybercab and Waymo's Zeekr minivans on the same stretch of Texas pavement — Austin for one, Dallas for the other — to answer a question that until now has mostly been settled in press releases: which driverless ride actually feels like the future, and which feels like a beta test with good PR.</p>\n\n<p>The verdict, delivered from the back seat rather than a boardroom, was less a knockout than a study in contrasts. Waymo's Zeekr minivans, running in Dallas with the company's familiar spinning lidar domes on the roof, came across as the more cautious, almost chauffeured experience — a vehicle that drives like it has read the DMV handbook twice. Tesla's Cybercab, relying on cameras alone in keeping with Elon Musk's long-standing bet against lidar, offered a ride the reporters described as closer to how a confident human might drive, for better and occasionally for worse.</p>\n\n<p>Neither dispatch uncovered a disaster, and neither delivered a coronation. That, in itself, is the news: two fundamentally different philosophies of autonomy — Waymo's sensor-heavy, incrementalist caution versus Tesla's vision-only, move-fast wager — are now both mature enough to be ridden back to back by ordinary passengers in the same American city, hailed from a phone like any other car.</p>\n\n<p>That matters beyond Texas. For years the robotaxi conversation was dominated by demos, investor days, and carefully chaperoned test rides. What's happening on the ground in Austin and Dallas is closer to a genuine market test, with two well-funded companies competing for the same riders on the same streets, which is exactly the condition under which autonomous vehicle technology will eventually have to prove itself to regulators, insurers, and skeptical city councils everywhere else.</p>\n\n<p>It also matters for the argument at the center of the industry: whether full self-driving requires the belt-and-suspenders redundancy of lidar, radar, and cameras that Waymo has bet on since its Google-lab days, or whether Tesla's cheaper, camera-only approach can scale faster precisely because it strips out the expensive hardware. Texas, with its light-touch regulatory environment, has become the proving ground for that debate, and the fact that ordinary reporters can now hail both and compare notes suggests the test is no longer theoretical.</p>\n\n<p>For riders, the stakes are more immediate than philosophical. A robotaxi that drives too cautiously risks irritating commuters and never breaking even; one that drives too confidently risks a headline nobody wants. Somewhere between Waymo's careful minivan and Tesla's assertive Cybercab is the version of this technology that cities, regulators, and the riding public will eventually decide they can live with — and Texas, this fall, is where that negotiation is actually happening.</p>",
+    "slug": "waymo-and-tesla-face-off-on-texas-streets-4ea759"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMklfSzk2QVQ0VTJTQUYxbDlpYS1Ud2xFeUVsMThIN2dGN1lIbDlMUm10RzFpbFIzbUYwZFdXUTE4UnZYSmpUU1dFQVhON1p2MDMwY2xBT3JSdUlZc1dqQllUc0lfUlEwZ1A4VUZ6eVFMRWlrMkl5WnlncEl5VVBJYmdtWFpyMHpOTVJpalh1V3NUVktuMFRqcWQ5dGJUaU01LW12T3ZJVFN2bU9HbjdPMUsya0hwX1lVbDJXNXI4SmJUV0ozTkhUU2QwUzZ3Q0FXcFUzelZGd3FnSGZiNnE3N0pPRHpIbmNjUkxR?oc=5",
+    "title": "Zoox, Amazon's robotaxi company, seeks approval to operate in SF",
+    "source": "USA Today",
+    "published": "Sat, 26 Dec 2026 16:25:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Zoox, Amazon's autonomous taxi unit, is petitioning San Francisco regulators for permission to operate commercially in the city.",
+    "companies": [
+      "Zoox",
+      "Amazon"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaTJfTmJFVVNHNGVmc2Z3eFhuM0hIcXNBbndPUDdoXzY4TWJQb0VIcS0tY0Y0c0F2Z0ptaEJ4ekJuX0Y1dGwzbDhVbmtMaGlzcmFqaUFpSDdMa0VLSV8yRFBZRTljRXRLT041ekdtM3Z4X0pWZERKYnJqUHI3T1pGaFJYbUpidVBhcWwxcmVuV0l1eGp6bURySmlGZUdncVc2aFlSNTIwNTNuWlJvLXptS1RLMDRHR2hWR3RPenBsSUZZOG82eElhYmNLVE9wQQ?oc=5",
+    "title": "California takes aim at Waymo after hundreds of minors rode alone — now it faces massive fine",
+    "source": "New York Post",
+    "published": "Sat, 26 Dec 2026 01:46:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "California regulators are preparing to fine Waymo for allowing hundreds of minors to ride unaccompanied in its driverless robotaxis, a potential enforcement action that marks the first major regulatory pushback against the company's autonomous service.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulation",
+      "safety"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDJyOVhWX2RnMWdHVUszVXpfU0EwRC05OHJTMnNWTU1fV0pmc2l6aGdQTE5GZFdzem5qaHVlM0lKb1ctZzRSdkY4d2xqa1E0ajNYeU8zZXJLdUhrNG0xOEVwM01oQlpMRFF5S2NPbTFfa2pCWDgtT1NSTGpZSDNGODktSk1GVEs5cVlBR2xEWlpaSnp3b2Nxa2ZTZWNfR29DbHc?oc=5",
+    "title": "Burglars Turn Waymo Robotaxi Into Getaway Car After San Francisco Heist",
+    "source": "Gadget Review",
+    "published": "Sat, 26 Dec 2026 17:13:29 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's driverless taxi was commandeered by burglars as a getaway vehicle after a San Francisco heist, exposing a vulnerability in autonomous vehicles operating in urban crime zones.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "security vulnerability",
+      "crime"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX2RHNjViT284TERuOHBOb2tKMW93VG5BMm9wT0NES1BKMkZVSUNyb3RwcjJmZmdWVjlPT2c4cUFRY3UxWG4xZUJfdlZvYzNjUm9TQnlPOWZHaUE4UEc3ZnVvQXZUS0JNZHhYdC1DVzRZM1RERWxEVTVJbEtyVjFNTVlVTHlfb2dnaGd0cnFsS2wyS0t6dzNfNW1TczhsT05zQ25Fc1NjZ3RpSlZiR0k2bFd0T1U3UFkwNmJiSVRHbk5OZS16LTF6MlZQc3FDY001TllF?oc=5",
+    "title": "Aboard a driverless Waymo Zeekr minivan in Dallas. What it's like",
+    "source": "The Detroit News",
+    "published": "Sat, 26 Dec 2026 05:10:13 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Detroit News reporter takes a ride in Waymo's autonomous minivan operating in Dallas, documenting the experience rather than reporting a concrete development.",
+    "companies": [
+      "Waymo",
+      "Zeekr"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "ride experience"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZS1yTjJ6bElZQ1ZFMmFQVl96ZmZqNDd1aWpkVmZ6WThVdW1PVDc5OGJtOGkzUWFOTmJ6RENiTlNBa0V1MHNGbmJWN0RWd25SM1hPVTFKNTZfZVRwWGJqS0phTGhTbXRvTWtUcHRCQjR6LXpjRnZHRTEyUE1wUng3UDRPeDY0eFlzUkE?oc=5",
+    "title": "Tesla Robotaxi drives on bare wheel after losing tire in Miami",
+    "source": "Interesting Engineering",
+    "published": "Sat, 26 Dec 2026 13:49:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Tesla Robotaxi continued driving on a bare rim after losing a tire on a Miami street, raising questions about the vehicle's safety systems and operational protocols.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "safety",
+      "incident"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkhLSnN2RjltX1B6ZHE4TlhvRVRUYTRscU9Qck9ZZjNWLUQ1MHVRNDBwRlhZWTNwMHdoMnRZWndKRnBzOGd0cnBLRWw4N3l4ZTJCMExpS1NBdEM5MDcyOENUX2ZORXN4Z190MVY5S0xmS2Q5OFZ5WVRXM2ZUaFpaM29EVjA0dUx4RTBaYVBOcElHUGM3a3NJNFhpamRsSnlsYkFnU1VTdnBGVEEw?oc=5",
+    "title": "XPENG Opens YOYO Level 4 Robotaxi Service to the Public in Guangzhou",
+    "source": "Electric Cars Report",
+    "published": "Sat, 26 Dec 2026 08:11:58 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "XPeng launched its YOYO Level 4 robotaxi service to public passengers in Guangzhou, marking a rare commercial deployment of fully autonomous vehicles.",
+    "companies": [
+      "XPeng"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "Level 4 autonomy",
+      "public deployment"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb29mVUQwczB3NGo1M3F2eFlSbWhUMlZ5NnBnaWUxckpKOGZBUDFTZTJRVGpLZkM4cEZWUUNwVHBkNEZpUzJCd0h4ZHMwSDNyVGRyY1I3NTZSVkJWMGxLWTN4WjA3VWRrbWwyTkZVXzRsM1JIbUVSZHlNcXRpRk43SU1mS1RTZGpLZ3JF?oc=5",
+    "title": "US Navy-backed X-BAT fighter drone aims to fly at 49,200 feet without a runway",
+    "source": "Interesting Engineering",
+    "published": "Sat, 26 Dec 2026 14:10:00 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "The U.S. Navy is backing X-BAT, a vertical-takeoff fighter drone designed to reach nearly 50,000 feet without requiring a runway.",
+    "companies": [
+      "X-BAT"
+    ],
+    "people": [],
+    "themes": [
+      "drone",
+      "military",
+      "vertical takeoff"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVlMa2taUWtJQzc4Z0R1OVdxU2U3Q3VWdVZjTHJIYUt5ZWJSckR0ZXBkcU5rNWh0SHE2Mm5HMmhNSW9SQ0c5RWJndjJ5NWRXUV9OdnF3aFU2ajkzSHJ2VE5BRWJYdWxwZWp2U0ljdnAyYmJZdE5XSEl3MmNqRHNqZnN5MG9nb184MGtGQTFrejAtcEJVdmNqNFJqNE81YkMxTFI3NnZuZVM?oc=5",
+    "title": "Norda CEO says future autonomous drone swarms leave him ‘scared to death’",
+    "source": "Superpower Daily",
+    "published": "Fri, 25 Dec 2026 22:29:01 GMT",
+    "topic": "Drones",
+    "category": "opinion",
+    "one_line": "Norda CEO expresses existential anxiety about the trajectory of autonomous drone swarms.",
+    "companies": [
+      "Norda"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous drones",
+      "swarms",
+      "safety concerns"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWFCeHhidWEwTFE2S2pDaHFpTHJnVGZnSVRIczNDLUNVVlI0V1lERmFBT3dFY0FpWWo2bVdadWpGd241dmk1YzZWcVlzdHk5VTVDTGRLOE1KSnJfb1NFaW9xNm9TLVlpNmtBS1NqcVdHQzcybmVfT0Y4RVJWTkQxZWN3TDhHd3ZGa3pRQzhwMA?oc=5",
+    "title": "Neuralink Completes First Surgery of LINK Pivotal Study",
+    "source": "Neuralink",
+    "published": "Wed, 23 Dec 2026 22:07:59 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink has implanted its first brain-computer interface device in a patient as part of its pivotal clinical trial.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "clinical trial"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUVdFUlJtNVZhZ3FnX2JmQkkzalhQTFgzM0Y2NHJUZ054d3dnb0gzX0RRTVN5dFhtbGFqajRSUTVsNXBCekl0eXFaNS1VcmhUVmtmU1lNeEd4YmtPd1BzVVByYmMzSkRZVWwxSUVsY0ZBTDFoZTRFZHQwb2tKX2hpdmg1Rlg5WHpUbWpaMTVtVjNZc1ZTSEc3YkVqdmFtaGdYSjZyZ3lvUHVPVFZGX2didm5RejFWNVd0S1JHb2FTQkQ5dHd3X0Rna2pwY09ucEhwRzVpSElUWUt0cWVVU1AyVENEaW1ORDRtWFpyU183N3dVelhCakpTLUM0TQ?oc=5",
+    "title": "Consumer Tech (Dec 21-24): Elon Musk's Neuralink Ready To Implant Device In Human, Meta Faces Sales Ban O",
+    "source": "Benzinga",
+    "published": "Sat, 26 Dec 2026 13:58:24 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink, Elon Musk's brain-computer interface company, is preparing to implant its device in a human subject.",
+    "companies": [
+      "Neuralink",
+      "Meta"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "human trials"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
+    "week": "2026-W52",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOYlNYclAtbzNzQ0tQVnU2SFYzSWttX3ZZMzg3UVpaeURFSk5fd1kzYjl0S2dCdDA4WS1KaFBxa1EweHJLUXJNcS03eWJwRFVxNXRfYVFoLS1IRjI4RG1RLVVRa1hsU19rd1d4Z0pIY0ZKa2JyWHlqRFdRQThOS3lXNC0tLVQ0cE5HQjBqVEdTT09qblFaQ3M2TnRTN1E1R250eWJHNVFzbHBTdkxrZWg1ZUVMbTFnOGRidVR0YzM2SGhHNUplLUR6M1pOQVVDZ2xLbncyWEp5V2hlRmlMVDFyTDEySHYtVnZWVFVIWVlsOUc0NnBrakJ4cDNRLXMwUjVJd2VmZg?oc=5",
+    "title": "Consumer Tech (Dec 21-24): Elon Musk's Neuralink Ready To Implant Device In Human, Meta Faces Sales Ban On Glasses & More",
+    "source": "TradingView",
+    "published": "Sat, 26 Dec 2026 13:58:24 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink under Elon Musk readies its brain-computer interface for human implantation, clearing a threshold the company has pursued for years.",
+    "companies": [
+      "Neuralink",
+      "Meta"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "human trials"
+    ],
+    "first_seen": "2026-12-26T19:15:17",
     "week": "2026-W52",
     "why": null,
     "duplicate": true,
