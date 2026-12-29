@@ -155437,7 +155437,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [
       {
@@ -155477,7 +155477,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155505,7 +155505,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155566,7 +155566,7 @@
     "first_seen": "2026-12-22T20:39:29",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [
       {
@@ -156196,7 +156196,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -156805,7 +156805,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [
       {
@@ -156926,7 +156926,7 @@
     "first_seen": "2026-12-24T20:26:45",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -157637,7 +157637,7 @@
     "first_seen": "2026-12-24T20:26:45",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -157854,7 +157854,7 @@
     "first_seen": "2026-12-24T20:26:45",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -157964,7 +157964,7 @@
     "first_seen": "2026-12-24T20:26:45",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -158176,7 +158176,7 @@
     "first_seen": "2026-12-25T20:22:56",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -158318,7 +158318,7 @@
     "first_seen": "2026-12-25T20:22:56",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -158764,7 +158764,7 @@
     "first_seen": "2026-12-26T19:15:17",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -159017,7 +159017,7 @@
     "first_seen": "2026-12-26T19:15:17",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -159205,7 +159205,7 @@
     "first_seen": "2026-12-26T19:15:17",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -159727,6 +159727,1211 @@
     "week": "2026-W52",
     "why": null,
     "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm12TE5ld2dYRXA5VWJSRnplWW9kdnpiVzBWUHZNSUxZVnB4S3B0NWptQTJqa2I4S0ZYWG1reGdpblVRNWY1ak1PVmE0YTgzTDVRWWVsYlZBaTNicEttR195X25nZ2NKM1JYUVBkQ05ka3lnMGdIVzROZDFDb3kybG5lSmJ1OVd1UjNMTzdkcC0yeWdNSzE4c1Y5Vlg0TEFtRFJGUm80OUxWLVpPWGd3d3VmLU1qQ3pY?oc=5",
+    "title": "Donut Robotics to show off a humanoid robot users control with their brain waves",
+    "source": "SiliconANGLE",
+    "published": "Mon, 28 Dec 2026 23:38:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Donut Robotics is demonstrating a humanoid robot controlled by brain-wave interfaces, marking an early effort to merge neural input with physical embodiment.",
+    "companies": [
+      "Donut Robotics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "brain-computer interface",
+      "physical AI",
+      "neural control"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3p0akZvNE5FOE1DQkZ5OGZZSGNKcF83aHVaMHZVTTVlVWc2SHZkR245Y2pBNnMzZEhvNHBzcTBJTzFsd2U4ck5OMWN3c0ZRejJHWVlJbjZxS1ZLSzFRMkM0N1NfUFFxOXU5cWhPUlhZUFhQZVRlNVdrTTRmM1FsYVl6MGdJU1UzdXVoYXhQMTBvQzNyWl9ZaVJtR3J4cEV0eDF1X3l6c0FkMTNyRlJKTGQ3bms2X0pqVGfSAboBQVVfeXFMUGJOUW9fcmhQd291TXNSdjd3QktlR1gwQ3k2bVNfZUMxV3RaVFgzT3QzdmFmQ0FEc2FhNTZ4eFRiaGJWY1pueVhnaHRkSkkzRDNEUGZEc0wyYVRYRnRvWVRQdV82MGNjWjFKQS1wOXpGbVVHUjdEWkFtSE1zaHc2ZXltWG1OUWJMTkFqR0o2RVM5U3d3OEwxUDhXNVB2MjRwZVM5ZWM5VnpJUFhiMWtTRllVZmVhM0pXd0ZR?oc=5",
+    "title": "In the humanoid robot arms race, China and the US hustle for a battlefield edge",
+    "source": "South China Morning Post",
+    "published": "Mon, 28 Dec 2026 04:00:07 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "South China Morning Post surveys the geopolitical competition in humanoid robotics between China and the US, framing the technology race as a strategic arms race.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "geopolitics"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUxaNXUxc3o1Rm5iNWNsZXM0bWhVQm5YNnhha05QUURpSk9CblRtMzlaVTVTdFV0bmRaa1RLWHJyNmotTDEtMlhPNjllN19Mclp0ekppMkxuQS15WTM5emhRd2ljckJfeHdQSWdweUp0VlI4aWRiMktvRmtaOU02RklkVHQ4bG5pQ0drOVVDUVBHaGR3TnExRkRCTVJCUkp1a3djS1pzQjVRd25pTlNkR0JYZmhQb1Ntc3lGR3hoejN5Vkk?oc=5",
+    "title": "Older workers or humanoid robots? Korean carmakers squeezed on both sides",
+    "source": "Korea JoongAng Daily",
+    "published": "Mon, 28 Dec 2026 22:03:14 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Korean automakers face labor-market pressure as aging workforces collide with the prospect of humanoid-robot deployment on factory floors.",
+    "companies": [
+      "Hyundai",
+      "Kia"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "manufacturing",
+      "labor",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWVlYzJ5UVlJbGYyTlpFSm4xVmkwZThlRWdIcUpNeVZsTVFwZGNPRlpDSzU5cjZSeVRTeDdzRERyRE1mOGIwSkNDZVJpc0xaZ1hzRXExRFpfU3E1MHhCb3c5TjloUHNvNmZrU2YxdGJpRkJtX1VPVGxnSnlRT1hXSXFUVnlSZ0FxY3NtalFKOWV6cjg?oc=5",
+    "title": "Beijing leads China in humanoid robot shipments in 2026",
+    "source": "International Web Portal of Beijing",
+    "published": "Mon, 28 Dec 2026 12:59:50 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "Beijing shipped more humanoid robots than any other Chinese city in 2026, according to local data.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWVVVMjlOckxXR1VNcksyMml0VHhxaV9IdmNEemEySkpqY0RBQnBmYU12TU52RzBaUl8yczJHd3ppSEplbGpYYUJFM1h5MlNpazNCUXZsTHl0eWFQX1NQY3BBbkdwdWZ6VkJEazhNMTg4Zkw1NWZjRUE0QnJwLVo0VHZ6bURKeVM3OG1zYk9iLVBaenl5WU82LU5R?oc=5",
+    "title": "China accounts for over 90% of global humanoid robot shipments",
+    "source": "TechNode",
+    "published": "Mon, 28 Dec 2026 08:09:21 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "China shipped more than 90 percent of the world's humanoid robots last year, according to market data, establishing overwhelming dominance in physical AI hardware.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "market share"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DUjJjTlBYbVNLb29FbV8xam5SZEtRQnlaYzI3Z09Vem9sakZ5YnBreUE4aVdCaWFWaUVHcWh1WmNXeC00Wl9mNXpvNzBCN2dURXFIM2dGUQ?oc=5",
+    "title": "Physical AI Enters Shipbuilding as an “Answer to Labor Shortages,” but Industrial Robots Lead Humanoids in Productivity Innovation",
+    "source": "economy.ac",
+    "published": "Mon, 28 Dec 2026 19:43:37 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "An analysis of how physical AI and industrial robots are being deployed in shipbuilding to address labor gaps, with traditional robots outpacing humanoids in real-world productivity.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "industrial robots",
+      "humanoids",
+      "shipbuilding",
+      "labor automation"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVZFRjRsUk9oeUEwaFpkcmRqNDJUNmtwazdPNURucnM4X1hfaVZKU0phc2p0WmxvVE5oWVVxbGlCREl4aGVMYXlDX3VCZWFyWkprQjZFbENLdVpJZHAtUlowZlpsRFJvZkFDWEdCQndyVEVTRXl0NTFiM2hHa2VlTFpra1JrQnFkODRZb1RPY1lxZlItejJj?oc=5",
+    "title": "BMW’s Figure 03 Humanoid Robot Test Ended by October: Report",
+    "source": "Electric Vehicles",
+    "published": "Sun, 27 Dec 2026 19:59:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "BMW ended its test of Figure's humanoid robot in its factories by October, cutting short an experiment in automating manufacturing with physical AI.",
+    "companies": [
+      "BMW",
+      "Figure"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing automation",
+      "robotics deployment"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PWFNYLVJ6X0djUDJ2OFQxQjUzd0ZDcTNpYkRoOFNIZnpVazU0aFZFZU5QdTVvTGVKTU9PSDZWMUxjcE5VQlQyY2hXVWlfUjJFM2xr?oc=5",
+    "title": "Robotics Giant CEO Slams Deploying Humanoid Robots in Factories to Replace Human Labor",
+    "source": "36Kr",
+    "published": "Mon, 28 Dec 2026 05:01:58 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "A robotics CEO publicly opposes using humanoid robots to displace factory workers, staking out a position on labor automation.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "factory automation",
+      "labor displacement"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV25hMV83OFNyYTJVaDV5d2NqVUxDTWVRbHFKcXh3bUFEaWRwbnZaM2JxUXBVaE05ODRnTzR4Y25iZFRsZ1VGQzZqZUVPaTZGeUxvVnU1LWRqWURDakdaM01RbHdzckVUaXpON1dPRWw4WUVvbFNCem9Ld3FPT2hxSVBTSE5LWHQ5?oc=5",
+    "title": "Kawasaki Heavy Industries CEO Questions Humanoid Robot Practicality at Manufacturing Sites",
+    "source": "조선일보",
+    "published": "Mon, 28 Dec 2026 06:47:22 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Kawasaki Heavy Industries' CEO expressed skepticism about deploying humanoid robots on factory floors, citing practical limitations in real manufacturing environments.",
+    "companies": [
+      "Kawasaki Heavy Industries"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "manufacturing",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3ZFN0cEZsaTdLV3NmVDQwWEt5anVFVXlGSU82NERvdVM4TzBBVEdBcEl0aHJKbTNXMWNYQVFzWlhLTVRDOTYxdFNMTWpBMmEwRE9lcEY3cVpIRTlYMnNjZHByQzdPV3FudkxRRElfUGk0NWVxeldOT1psS2dtZmxOSndOaS1QMWt6UVJUeHBPX00?oc=5",
+    "title": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
+    "source": "WSJ",
+    "published": "Mon, 28 Dec 2026 03:00:00 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "The Wall Street Journal argues that China's manufacturing and tech infrastructure give it an advantage in developing military robots faster than the United States.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "military robots",
+      "geopolitics",
+      "autonomous systems"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT25RU0N5cldYbHgzckdEN3E1d0E1aEw2ZkJZV2kxYTlLTXV1QVBpeV9sLXpaSXdHRTlIVTRicVNaUlg5MlFTQkpPMVA3WlFpckVMUnl6clJnYjZUTGtuQUJhVFN4TDA1N1ZraWpDdzFRR1VoSWMxZFZlal9zUllzUmFnQWdaMlh5Rmtvak5LVFlYalpyellKT0tMbm45akNwY25PcWlnMDNPOWt2SzdsanFBSQ?oc=5",
+    "title": "Hands, legs and a twist: Korea’s humanoids gear up for CES 2027",
+    "source": "Korea JoongAng Daily",
+    "published": "Mon, 28 Dec 2026 20:02:47 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "Korean humanoid makers are previewing their robots ahead of CES 2027, though the article offers no specific models, capabilities, or companies to distinguish hype from hardware.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HUkJEcEphcHBHdF9jOExiakotZDlpLS12b1Q5NDRqcFowcng5WDlOSTVyQll6ZnhCdVhEWGw1R01mWV9jXzk3T21Sc3hoTEJFZmNRcE0wTGxYZnZPcV9tRFdvS3ljRk05TzBlNGFiazVkYUZVcjBFMFN4cDZwd2fSAYQBQVVfeXFMTU1FTzU5YlZRUGd1aXZVSEVDTmdVS0I1VDdjcm9sOGpmQWFqQ2JjaHl4MDVBOVBBVC1BUjdpcHEyb3NWc3NYVDd0TktYRVREak0wYkctUHRhbUNLTXFFdkdlNllMS1dNazVxUkw5V25NZjB3WW9vZS1lSXFwN2V1dmhVVUJD?oc=5",
+    "title": "Mass Bankruptcies of Humanoid Robot Makers Forecast in China Amid the Industry Boom",
+    "source": "Mezha",
+    "published": "Mon, 28 Dec 2026 11:35:00 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "An industry analyst warns that China's humanoid robot boom will inevitably produce a wave of company failures as the sector matures.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "China"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUVQ1TVdpV0NHaGZLRTdpcHFCTkFvWjB6bU5CVVR1QmswV0pwcmpIbVhlSTZtUi1jRUVDMmgtVmdJMHpjWWVWRUxHRjBhUHA3SVBRS3o3YXRKazFpQ0QtVzZsdTd4cVUwbVNiWE82WklTelRHam1IQjZPS1FJdjg4YkdFRlN1akp6VW1XeVFOd1Q0RmpIamlEQ0x6WFhFTGxlWmFySmlVbzNhdDVCWnRNZEZLMDlpVjkwUFNmX21OWHJJbVlOaUdjRFVhWXU?oc=5",
+    "title": "LG Innotek Announces CES 2027 Robot Hand but Publishes No Grip Force Figure or Price",
+    "source": "Tech Times",
+    "published": "Mon, 28 Dec 2026 14:56:48 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "LG Innotek unveiled a robot hand prototype at CES 2027 without disclosing grip force specifications or cost, leaving key technical and commercial details conspicuously absent.",
+    "companies": [
+      "LG Innotek"
+    ],
+    "people": [],
+    "themes": [
+      "robot hand",
+      "physical AI",
+      "hardware"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGdjS0ROcjBTTENfb2E2RExINXF4bENhNmdFZjFwckZuSFI0Z1RGYi1EXzZ2S0xyVHQxZUN5clpuMEN4R3NDTzNyWUYzRnJZRWxPT21aWnRveDZMcWdsT3E4dkZhRy1sQzRNYzJpbWpnbzA5cDB5SHlFdkt5dUJoTTZzSldiekcyWVpXd2N3dFllVlcwVlFhQUhRS1MxVjZKb1I4UWhvTkE0Nl9hWDhwRmRHdXExQkM3ZUZrN2IzY0NCTkxXTmpyT1BWSkpTcjg?oc=5",
+    "title": "Emotiv and Donut Robotics to Debut Brain-Controlled Humanoid Robot at CES 2027",
+    "source": "PR Newswire",
+    "published": "Mon, 28 Dec 2026 21:45:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Emotiv and Donut Robotics plan to unveil a brain-controlled humanoid robot at CES 2027, marrying neural interfaces with physical embodiment.",
+    "companies": [
+      "Emotiv",
+      "Donut Robotics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "brain-computer interface",
+      "neural control",
+      "physical AI"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQzB1d1d0UV84b1BSTHFtc01EY2tpVWpqX2doSG0tc0R0eFhrMW5kalV0Y19Vdk9SOGFxOXVFUFJRMG13dTlyY3d6MTYwRC1fR2tadXpudTQxdjFtdTdsNGJVMTdvVTVJRDN6Z3JVT2p2UGZSMjBKQmtYOGxZOU5JMzFpZFk0Z1J2?oc=5",
+    "title": "Emotiv Plans Brain-Controlled Humanoid Demonstration at CES",
+    "source": "Unite.AI",
+    "published": "Mon, 28 Dec 2026 22:12:05 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Emotiv will demonstrate a brain-controlled humanoid robot at CES, bridging neural interfaces and physical embodiment.",
+    "companies": [
+      "Emotiv"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "brain-computer interface",
+      "neural control",
+      "physical AI",
+      "CES demonstration"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnM0U2c2SjZaWjdqTFdnUjAyTGZIdl9lRmw5TXQ2Z29KN0FGNV8wdnhmMEZONWtKWXJWalVfSDg0UlRtaVAyM0czOGNiZGNXQlozU2RoOGhhNVBIc1g1X3NDdm1zckZCRklvZEVJSTFqTlBEOG9ZWmNyNGFoTEJ6a0tvU0pmT19ydTRUbl9wUS1jWEVQNlhWQzhUN041aExfY1Q2aVBkSHNPS2VDazBCM2l3czFQemtpaGx3MTJEeTR0WlNhS3dZR1JScV8tQdIB1gFBVV95cUxOcXF3ZmpWTGVBbm8zLWtlNk5adms4YTN0UEpEbnU0emlkckIxZmN4VFUwdjROeGFTdDdabXdqZFRNbk1TX3dIYXhRVjFKUXRVU05Yc0R1V2hvSWo3RmhCMEJzREFXYkFTOC0yNHNSSnJYWUVPR0gzZVlmZ3FRb3IyaTRlSFBiTi12ZlJFVE40T3JIUlpPNzd4MWFrWncwMWxqWVI4M3pQeV9aTmlBeHU1TDVWQnNMQkNucGZaSkhtWTBXdGVNeDR5a3lCSDVnUTVjREc5RTdB?oc=5",
+    "title": "Waymo one step closer to operating driverless vehicles in Pa.",
+    "source": "NBC10 Philadelphia",
+    "published": "Mon, 28 Dec 2026 23:20:51 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo clears a regulatory hurdle toward operating driverless robotaxis in Pennsylvania.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "robotaxi",
+      "regulation"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaTQ3ejE4Vm94OTRpWjQzdGlERm5hRmM3UXdKUXBja1k2b3pJQUdDTEFDTmZpSzJMdTBMYUZObGpBLWphc0ZvNzl3WDFEXzVTcWxaaVZWVXVDNlVzRXdnSDVVUnRNc1NjTklFRlRHVV9BeTRwNWdGeFNQQ19pZzI2akJwUkNJTXlQSnFXMGFnUkxTMUNUUDNuazhoaUlPWVNy?oc=5",
+    "title": "Waymo wins PennDot clearance to operate fully autonomous vehicles in Philadelphia",
+    "source": "Inquirer.com",
+    "published": "Mon, 28 Dec 2026 21:54:54 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo secured Pennsylvania Department of Transportation approval to run fully driverless vehicles in Philadelphia, marking the company's first East Coast urban deployment.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "urban deployment"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUV6VmhLN09EX2FSYlRVZ2w3UlVWV294R1kwbjhDSDR0YzdzN2ZTZnhXN084WTJuUW9ERkFMYkpvbThCdEhMWmxNMWsyYUludm1STHQ0Y3FKdnliRzZNRWllWU1aOVk2R09QM0NHQ0tKbU5EeXlyUVlNc1FmVG9wZWZSSG9YbE9NRmZmckhFTlI5ajNQOWpsUFdZMWxIekllUE1kMmQycUpUVDTSAbABQVVfeXFMTmZGSmNBQXpsODVMY0FmZWZsLWltdTM3NmJtZ2NBWF9EZkpUNVFJaHNHaFdaeUs4VTN6VFM4ZnRMNDNPUjBob3BvdTljRWptRVVPRTlkbnpDWUFnWlpiQWRqVzNUaHRxaXJ5TEp1M2Z1MnctQXkwaWtlMkwwaHZLS1dyQ2VORkY0dXQ1elBWYTNiVThBUnhKaFpaazFsNm1FcFZCNG40YnY2Vk5yb1h5Slo?oc=5",
+    "title": "Driverless cars receive initial approval in these Pennsylvania counties",
+    "source": "ABC27",
+    "published": "Mon, 28 Dec 2026 21:32:14 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Pennsylvania grants initial approval for driverless car operations in select counties, clearing a regulatory hurdle for autonomous vehicle deployment.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaFJKdzUwVkdXZ3ppWVZaVlBIcnZxeGlZRWV6SFJkZEplaFBub201cFpNeGx2cnN3SFJKam8taFVfZkVZZjkxNF94VUR4eTYwU2tTR09qcEJLZUw3SnNsRER3Q3YzdjVkTWxUVDJjUm4wa1ZGR0FxcTAzajZZM1Fxbk1FcTRIUVEyd3RCYkQwS1Jjblp2QW9uNmN0NmxlNEZxbUxzQnQwZEFmc3NQRzFpZ3FmWXI5bEFUYVMxY9IB0AFBVV95cUxOTVh6R0huZTBtbkVGQlBoR0pGT0ZHb09yNng4UEdhMHo1MThIZE9FbWVlVDR6RW9yemZCUEE2Wm8zT3lJSDVOQ1d0S2ZZMnQ2OUtnN05pSno0eE5acEU3aUxsVEkyWmZEd18zSk5PRkJjVFM5NGpjOUxCY3BOOUxpWEhYemJYNzd3ZEpyU2NqWXcyVWZveE5WdjlmeC1McWJnMEQ4UDQtTjV2dGpuQmtWOWg3Wjd5dzUtYkUzMWhVQWU4RU1oYWFjRWtJQ2kyY04y?oc=5",
+    "title": "PennDOT gives green light to fully self-driving cars in select municipalities",
+    "source": "PennLive.com",
+    "published": "Mon, 28 Dec 2026 23:06:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Pennsylvania's Department of Transportation has approved testing of fully autonomous vehicles in select municipalities, clearing a regulatory hurdle for driverless deployment.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval",
+      "testing"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRzFyNVo5YVV2VWR1RndjWWVLZUZLSGNiVnJNQWU3MEJTTm5hNll0cXBncjRmakxvaDRVOGozMTFEOVI5OUVmNUNmUEJ6WmN5U2oyV0tPNGlLTXNpQ2Ita25hMjB1VEdLaEtLdExPV040SldSVXVGY2xjNUl1RndKVzVsWUVrdXhqWllNaUZMb294MzE4eW1Z?oc=5",
+    "title": "PennDOT says Waymo meets legal requirements to operate driverless cars in Pa.",
+    "source": "Audacy",
+    "published": "Mon, 28 Dec 2026 22:35:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo clears Pennsylvania's regulatory hurdle and wins approval to operate driverless vehicles in the state.",
+    "companies": [
+      "Waymo",
+      "PennDOT"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "regulation",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2MtWWF6SkRiM19wVE1fN0h4TXBCQWhLcVBYQ2VILTBFX25BbzhaaTdTd2h2ZkE4TGdmeEM1TEVjQ3ZLcE4tV0JNMnE1UEZ1WHlsSTBJUU4zN0pBM1l3NW13dEVScTBmN1BFUGJzNDNDTlFXLWxHRERUSkhEMGNlM2xQaGhjUzNrb3cyR0VPOG5UQXYwQ1VValB6NA?oc=5",
+    "title": "Waymo approved for driverless vehicle operations in 4 Pennsylvania counties",
+    "source": "FOX 29 Philadelphia",
+    "published": "Mon, 28 Dec 2026 22:54:45 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo wins regulatory approval to operate driverless vehicles across four Pennsylvania counties, expanding its footprint beyond California and Arizona.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOblhSM3YxaHF3NUZ3R1VhQ096RGc4TUhhblhNTlA1cVlCTE52R3RtMEI5Z2ZCQll5Z2cxcFRMR1RvbzlXcExCU3R3VnlPam1NT0d4UmRVTklwbng2UFE4WmcwcE1pcm5RY2E0OGJRV2RYdkR2QTljZkdBUDZrVnNGUUd5RDlCeW51V1ZFb2RHZVdSMzZ6U3EtcGlJSFJEeDBRNWJsMGFRaXpiaVpiTlVCdlUxMElITE0wb3NaUV94bHY3elBabVFvbkU4ZDhOb3gwQ3p4enVPcjdjbjdvQ3h5eHBiQWp6aXhoMnhtWFN0UXdBdUtWelY5UVFZbEY?oc=5",
+    "title": "Pennsylvania approves first driverless vehicle operations for Waymo",
+    "source": "FOX43",
+    "published": "Mon, 28 Dec 2026 21:38:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Pennsylvania became the first state east of the Mississippi to approve Waymo's driverless taxi operations, clearing a significant regulatory hurdle for the company's geographic expansion.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval",
+      "taxi services"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTFVVeGxWakhRSGR6Mk90TFdDa2ZtNE1iSEFQRDJiY013WmdXSkdfZmotLUpqMG9zc3Vjdy1SQTc3TlgzWmcxS3YtQXFRN2dmM0ttejdkX0RxVndDeUI2YjFILU9sbzdRSm1HZlpSNWs2TUh6S2RxZmpMdktqdWVGdmJ1RHB3akhxek1GYUpQTjB1RGF4Z3dkQ1B4Mk9URThHZThxZ2NyZWNuQlAwM1pSRg?oc=5",
+    "title": "I was a self-driving skeptic. Then I took a Cybercab | Opinion",
+    "source": "USA Today",
+    "published": "Mon, 28 Dec 2026 15:52:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A USA Today columnist recounts riding in Tesla's Cybercab and reconsidering his skepticism about autonomous vehicles.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVGhnSEJJZnJjV25aZW83NXVIdlNnQm5uTGxPb1J6QWRvQ2RTUGxadk9EdkxEOEJCNEtmMXR4QVdYN1ZjUDV1S08wZHhmQnY5SEEycUljel8yR1BlcWZaYUh5S1pLR0p1QWV3d2IwdmlvLXBaS1NrNVlTWl9yTVdLb3c3QUN1dzBieTRQSU9HUmJldmNzRHBxLVFEaVFSYjhzYW56NXN5aVBfdmJYbGpTUWhMdC1FV3ZiUXY3T3o2Z1dRWG0wVXpwQVp0QTLSAeABQVVfeXFMTlpsaG5aNnZkUjd6Wm43RjBHaXBLaGVRUzQzLW5NMzYwd1lTaVZQNHUtTDNYRW1JQXViUHBKd29MOWdUSUhQcGZuenpsZFNRMEtHMDJYV0ZMaUZLRXZ2QW15VGJrODFMWFE1LUtlTG9wN3d1TEZ5MjAzU2prZnVNZWZHbkpKeXhDNW9FRHJYZVJWNGxVQWhSdkJXcHQyMndLQk1veFdCUU5TRGxHZzVDR1dKcHktclBKRHhjaGUyTEZOcVR5Q0NoWGxRSFdidlhlM19rOTdTV0RVVHVQLXgzaVE?oc=5",
+    "title": "Waymo can operate driverless vehicles in Pittsburgh area, PennDOT determines",
+    "source": "WPXI",
+    "published": "Mon, 28 Dec 2026 21:45:51 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo wins Pennsylvania's regulatory blessing to operate fully autonomous vehicles in the Pittsburgh region.",
+    "companies": [
+      "Waymo",
+      "PennDOT"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWndnOUM0b1lJaGc0U3VqOWR2c3NleFlsNVBJM3pGdVJHLUZya0hIdklaUzVNNS1YNFo5Q1U0bmllX3RCajRQSW5qdUF4VFYxWEp5NDQ5Sk82WEFHSXZJMzhNY2d1SUpzVjhJdWZhRTlqbmhxSGxLVTFhTTJteDNCVmU3MFVSQUVuVTNMbFNJenpMREx3amfSAZsBQVVfeXFMTkhhRmowT3dyTDNRdE96Q1JsSUw4QWJzN1pjdE1CZGpIcDM3c1A0d0pqM1J1LWM3b2xLTFFlSG1XVkRDNVNYUGhfaUdlWmNHejl6LWR6Z1FKZjBrUlNwMFNtd3B5QjFFMXItdHRZUXY5V2NHbGtGN1BwSHdTekZEU2FFR3J4Q0tXbzZMbnJZT1pNVnk5Q2FsOV9Ecnc?oc=5",
+    "title": "Self-driving car with disappearing steering wheel enters production",
+    "source": "Fox News",
+    "published": "Mon, 28 Dec 2026 16:12:49 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "A self-driving car with a retractable steering wheel has begun production, though the company behind it remains unspecified in the available reporting.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicle",
+      "steering wheel automation"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPa0hGMWlEMFJreGR5WHBUeGZxeUdyYzl0U0p4cnRfQ2pfQWdyU3o5X3doWG16dXczSzZSV0lCVUFsQl93QWJzM01rTHltTjdDd1JpQ3JIaG5tSHd5SzhPaDgwNVo5amZHc1Z4RmNXN3lqTDJiU2FuMG80cHczTGxsUGhnOWlGY0dkUFB1X0YxZl9FZ2oyb2xZV0FEYzUyUlU0R0hrNFNHQVdDUVJwV0lHa1RWUnVaVVhsdzlLZEEzT0QwNFFnS1lfRFdOaWtGX1Jla3Rsdk0teGZqTWpMODBUMjhhaDNzVnVsY3V2S0l3SW1HTnF2TkRvNEQtd1ZRcDl5SGhwSkxCekNRcjFR?oc=5",
+    "title": "Driverless vehicles could be coming to Pennsylvania after PennDOT approves certification",
+    "source": "local21news.com",
+    "published": "Mon, 28 Dec 2026 23:24:37 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Pennsylvania's Department of Transportation approved a certification pathway for driverless vehicles, clearing regulatory hurdles for autonomous deployment in the state.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FQ25hcGFnajA3VG1sUktxci1UTWo5dmwwUUZ1ZDZ0SWNJSVE5dVdxc1ZaTThPekFXc0hjTGpCT0U0MDFhV3JQaHp0S3NLUU9BaHZoSm9FUQ?oc=5",
+    "title": "Waymo gets PennDOT approval for fully driverless operations in Philadelphia",
+    "source": "Cryptonews.net",
+    "published": "Mon, 28 Dec 2026 23:13:49 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo secured Pennsylvania Department of Transportation approval to operate fully driverless vehicles in Philadelphia, expanding its commercial autonomous taxi service into a major East Coast city.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval",
+      "urban deployment"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOanJicnhncFFwTUtYV05kRzAxcFVJZ21SSlJlVkV4NjVyWWpmXzg4bzBNb09tWUY0aVlyaGxSaFNxRXRRSGJfejF0djlPWDdzWUEzQXB3bm9IVVFoRE5CeHdNV0ZaNFhTcEVmUGFnXzUyNzgzR0phS0RETnZvMDRxd09XTlVxWlVsYlB6Tjc3M1ZOMUJsYkU1ZzlvQ3JfMVJDQzBpb1MxbHNwZVVIelk2X0xBbjlKSVNrSnZqRTcxU2RYMXN4Rndfc2gzcFN0WGoteG0xLUVYYTRVemNfODZUdWxheVRZVEhOX1MzcDZTUVkwUG56aDRycmdabkgwZDBPR0I4VlFhVkl5cTMxTlMzaTJ2YlhxUWVBcTFrREh0V0EzNTUxN3dSZjJHbVJpRzFiMnFlUGxORUNSbjJvN3FTTUt4d21HN1YydzVtV3dkWDN4RGc4ZWNqYl9VYWNIX3FvSHp0QThQdkxtdlhhWjVfODFKQ1ZzR3ZSX2lRMHdLd3F6S0pOenJuOWZJeThSZGdCWlh2dDlYQmVZYXZJNkZ4LWhYaFJTdEpBRzVn0gGwA0FVX3lxTE5aOG1tcGl5VmtnVHJVdVRGMTVSaFZxcTBKWmlxTGVxNTZKU1E3ZVI0bUlXRGxieFBjUWY3NTBkOVJENG9vY1h1TmNrczNfaDhYTnlfd2FCb0NGYWw1aUg0RG9keWRBOXpHeDJYLTdXQ0lwSUc2bnFJaWFsWG1CR2kyQmVCNWpTZjYtdk4xLUxZSERmQlY5MmoxOE5HdE40UTJkdGtydUoyNjlMU0w0OW1mR0FBUXlXRnVNVjdDS1RWVmxPeTBGSkNZZ2kyQ25IbndQbm9rOGN5S05uMU9zQjdQblBaNWdjdU1XMmN0MVZHdGVrYXBuVGlkcW1HMXNJQ1NpS243VWhIYkNES01hM0JCZXpFQ1A2a0ZnbS00cGxWR3VfekhTd1RHZ1dYMDJlR3pIVnhaUDI3RHViZllDUzROYVpIZ3pnQ2lEU19GYmltRk9hWUE3ZHp3XzdrNFFYYXdGUUpKc0gtRDZaWlFNclNiYXRFMFVFNkw2WXVrVUE0XzYwVlhTRElnMXJvTmIzNFFSR3dvQkpseWc0M3lXQnZqSUlFT2M5Zm1vSWYtTG10dg?oc=5",
+    "title": "A Florida homeowner stepped outside her house overnight to discover nearly 30 self-driving Waymo vehicles",
+    "source": "The Times of India",
+    "published": "Mon, 28 Dec 2026 10:33:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo's autonomous fleet staged an unexpected overnight parking lot in a Florida residential neighborhood, raising questions about where the company is testing and how locals found out.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "testing"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNal9YX1U5VGpabld0NTZKVGVBMDV4aEJEaXg5ejVPMGlscUtsQkhNMmMtQUZGUkQ4d1ZpeDlVSTlXcHEtbmljTjEtU09mXzdsbDEzOUJvZWI1aWNFbkZlVFpfdHVDbnAzUkw0cXp1N0t3cGF0R1Z2UWM1U2pXTWZVY3ZtLWNfQWVlOTI2QVUwb01FaW5nMC05TnZnQmpfZ1FJVVRlVmZqQjRNSkhyMHc4bkR4WVZCZmF1aElPNFlCYi12LWVEcnc?oc=5",
+    "title": "Losing $4,200 a Truck vs. a $1.55T Robotaxi Cult: Pick Rivian’s Turnaround or Tesla’s Hype",
+    "source": "24/7 Wall St.",
+    "published": "Mon, 28 Dec 2026 15:46:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "24/7 Wall St. compares Rivian's truck losses against Tesla's robotaxi valuation in a critique of competing autonomous-vehicle strategies.",
+    "companies": [
+      "Rivian",
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVy1ZdDJtZmowcktBMlFBUFZJR2JBTTNIQ2o2RE5sNXZMLVNrYXhVbU4yOUw5Z2d4Y2s3azk0SmNsVTViOWVvYllhR2EtNktRS1hvQlFrSVkyUFNxMVprcDFZMFkyc1BTY1Nmb3RKWGNkNExkMmg0Z0hodzJYOHgya3dSMXhDcEdfVzZycFRSNy1PdDZIbEZFUQ?oc=5",
+    "title": "Tesla Bulls and Skeptics Spar Over Robotaxi Payoff",
+    "source": "Yahoo Finance",
+    "published": "Mon, 28 Dec 2026 19:30:05 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "As Tesla opens a 96-stall charging hub seen by some investors as proof of an imminent fleet expansion, the argument over what that buildout is actually worth keeps getting louder. 24/7 Wall St. weighs Rivian's modest truck losses against Tesla's $1.55 trillion robotaxi-fueled valuation, while analyst Gary Black publicly rebuts a bull's claim that car sales will soon be a 'rounding error' next to robotaxis and Optimus. The through-line: Musk's self-driving story is outrunning the hardware, and not everyone is buying the math.",
+    "companies": [
+      "Tesla",
+      "Rivian"
+    ],
+    "people": [
+      "Gary Black",
+      "Elon Musk"
+    ],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "charging infrastructure",
+      "fleet expansion",
+      "robotaxis",
+      "humanoid robots",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVy1ZdDJtZmowcktBMlFBUFZJR2JBTTNIQ2o2RE5sNXZMLVNrYXhVbU4yOUw5Z2d4Y2s3azk0SmNsVTViOWVvYllhR2EtNktRS1hvQlFrSVkyUFNxMVprcDFZMFkyc1BTY1Nmb3RKWGNkNExkMmg0Z0hodzJYOHgya3dSMXhDcEdfVzZycFRSNy1PdDZIbEZFUQ?oc=5",
+        "title": "Tesla Bulls and Skeptics Spar Over Robotaxi Payoff",
+        "source": "Yahoo Finance"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1BfU2ZVTVYta0dCVUozY3JTdmwtZHgtOVhTcXhSVllPbVJ4Nkp0MWJvYTB1a24xZk40YXdMeVdHYnQwazAxZWZEVHhRcG1IWlhhbGJWWVBXOHBYbEtWSExHRjJ0VkdudDdyb3FLX3FldFlIMF9LSlNudGI0U0NTRjBtcFhDdnZaT1dWcTlHWjh0TEJhRlhuRg?oc=5",
+        "title": "‘You’re So Wrong’: Gary Black Pushes Back on Tesla Bull’s Claim That Car Sales Will Become a ‘Rounding Error’ as Elon Musk Bets Big on Optimus, Robotaxis",
+        "source": "Yahoo Finance"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNal9YX1U5VGpabld0NTZKVGVBMDV4aEJEaXg5ejVPMGlscUtsQkhNMmMtQUZGUkQ4d1ZpeDlVSTlXcHEtbmljTjEtU09mXzdsbDEzOUJvZWI1aWNFbkZlVFpfdHVDbnAzUkw0cXp1N0t3cGF0R1Z2UWM1U2pXTWZVY3ZtLWNfQWVlOTI2QVUwb01FaW5nMC05TnZnQmpfZ1FJVVRlVmZqQjRNSkhyMHc4bkR4WVZCZmF1aElPNFlCYi12LWVEcnc?oc=5",
+        "title": "Losing $4,200 a Truck vs. a $1.55T Robotaxi Cult: Pick Rivian’s Turnaround or Tesla’s Hype",
+        "source": "24/7 Wall St."
+      }
+    ],
+    "body": "<p>Tesla this week opened a 96-stall charging hub built to service not commuters but a fleet — rows of stalls arranged with the kind of industrial repetition that suggests someone is planning for scale, not for a handful of pilot cars circling Austin. For investors already inclined to believe in the robotaxi story, the hub read like a tell. One bull on social media called it proof that \"the tsunami is building.\" Tesla has not detailed a rollout timeline to match the enthusiasm, but the structure itself has become a kind of Rorschach test for how much of Elon Musk's autonomy narrative people are willing to take on faith.</p>\n\n<p>That faith is increasingly contested in public. Gary Black, the longtime Tesla bull turned frequent in-house critic, used blunt language this week to push back on another bull's claim that Tesla's car business will soon become a \"rounding error\" next to robotaxis and Optimus, the humanoid robot Musk has promised will eventually dwarf the automotive division in value. \"You're so wrong,\" Black told him, a terse rebuttal that stands in for a larger rift among Tesla's own faithful: those who think the stock's valuation is justified by software and robots not yet generating revenue, and those who think someone needs to look at the actual numbers coming out of the factories.</p>\n\n<p>Those numbers, set beside Tesla's, are almost comically modest. Rivian, the other electric-vehicle maker most often invoked in these comparisons, is reportedly losing about $4,200 on every truck it builds — a real, measurable, embarrassing figure, the kind that shows up in quarterly filings and explains itself. Tesla, meanwhile, carries a $1.55 trillion valuation that 24/7 Wall St. frames bluntly as resting on a \"robotaxi cult,\" a valuation built less on current deliveries than on a story about what the company might become. It is an odd juxtaposition: a company losing thousands per vehicle on hardware anyone can see, versus a company valued in the trillions on software and fleets that largely do not yet exist at commercial scale.</p>\n\n<p>The stakes extend beyond Tesla's cap table. If the bulls are right, the charging hub is an early, unglamorous piece of infrastructure in a genuine reordering of urban transportation — the kind of unsexy capital expenditure that precedes real disruption, the way substations precede subway lines. If the skeptics are right, it's an expensive prop in a story that keeps outrunning its hardware, and the market is once again pricing imagination ahead of delivery. For an industry that has spent a decade promising autonomy \"next year,\" the argument over 96 charging stalls is really an argument about how much longer investors will keep paying for the promise rather than the product — and about what happens to everyone else, from Rivian's line workers to Tesla's own engineers, when that patience runs out.</p>",
+    "slug": "tesla-bulls-and-skeptics-spar-over-robotaxi-payoff-283bf7"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZV9kV0htSThEOC1JcjluODc0TlRDUmVHODROV1EyWW1fWml4eXRDRzJHSW10MlVCb0tiLUxfTTBvZXk4SHAwSmZ2Y3lJT3VEY21vQ3QwUEZzaHdhMmpOZm85OTNrbkdPVGlycDNUbFljQTZoRFBhWkp3emp3N3FmNFo1b1VNVmtKeVdYR25EaWFxbk1iaGprbURCRmxIb0R3U3Z5VEs3clJOUHUyV0RSdkVR?oc=5",
+    "title": "Will the driverless revolution leave wheelchair users behind?",
+    "source": "The National",
+    "published": "Mon, 28 Dec 2026 03:14:52 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "A think piece examines whether autonomous vehicles will accommodate wheelchair users or perpetuate transportation inequities.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "accessibility",
+      "disability"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM1owa1VSYU9XYm5jQ2ZDcURWazhrMENNbFlId3gwcTdPMXRoUUZob2R4WGFDajZIb1NvbGtXcHZnYkhMMlVhVzdfZ21GTExkREpNX0RLM3ItTXRiZjZOT1BBODE2RGcybHlPSG9Fc0ZPSWFwYm5yMkJUZnREMmdYTE80R2h5dWV0bS1fTHNvQ2g3Vm9Bc01ZZkJDUzBQSVBOUkNDSjlmazNySW5YR2pyUmFkRGM1ZzdG?oc=5",
+    "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+    "source": "WIRED",
+    "published": "Mon, 28 Dec 2026 10:30:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Japan's Shinjuku Station deployed autonomous trash cans that navigate crowds and collect refuse without human intervention, marking a rare real-world test of mobile robotics in one of the world's most trafficked public spaces.",
+    "companies": [
+      "Shinjuku Station"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous robots",
+      "public deployment",
+      "logistics automation",
+      "driverless mobility"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1BfU2ZVTVYta0dCVUozY3JTdmwtZHgtOVhTcXhSVllPbVJ4Nkp0MWJvYTB1a24xZk40YXdMeVdHYnQwazAxZWZEVHhRcG1IWlhhbGJWWVBXOHBYbEtWSExHRjJ0VkdudDdyb3FLX3FldFlIMF9LSlNudGI0U0NTRjBtcFhDdnZaT1dWcTlHWjh0TEJhRlhuRg?oc=5",
+    "title": "‘You’re So Wrong’: Gary Black Pushes Back on Tesla Bull’s Claim That Car Sales Will Become a ‘Rounding Error’ as Elon Musk Bets Big on Optimus, Robotaxis",
+    "source": "Yahoo Finance",
+    "published": "Mon, 28 Dec 2026 04:30:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Gary Black argues against a Tesla bull's thesis that car sales will become insignificant as Elon Musk pursues robotaxis and humanoid robots.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [
+      "Gary Black",
+      "Elon Musk"
+    ],
+    "themes": [
+      "robotaxis",
+      "humanoid robots",
+      "driverless",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOW1Ra2MyR3BSYTcxLUNDWjNBQlhkWk5LWGkyQTNrNUNRUW5MRDMwS1ZOZGNCdmZEcEtnMy15MERCNHUycFAtQ2NMSmVxZVhkcnJGVGxQaUdOcm1XSTRLM3dLNF9xRk5tYnMyZ0lZMWxidWNVYTN4RHhFbXdoalo1LXhPS2E?oc=5",
+    "title": "Tesla still doesn’t know how much compute self-driving needs",
+    "source": "Electrek",
+    "published": "Mon, 28 Dec 2026 16:51:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Tesla remains uncertain about the computational requirements for full self-driving capability, underscoring engineering challenges in autonomous vehicle development.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "compute infrastructure"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSd0J4T3lGS3pVQkFWcUdEeUFTNm1DVzNjalJ2X0MwRUc5MFNia1FFTDdfQmhKY0pHNHdUZjFpMFFhLWRxZVZFc0taOVNuOVRSOF9pX1N3ZnR6di1ZWGJZRXB0SQ?oc=5",
+    "title": "IDF launches autonomous warfare directorate, eyes one million attack drones",
+    "source": "The Jerusalem Post",
+    "published": "Mon, 28 Dec 2026 16:29:19 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "The Israeli Defence Force announced a new autonomous warfare directorate and stated an ambition to deploy one million attack drones.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous drones",
+      "military drones",
+      "drone warfare",
+      "swarm drones"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTWVjVmVXS0dkTXpNOThQSERjRG9NMHdKSjB1OFg1ckdtVi13dTlOMmJFMGFIQVFuN0hCNllaNVgyRUZwVzZpMF9iRm9CNXhOSTBQNUVCMTNSQUNHcVJITkpHTURvTjNWRjF3dTZEUnkxOW0tYWNHY2xYUjJWeDJSQkVuTkdFVXhPcXFCY0NwLWpwbGNXT1FramIxZGNNcVRRUVR6LWt6NVFEb0czaDI4N1JIMk9xaU5jRzVJMVc4VUNHaTNaUTdaaDI4TFR6REQ1VTZUZzROOEdEZGhqSTAtbEg4X2JFelFRQlBaZnJoOEZJdnJ4VS1sXzhCZTdrVFdjdmV1U21YTFlxdU0?oc=5",
+    "title": "Autonomous drone aiming for 350 km/h among first projects of Czech university's privately funded interdisciplinary grant",
+    "source": "Oshkosh Northwestern",
+    "published": "Wed, 09 Dec 2026 14:13:18 GMT",
+    "topic": "Drones",
+    "category": "research",
+    "one_line": "A Czech university has launched a privately funded project to build an autonomous drone capable of reaching 350 km/h, marking one of its first interdisciplinary grants.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "high-speed flight",
+      "research project"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzcE12VVk2dWRyVWRqSEN4VE9PRXVEU1lnbThCTEcxUHEyTDM3ai1jT3JDRlR6VmNqRXUyN18xSDF5SU5LYVNsai02TGNGT00tbDZ3YlNMMGZqeVlDaHFKTFJRZE1XeWlRaTdRd2I3SkVQZw?oc=5",
+    "title": "First Surgery for Neuralink Pivotal Trial for ALS Patients Performed at The Miami Project to Cure Paralysis at University of Miami Miller School of Medicine",
+    "source": "University of Miami",
+    "published": "Mon, 28 Dec 2026 18:34:11 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink performed the first surgery of its pivotal trial for ALS patients at the University of Miami, implanting a brain-computer interface to help paralyzed people communicate.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "ALS",
+      "paralysis",
+      "neural implant",
+      "clinical trial"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTkdSdWY2a0JncDJEcGJnTEpud29BYU91c1drbmt6R0lUeUxuMEtsZTgwOFk3V1ByaDVRVW1abnJqU2NPR2RyeFpNNTBRVmtVSVdjanpZRWdHdzFadGNmQlU5U2V3d2JiVHNwYjFYbXRBSE5kaWNYcjlzSjFoNkszU0Q3NVJmYy1HbEVIcg?oc=5",
+    "title": "Neuralink User Makes His Sony Headphones Mind-Controlled",
+    "source": "Tesla North",
+    "published": "Mon, 28 Dec 2026 15:32:11 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "other",
+    "one_line": "A Neuralink patient hacked his Sony headphones to respond to neural signals, demonstrating a practical workaround for brain-computer interface applications beyond the company's clinical protocol.",
+    "companies": [
+      "Neuralink",
+      "Sony"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural control",
+      "implant",
+      "consumer device integration"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://bostondynamics.com/news/boston-dynamics-and-hyundai-expand-partnership-with-spot-deployment-at-hyundai-facilities/",
+    "title": "Boston Dynamics and Hyundai expand partnership with Spot deployment at Hyundai facilities",
+    "source": "Boston Dynamics",
+    "published": "",
+    "topic": "Physical AI & Humanoids",
+    "category": "launch",
+    "one_line": "Boston Dynamics and Hyundai are deploying Spot robots across Hyundai manufacturing facilities to handle physical tasks on the production line.",
+    "companies": [
+      "Boston Dynamics",
+      "Hyundai"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "robotics deployment"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://bostondynamics.com/news/boston-dynamics-introduces-next-generation-stretch-robot/",
+    "title": "Boston Dynamics introduces next generation Stretch robot",
+    "source": "Boston Dynamics",
+    "published": "",
+    "topic": "Physical AI & Humanoids",
+    "category": "launch",
+    "one_line": "Boston Dynamics unveiled a next-generation version of Stretch, its warehouse robot designed to automate box handling and logistics tasks.",
+    "companies": [
+      "Boston Dynamics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "warehouse automation",
+      "robotics"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://bostondynamics.com/news/boston-dynamics-and-amazon-expand-strategic-partnership-to-accelerate-atlas-deployment-in-customer-operations/",
+    "title": "Boston Dynamics Doubles Down on Commercial Robotics, From Amazon Warehouses to Austin",
+    "source": "Boston Dynamics",
+    "published": "",
+    "topic": "Physical AI & Humanoids",
+    "category": "launch",
+    "one_line": "Boston Dynamics rolled out a slate of announcements signaling its push from research lab to industrial supplier: a next-generation Stretch robot for warehouse box handling, an expanded partnership with Amazon to put its humanoid Atlas to work in real customer operations, a new Austin facility to grow manufacturing and staff, and a tie-up with Clearpath and OTTO Motors to bring its 'physical AI' software to other companies' mobile robot fleets. Together the moves read as a company racing to turn years of viral robot videos into recurring industrial contracts.",
+    "companies": [
+      "Boston Dynamics",
+      "Amazon",
+      "Clearpath",
+      "OTTO Motors"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "deployment",
+      "warehouse automation",
+      "expansion",
+      "manufacturing",
+      "robotics",
+      "partnership",
+      "mobile robots"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://bostondynamics.com/news/boston-dynamics-and-amazon-expand-strategic-partnership-to-accelerate-atlas-deployment-in-customer-operations/",
+        "title": "Boston Dynamics Doubles Down on Commercial Robotics, From Amazon Warehouses to Austin",
+        "source": "Boston Dynamics"
+      },
+      {
+        "url": "https://bostondynamics.com/news/boston-dynamics-to-open-austin-facility-and-expand-team/",
+        "title": "Boston Dynamics to open Austin facility and expand team",
+        "source": "Boston Dynamics"
+      },
+      {
+        "url": "https://bostondynamics.com/news/boston-dynamics-introduces-next-generation-stretch-robot/",
+        "title": "Boston Dynamics introduces next generation Stretch robot",
+        "source": "Boston Dynamics"
+      },
+      {
+        "url": "https://bostondynamics.com/news/boston-dynamics-clearpath-and-otto-motors-announce-partnership/",
+        "title": "Boston Dynamics, Clearpath, and OTTO Motors announce partnership",
+        "source": "Boston Dynamics"
+      }
+    ],
+    "body": "<p>Boston Dynamics this week unveiled a cluster of announcements that, taken together, amount to the clearest statement yet that the company once famous for robots doing backflips wants to be known instead for robots doing inventory. The Waltham, Massachusetts-based firm said it is expanding its partnership with Amazon to put its Atlas humanoid to work inside real customer operations, introduced a next-generation version of its warehouse robot Stretch built for box handling, announced a new facility in Austin to grow manufacturing and staff, and struck a partnership with Clearpath Robotics and its OTTO Motors unit to extend its \"physical AI\" software onto other companies' mobile robot fleets.</p>\n\n<p>The Amazon news is the headline act. Atlas has spent years as a lab demonstration — parkour, dance routines, the occasional cartwheel — and the expanded deal marks its move toward Amazon's actual warehouse floors, where the measure of success is not agility but uptime. The new Stretch, meanwhile, is a more modest but perhaps more consequential product: a purpose-built machine for unloading trailers and moving boxes, the unglamorous backbone of e-commerce logistics. The Austin facility signals that Boston Dynamics expects to need the manufacturing capacity to match that ambition, while the Clearpath and OTTO Motors tie-up suggests the company sees its software — the \"physical AI\" that lets robots perceive and navigate the world — as a product in its own right, licensable to other robot makers rather than locked inside Boston Dynamics hardware alone.</p>\n\n<p>The significance here is less about any single robot than about a business model finally catching up to the spectacle. Boston Dynamics has long been the industry's most visible name and its most ambiguous business: a company whose videos generated millions of views but whose revenue model, under a succession of owners from Google to SoftBank to Hyundai, remained murky. Pairing Atlas with Amazon's operations gives it something it has lacked — a customer with the scale and logistics appetite to generate recurring, provable demand rather than one-off pilots. That matters because humanoid robotics as a sector has been overrun with demonstrations and underrun with deployments; Amazon's warehouses are exactly the kind of structured, high-volume environment where a humanoid's case is easiest to prove and hardest to fake.</p>\n\n<p>For the broader economy, the moves point toward a familiar but intensifying trade-off: warehouse automation that promises efficiency gains for e-commerce and logistics while raising the now-standard questions about what happens to the human workers alongside the machines. Amazon has spent a decade mechanizing its fulfillment centers, and layering Atlas and Stretch onto that infrastructure extends a trend already reshaping warehouse employment. For the robotics industry, Boston Dynamics licensing its software to Clearpath and OTTO Motors is arguably the subtler move — a bet that the company's lasting value may lie not in building every robot itself, but in supplying the intelligence that makes other companies' robots usable at scale.</p>",
+    "slug": "boston-dynamics-doubles-down-on-commercial-robotics-from-ama-ad06b2"
+  },
+  {
+    "url": "https://bostondynamics.com/news/boston-dynamics-to-open-austin-facility-and-expand-team/",
+    "title": "Boston Dynamics to open Austin facility and expand team",
+    "source": "Boston Dynamics",
+    "published": "",
+    "topic": "Physical AI & Humanoids",
+    "category": "launch",
+    "one_line": "Boston Dynamics is opening an Austin facility and expanding its team as the humanoid robotics company scales manufacturing and operations.",
+    "companies": [
+      "Boston Dynamics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "expansion",
+      "manufacturing"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://bostondynamics.com/news/boston-dynamics-clearpath-and-otto-motors-announce-partnership/",
+    "title": "Boston Dynamics, Clearpath, and OTTO Motors announce partnership",
+    "source": "Boston Dynamics",
+    "published": "",
+    "topic": "Physical AI & Humanoids",
+    "category": "other",
+    "one_line": "Boston Dynamics, Clearpath, and OTTO Motors form a partnership to integrate physical AI capabilities into mobile robotics platforms.",
+    "companies": [
+      "Boston Dynamics",
+      "Clearpath",
+      "OTTO Motors"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "humanoid",
+      "robotics",
+      "partnership",
+      "mobile robots"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://bostondynamics.com/news/boston-dynamics-and-volvo-ce-expand-partnership/",
+    "title": "Boston Dynamics and Volvo CE expand partnership",
+    "source": "Boston Dynamics",
+    "published": "",
+    "topic": "Physical AI & Humanoids",
+    "category": "other",
+    "one_line": "Boston Dynamics and Volvo CE expand their partnership to advance automation in construction equipment.",
+    "companies": [
+      "Boston Dynamics",
+      "Volvo CE"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "construction automation",
+      "partnership"
+    ],
+    "first_seen": "2026-12-29T00:03:12",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
