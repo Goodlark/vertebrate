@@ -155756,7 +155756,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -155886,7 +155886,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -156300,7 +156300,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -156379,7 +156379,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -156805,7 +156805,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -156874,7 +156874,7 @@
     "first_seen": "2026-12-23T20:25:22",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -157854,7 +157854,7 @@
     "first_seen": "2026-12-24T20:26:45",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -158265,7 +158265,7 @@
     "first_seen": "2026-12-25T20:22:56",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -159017,7 +159017,7 @@
     "first_seen": "2026-12-26T19:15:17",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -159205,7 +159205,7 @@
     "first_seen": "2026-12-26T19:15:17",
     "week": "2026-W52",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [],
     "body": "",
@@ -159596,7 +159596,7 @@
     "first_seen": "2026-12-27T19:23:34",
     "week": "2026-W52",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -160474,7 +160474,7 @@
     "first_seen": "2026-12-29T00:03:12",
     "week": "2026-W53",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": true,
     "sources": [],
     "body": "",
@@ -160777,7 +160777,7 @@
     "first_seen": "2026-12-29T00:03:12",
     "week": "2026-W53",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": false,
     "sources": [
       {
@@ -160928,7 +160928,7 @@
     "first_seen": "2026-12-29T00:03:12",
     "week": "2026-W53",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -161037,7 +161037,7 @@
     "first_seen": "2026-12-29T21:42:20",
     "week": "2026-W53",
     "why": null,
-    "duplicate": true,
+    "duplicate": false,
     "folded": false,
     "sources": [],
     "body": "",
@@ -161459,7 +161459,7 @@
     "first_seen": "2026-12-29T21:42:20",
     "week": "2026-W53",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -162060,7 +162060,7 @@
     "first_seen": "2026-12-29T21:42:20",
     "week": "2026-W53",
     "why": null,
-    "duplicate": false,
+    "duplicate": true,
     "folded": true,
     "sources": [],
     "body": "",
@@ -162250,5 +162250,1076 @@
     ],
     "body": "<p>In the past several weeks, Neuralink's small but growing roster of implant recipients has quietly expanded the job description of a brain-computer interface. One participant rigged his Sony headphones to respond to neural signals, bypassing the company's intended software entirely. Another has begun chatting with Grok, Elon Musk's AI chatbot, using thought alone. In the clinical trial, paralyzed participants are now steering wheelchairs by mind. And the company's first implant recipient, whose identity has become something of a recurring character in Neuralink's public narrative, says the device beats existing assistive technology \"leaps and bounds.\" None of this happened at a splashy press event or in a single city; it has trickled out from patients themselves, posting and demonstrating as they go, which is rather the point.</p>\n\n<p>Neuralink has always sold itself on two tracks: the sober, FDA-supervised clinical trial, aimed at restoring function to people with paralysis, and the more speculative Musk-inflected vision of humans merging with AI. These recent episodes braid the two together. A wheelchair steered by thought is squarely in the first category — the kind of measurable, clinically legible outcome that regulators and skeptical neurologists will want to see repeated, replicated, and published. A patient wiring his own headphones to his implant, or holding a conversation with Grok without lifting a finger, belongs to the second: evidence that once you give people a reliable channel from brain to computer, they will find uses for it that no engineer anticipated.</p>\n\n<p>That improvisational energy is, in a sense, the real news here. Assistive technology has historically been built for patients, not by them; a eye-tracking device or a sip-and-puff switch does what its designers intended and little else. A Neuralink user hacking his own headphones suggests something closer to an open platform, where the implant becomes infrastructure other consumer gadgets can be bolted onto. That's a meaningfully different product category, with different competitors, different regulatory questions, and a different ceiling on usefulness.</p>\n\n<p>It also matters that Neuralink is the one telling these stories, often through the patients' own voices rather than its own press releases — testimonial validation that costs the company nothing and buys it a great deal, especially as competitors like Synchron and Blackrock Neurotech pursue less invasive or more narrowly clinical approaches. \"Leaps and bounds\" is not a peer-reviewed outcome measure, but it is the kind of line that travels, and Neuralink knows it. For an industry still working out whether brain implants will remain a niche medical intervention or become something closer to a new kind of personal computer, these small, improvised demonstrations — a wheelchair, a chatbot, a pair of headphones — are doing a surprising amount of work to answer that question before the clinical data fully catches up.</p>",
     "slug": "neuralink-patients-expand-what-a-thought-can-do-3c52e2"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQckZFR3ZQTXhlSlNTdXp0Yzc5U1hhb2czTEIzT1hCZ3NxY3l0YUxOMnZMc3J3dklrakowUktzQ0ltTDRweENvMVpHcWtmYVRjZkt0QTh4Q1ZyaFRKMTVRVjl0OVJiRU1XZno4WWRHcFozSzFoSDNQampjTWhqZXRYQ19ReDZPRG5IaXlXQUM5MjA4amowQnlwMHgwaFAwaVB0LURLcFdpWHhfb1EtMmc?oc=5",
+    "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+    "source": "The Robot Report",
+    "published": "Wed, 30 Dec 2026 21:34:45 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Anyware Robotics explains why robot demonstrations rarely become production systems, arguing its deployment engine bridges the gap.",
+    "companies": [
+      "Anyware Robotics"
+    ],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics deployment",
+      "production systems"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1daMUZ0aHAxUy1rZzFOU2NrRmI0MHlBM1hQQk5hTUdCUE9VcHd0LTRMVnJ3aVhFZG9oUEljSXNmVFRMVkRrbU5SN0RUcF90dkx0QjJpbFc3WFVLMjZxbVRjV0hWNjQ4Ry1EQ1VwWkxKV0RkRlh6YlhwMXRxU1FPTHZQVUZ6RVNyX1N2UE1TejV4QQ?oc=5",
+    "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences",
+    "source": "AgiBot",
+    "published": "Tue, 29 Dec 2026 12:00:11 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "AGIBOT unveiled NORA, a humanoid robot designed to perform and interact with audiences, marking the company's push into entertainment-grade physical AI.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robot performance",
+      "entertainment"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSzdmSGVDdmJOR3B3cnRyZ0tIYUxaN1ZlbGdkMEtUSFAzV21xVnQwWExzSkt5UWlrYVJQekQ4aGZDUlRBel92cXpIb3l2b25oaUEzVFFRbUplOVhXakpXRDZoUmRwNFp0QkhLbWE0LXJnRUpkVFZPUmNnOUwwT0NxSTFvWTBPcjdiWlF1YWtFa2VnZFZ4V0JOX3QzbUtHYW4tc1hEdFBaS1NFV0pZNjh2SnJhUExZXzJXSF8xRkZJdzNkM1F0OFE0Z2xBUmlrblIzM3V5c0hTakRwT3pkdzViNkRR?oc=5",
+    "title": "AgiBot Unveils Hyper-Realistic Humanoid Robot NORA, Commercial Version Expected in 2027",
+    "source": "Gasgoo",
+    "published": "Wed, 30 Dec 2026 13:58:56 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "AgiBot unveiled NORA, a humanoid robot designed to pass for human, with commercial availability promised for 2027.",
+    "companies": [
+      "AgiBot"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robot"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5",
+    "title": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
+    "source": "Forbes",
+    "published": "Tue, 29 Dec 2026 23:51:31 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "1X delivered its first Neo humanoid robots ahead of schedule, marking an early milestone in the company's push to commercialize physical AI.",
+    "companies": [
+      "1X"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics",
+      "deployment"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVzNSd1hoQXMyeS1VRFRCSERVV1BNb2lPWEpqX3p3c1U3bEEwVjc5eElaRWFKVkZqYXFmV3gwaXpRSzNqLVEtSW1YeWU2MmxjMG5WRy0zMnRMTTNaajE2dHNydl9wMzU4LVJmalNwa1ZEVzM1MEU3Rl9TQWpTSU05S1NTeEZ5NWdnSzVrbDBRRXBMRVN6a3U1RkFQMUdqUQ?oc=5",
+    "title": "Humanoid robot wins over residents in Barcelona",
+    "source": "NBC News",
+    "published": "Wed, 30 Dec 2026 10:58:59 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "A humanoid robot deployed in Barcelona has gained acceptance among local residents, though no specific robot type, company, or concrete outcomes are reported.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "public acceptance"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYi1hYlBUbXExOXZDZEFyc0NTRFpDWGllUEtsM21wRDBZWFJPT2o3eG56SG9tTXNpdHp3ek1pT0RPWXFtYnh1cEphMVF5RVJSSHN0aXhtc2hJMGJwcUZpVlg1TDZpWG1ReEdzUHZ1eU9DV3N1WWcwbVFFTFZINTdOanBUYTNYZUl5Zl96NnZZbHVFRno0ZG0xTHRzUDhZOFlVZDVndVZkWXpPaUI3blk3UThRY3c2UQ?oc=5",
+    "title": "China's Humanoid Companion Robot Makers Face Production Hurdles as Demand Takes Off",
+    "source": "Yicai Global",
+    "published": "Wed, 30 Dec 2026 11:12:12 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "Chinese humanoid robot makers struggle to scale production as orders surge, exposing manufacturing bottlenecks in an emerging market still finding its footing.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "production"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzT3hjd3BvRE8wTC1Bb2sxanBoVVhzTVRkTUtVeE5oQVBqUTdSU2gtREg0dFNxejJLaVlFbHdKMEk5SXpQY0dCNFZkcWR2VEgzbms0bzIwTWdvVjRsM3RGd19B?oc=5",
+    "title": "Chinese consumer-grade humanoid robot hits 5,000-unit production milestone",
+    "source": "Global Times",
+    "published": "Wed, 30 Dec 2026 08:41:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "A Chinese humanoid robot for consumers reaches 5,000 units manufactured, marking the first mass-production milestone for the category.",
+    "companies": [
+      "Global Times does not manufacture the robot; the article does not name the robot maker"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "manufacturing",
+      "consumer robotics"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNakpDOFF0eWlDYkR6cnJyMDVGY3lRN0I1Y1hDX1U1WTRYSHhfSGM4elc1SUVEeDVIOU9wdU1VYmxFRktpaE1PT1I1SFVnaXFzbWUtWVlHOURTR3BEbXI1dEd3c1RkMUdjaFBHaTVsWTlFbUxuOTRJeFlpOUQydFAwTF85YlNsX2pT?oc=5",
+    "title": "Meet NORA: AGIBOT’s new humanoid robot build to entertain crowds",
+    "source": "Interesting Engineering",
+    "published": "Wed, 30 Dec 2026 14:09:00 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "AGIBOT unveiled NORA, a humanoid robot designed to perform and engage audiences, marking an expansion beyond industrial applications.",
+    "companies": [
+      "AGIBOT"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "entertainment",
+      "robotics"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb3VudV9yMFZLVm9pcXIyaUcxUThTMjZ5c29qMlFibGtOcEE1eC0zTXhCblU0MS1BbW1PM3Y3dmFQNUt5UzRZLXlpXzJZTUd2MGdWMGJEQ0V5YXh4WWJVdzR4TTlIaWNMWThnZHdsMlIwNHJqdFZVeUhyZHd5X21RNURGM3Q2Mk90SVU2M1Z1UmFmVXBMQVBtdXV4bw?oc=5",
+    "title": "Physical AI takes over CES 2027, and every robot needs a connection",
+    "source": "Cubic3",
+    "published": "Wed, 30 Dec 2026 14:01:37 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "An industry observer notes that robots dominating CES 2027 highlights the growing dependence on connectivity infrastructure.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "physical AI",
+      "robotics",
+      "connectivity",
+      "CES 2027"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQc0IybjBNNWZ5QWJmQzZCWTZaYm55Ql9lcTh4OWZFQjVVMldhcm9hWjhjOTZJcFlicVdqdllVakxpcElfN2ZWa05OMUcwMUR0bTVqRnoxZjVCekJaSjI2aV9UZG0tRlJsQjNYSVJSN2FycjlZeUpwcTRJQzBEME53ZjZhX0kxaTE0MWx5NFNCQ05oZlhRWEJVTHpWSWNySzk2dUhSalZ0bk5teXJQa2p3cmFRY0hnUlBjbHdGZFdqc0pMYVJGalVqTHNDd1dFZUp2YndibG1FX0lmNWV4c2J3anhicW1BRTVqdTJ5Z0E2bUh5ZENfclcxaU1hSGYyV1ZCZ2lUTFNKWmlXb3JEZGlNUTdB?oc=5",
+    "title": "Top Article 2026 - What It Takes to Make Humanoid Robots Move Like Humans: The Engineering Behind Joints, Hands, and Precision Control",
+    "source": "Robotics Tomorrow",
+    "published": "Wed, 30 Dec 2026 12:57:17 GMT",
+    "topic": "Physical AI",
+    "category": "opinion",
+    "one_line": "Robotics Tomorrow examines the engineering challenges of building humanoid robots with human-like locomotion and dexterity.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics engineering",
+      "dexterity"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa0h5N2E1VXVuelpDMFVfY3kyYlNOX1J0bWJLZlBoU256d1ZDcmRzOFl5RGhCQmtJWkk2OWJyX1VhUS13bU1Tcll0OWR4Q0thRkxQNzg4aTdDdzZvNUFDNFBFUEtGaXZQSGMwLWw2aDBxTkJUNlI0WlBUelhOQWRXMC1yeG5TY1RCanNlY29UdU4tVzlSZEpTbFZkUlBTQmYzSDdOZjFKZlZ0UDhfeTVOVXY2NFVabmJPZTJwdXF1WjlBRWVh?oc=5",
+    "title": "AgiBot unveils humanoid robot NORA that can play piano and perform over 30 facial expressions",
+    "source": "TechNode",
+    "published": "Wed, 30 Dec 2026 06:20:42 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "AgiBot's NORA humanoid robot demonstrates dexterous manipulation by playing piano while displaying thirty distinct facial expressions.",
+    "companies": [
+      "AgiBot"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "dexterity",
+      "facial expressions"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uSHlUaHhZZnpiSEhhZ2xkbm1faVVqaFFYb1dLWl9XRnJaRjRLaUZ4bExwb19fOGhpLV9aMC1LVTNIM21WTnhRZ2w1ZnR5S3BSWVdxVFVZc21sbk50czE3S2htTkVCVTgzcTVRS1Q3MGpBdw?oc=5",
+    "title": "XPeng humanoid robot 2027 launch",
+    "source": "Startup Fortune",
+    "published": "Wed, 30 Dec 2026 21:59:13 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "XPeng plans to debut a humanoid robot by 2027, extending its ambitions beyond electric vehicles into physical robotics.",
+    "companies": [
+      "XPeng"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "robotics"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcDhGMTEweUNtcTNEYklfU1ZlY0xiZk9JdnBNcFJNUEtEaS1wOTVnWmRfMjV5V2JwSk9McWRkalJSZnhHekgzUDZseVhueUJMdTVZREZmaE1TdjkweEVEZUxVeVZ4ekVnVXVEdFFYNE9Fc0tlTnJPWUFYOWpNNTIyMElXUGY5anBGMEZKamx3S1VoSU9lNGR1UW5BY0o1MVN0bTZNSjBZWkNmVS13UGI1a0c2NzBNZ1NPNlJLbTB5NjBkSS1tRDBreTNKNmxFUzRCcEZpVHlPOGRwdVNnaEwxNXlpNUxPWnVRX3VZbA?oc=5",
+    "title": "Yuandian Robotics achieves mass production and delivery of 5,000 consumer-grade humanoid robots",
+    "source": "Gasgoo",
+    "published": "Wed, 30 Dec 2026 14:08:52 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "Yuandian Robotics has delivered 5,000 consumer-grade humanoid robots to market, marking a rare milestone in mass production outside China's state-backed programs.",
+    "companies": [
+      "Yuandian Robotics"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "mass production",
+      "consumer robotics"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDhUZWs5LWI5M21HV0JXQ1FHdFpUWVoyQW1KTUxQZE1sWjQ1ekFsYUNsT2x4b0VWR2l6SVI4cUk4TVlQMTNxMzMxd21wN0tiMmxkTm8xU1ZHNVFCdUd1X0FLM21ybjZ1TFhMOWdzUzFwUUNSd3RWR2JQQVBhM2xib0NWNF9uakhidmVCcWlCem82cVlvU1BCZDB6YmFyTjBTT1Y0LUdB?oc=5",
+    "title": "1X begins delivering its NEO humanoid robot to the first homes in California",
+    "source": "Arageek",
+    "published": "Wed, 30 Dec 2026 12:17:05 GMT",
+    "topic": "Physical AI",
+    "category": "launch",
+    "one_line": "1X has begun shipping its NEO humanoid robot to California homes, marking the first real-world deployment of the bipedal machine.",
+    "companies": [
+      "1X"
+    ],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "home robotics",
+      "deployment"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15R25GNGl6bEVxMDJfTXlJYjBTaEF0SnlValo1eUpSVHNjS3pVMU4tM0ZGYjRLeVFsVFBXRTZiZE1TdFR3WFpRcGZsQUlSR0tLNlh3TjdST01YMTh0M3dJ0gFcQVVfeXFMTk02ZGdGM2x5SUtJUk1HeXdrMmhLUVNFLVFEMThYZXkxYTFyUlh4d0Y5ZWJvSGxlM2dqZHp4bUplcEFzR2RsS3VpbEMtR3g3d3IwWFNnODhkSzdGMUc?oc=5",
+    "title": "Humanoid robot wins over residents in Barcelona",
+    "source": "Modern Ghana",
+    "published": "Wed, 30 Dec 2026 11:20:00 GMT",
+    "topic": "Physical AI",
+    "category": "other",
+    "one_line": "A humanoid robot deployed in Barcelona generates positive public reaction, though no concrete operational details or deployments are specified.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "public response"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNjMweHB0cVBPWDdJRnlkWWFQTGtnWkhiVndpMWRNYjVBT1VTNzUzSHRSSDRZX0NRbHNRNWZFY3U0Q2E3UXZmd2RTbi1Oc2dWUlczSDEtTzlGSkFfdGVnQUtQdnVIV21fT1pQMnNfTldTbVowUGVZS1ZhX01jekF3OVdjUEU0ekRxdXpXaXVQcVdKQVAtUXZlOE1lRVlmSTVJLVhNcnJpYXRqS2JGdUpOdGM2MzMxZV9IQ2JoSTNPMlJSMEwydGR3dWF5bTZ2LVVmQnozbDVjZWNfY2VLdGFZ?oc=5",
+    "title": "Korea Issues Fence-Free Humanoid Robot Safety Guide: Cutting Power Can Topple Walking Robots",
+    "source": "Tech Times",
+    "published": "Wed, 30 Dec 2026 12:39:38 GMT",
+    "topic": "Physical AI",
+    "category": "research",
+    "one_line": "South Korea's safety regulator issued guidelines for deploying humanoid robots without physical barriers, warning that sudden power loss can destabilize bipedal machines mid-stride.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "humanoid",
+      "physical AI",
+      "safety",
+      "robotics regulation"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcDY2akpFNVAxUlZaakFGQndqNlR1UXJmdW8zWThINUdJV0NLSUE4d0lRQTFUNjdRVXItajJNVWluWUpfb0VFLTE0MjBBcXpmSkhSUjdBUkRpTnR3M2VOWUYwTHNWOG00ZnR6TVY3Yjc0TzhCRUtiUV9BeVJ6SVBnOEJIOEFQUzJUbUdVa2R2YVpiQ0RFVTlnTHI4Y1M0UFgwdFVZSzRDSDRmZnFI?oc=5",
+    "title": "Waymo suspends Los Angeles service ahead of severe weather",
+    "source": "Los Angeles Times",
+    "published": "Wed, 30 Dec 2026 20:17:15 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo halted its Los Angeles driverless taxi service as severe weather approached the region.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "service suspension"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3gtTlEtVXlhT2tzNXRsWHZxOVNyVHNrZkRTdjlnd0swZGVQVmRqMFAza3BsbkpTYTlCUF93c09UaDV1d1I5eERFUjk4VHI1ZEQxd0Jsb1NVUk9tQmpYR0xGSUFNSzdhaU1ZcUVvOUFPZXlNVTZzZEN3TWhoaXdZSEhwU2xNTnFqbTA3MXJKZG8zVVZFVlRvS2ZHWG1xX3VVeXRHSGYtWk4tVm11MjVXVzk0dGMwdW5kQ1HSAcIBQVVfeXFMTVNuc04wYy0xRTVWUWQ1S0dIdVBQUWtIdi1uZ1lsdUg3bGptZDRrUEx2WXBqVWR2UzVvZlpPYUplQWY3d1pISXFZRk9PNXAtX0JLaGlEVlJwUEtzaFY5Qll0eVEyYlpobElHRzZidzF6dWw0X056QnZRRUF5U1pTMlVNdUFKbU56dG9CblBFbmtlOHFaNjJGVjZLdzFmUkhZSFNUcERmYWlkR3NFOHdxV3hUbmY1X2FzY0pOaV9HZndxNkE?oc=5",
+    "title": "Waymo temporarily halts LA operations due to severe weather threat",
+    "source": "NBC Los Angeles",
+    "published": "Wed, 30 Dec 2026 23:14:44 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo suspended its driverless taxi service in Los Angeles ahead of severe weather, a rare operational pause for the company's largest deployment.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "operations",
+      "weather"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSm9fSmVFY01xMUJaX2F0OXFVOE5RUzlOM2gzZFZoRTlrNnBCTGRfMTh6RXNEYWh0eFQ2aUw0eTZRSUp2SzRSMUR5al9PODlnV1AyVzg2aHNtZTdBS1UzSWNabGxwTXZ3bFNEVkJGRmUtU3JGMzVDVnFMbjJxS09jMkhlOVZVTXl0bmRJSWw2bWZKbDNTMlI2UFhDOUthVGgwdEdEOEZBRS1NWm1OZHpIem9UbDVzMm1tQ2o0Q0F5elhDZllwY2dPYkZPbVUyV243QWlzNmhBWGxLLWJPSE9KNTdNVTk?oc=5",
+    "title": "Tesla's Driverless Promises Meet Real-World Friction",
+    "source": "KVUE",
+    "published": "Wed, 30 Dec 2026 22:25:37 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Tesla's push into autonomy is colliding with the messiness of actual streets and actual passengers. In Austin, a blind rider is publicly pressing Tesla to fix accessibility and safety shortcomings in its Robotaxi service, while early buyers of the company's Cybercab are discovering, car by car, just how limited 'self-driving' still is in practice.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicle",
+      "accessibility",
+      "safety",
+      "autonomous vehicles",
+      "self-driving limitations"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSm9fSmVFY01xMUJaX2F0OXFVOE5RUzlOM2gzZFZoRTlrNnBCTGRfMTh6RXNEYWh0eFQ2aUw0eTZRSUp2SzRSMUR5al9PODlnV1AyVzg2aHNtZTdBS1UzSWNabGxwTXZ3bFNEVkJGRmUtU3JGMzVDVnFMbjJxS09jMkhlOVZVTXl0bmRJSWw2bWZKbDNTMlI2UFhDOUthVGgwdEdEOEZBRS1NWm1OZHpIem9UbDVzMm1tQ2o0Q0F5elhDZllwY2dPYkZPbVUyV243QWlzNmhBWGxLLWJPSE9KNTdNVTk?oc=5",
+        "title": "Tesla's Driverless Promises Meet Real-World Friction",
+        "source": "KVUE"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PWm0wZ3V2NURuaWVvN2xZRFhXUDRhRnRSblJJSndxdFJ2OXlSNzlCT0wzeHhwdjlYbUNOQzJDYU9WSmJhem5NWjFWdU9WVERFUlhPbUhLTGZqeVVEeUEtdVJQYnJUbXU3ajRhZG9mS1NFb21PZGxueTBpbDdodw?oc=5",
+        "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
+        "source": "InsideEVs"
+      }
+    ],
+    "body": "<p>In Austin this month, a blind resident who has become one of Tesla's most vocal local riders began publicly pressing the company to fix what he describes as accessibility and safety shortcomings in its Robotaxi service. His complaints, aired to KVUE, are not abstract: they concern the basic mechanics of how a rider who cannot see is supposed to confirm a pickup, locate a door handle, or trust that a car without a human driver will stop for him at all. At the same time, early owners of Tesla's Cybercab — the stripped-down, steering-wheel-free robotaxi the company has staked its future on — are posting their own findings, car by car, according to InsideEVs. The verdict so far is less a verdict than a running list of caveats: the car handles some streets fine and others not at all, and \"self-driving\" turns out to mean something narrower than the marketing suggested.\n\n</p>\n\n<p>Taken together, these two stories are less about any single glitch than about the gap between Tesla's timeline and the world's. Elon Musk has spent a decade promising that full autonomy is a year or two away; Austin was supposed to be the proof. Instead, the rollout is surfacing the unglamorous engineering work that autonomy skeptics have warned about for years — not the heroic edge case of a child darting into traffic, but the mundane edge case of a blind man trying to figure out, without eyes, whether the car in front of him is actually his.</p>\n\n<p>That matters for reasons beyond one company's stock price. Robotaxis have been pitched, in part, as a mobility breakthrough for people who cannot drive themselves — the blind, the elderly, the disabled. If the first real-world test of that promise is a disabled rider having to lobby a trillion-dollar company through local news to make the basics work, it suggests accessibility was bolted on rather than designed in. Regulators watching Austin, and the dozen or so other cities where Tesla hopes to expand, will take note: safety audits for autonomous vehicles have mostly focused on collision avoidance, not on whether the service is usable by the people who need it most.</p>\n\n<p>The Cybercab owners' experience points to a quieter but equally consequential problem. A robotaxi fleet only works as a business if the software generalizes — if the car that drives fine in Austin also drives fine in Phoenix, in the rain, at night. Owners finding the limits street by street suggests Tesla's system is still closer to a patchwork of learned behaviors than a general solution, which is precisely the criticism its competitors in the autonomy field have leveled for years. For an industry that has oversold \"full self-driving\" since roughly 2016, and for an investing public that has priced Tesla as though the problem is already solved, these small, granular failures are the real news: not a crash, not a scandal, just the slow, visible friction of a promise meeting a sidewalk.</p>",
+    "slug": "tesla-s-driverless-promises-meet-real-world-friction-25f6dd"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVg2QzZIenN5T2dxbXh1R2hrUHBZLTRWLVNFSzZGTWJfRGh2X0pSYmV3UXFVbTVvSWdESFhFbEl1eHBxRzgwS05aS1U0M0xhdEJLNUZIZFVKS2FjTFpOa0JMMXBlVm9rTzdvS0lLN3d2MTQtbmJvbWM5NzRSelNiMjdpcTZCczl3c3ZtRTB2LXNEWVNsUjF4alVzdzJMTDBFaUdwQ0RidGY?oc=5",
+    "title": "Waymo driverless vehicles greenlighted for some of Delaware County",
+    "source": "Delco Times",
+    "published": "Wed, 30 Dec 2026 19:14:14 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo wins regulatory approval to operate driverless vehicles in parts of Delaware County, Pennsylvania.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "regulatory approval",
+      "deployment"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nbUdtOG5vN1JOQUVPYWphTWp4QklDcU5Kb1FKNElGQldZbnVKZjhhR0FHd3VoZWduTkRhVXN4WlJBR2tPUzlEWEQ3Mmo3TFJVRHNNR1FzbzlDaGNBT3lHOWtXYkRvX1VxWEk0eTh0TQ?oc=5",
+    "title": "Uber, Lyft face robotaxi pressure from Tesla and Waymo",
+    "source": "Transport Topics",
+    "published": "Wed, 30 Dec 2026 19:00:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Uber and Lyft confront competitive threats from Tesla and Waymo's autonomous vehicle ambitions.",
+    "companies": [
+      "Uber",
+      "Lyft",
+      "Tesla",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "robotaxi",
+      "driverless",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVVNtcFZmcTVWdmR0elVNeHZWX240ZjZnZ3Q5YlBPRktCYkZGd0FudXJRRFJzRzB0b1p6ODNvUnRTZmhBVlV6dkMyNHZWLWxmeW82OGQ5b1dkTkNWUFhsSFFDY0daV2RkdVRZOWhTUmtvc3VmS1hid1JsX3NUa1JPUVJYazBXdVUwc1lGUlgxN0tjUdIBlwFBVV95cUxOdmYxLU9RMG41VDhpVUV5Mnk3WURhQ3ZnQnJpaXljaHJJMjR4c2dzQmpPb21ON01hQTNEUjVDUHNHR09xVmpjOGR4cE9heUZjVjRJWmNFeVJxX0hldVRpUHFMTnFsbURHOFFqQmYxaERfX083R2IyQlhwQTM4Q0FqeUtMOUc0WlNEeFJyM09CWWlESlRDOTZj?oc=5",
+    "title": "Rental company employee cited in Tampa red light Waymo crash",
+    "source": "FOX 13 Tampa Bay",
+    "published": "Tue, 29 Dec 2026 22:10:42 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Waymo autonomous vehicle ran a red light in Tampa, resulting in a citation for a rental company employee involved in the incident.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "safety",
+      "accident"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVGlzVV94U1VVa1VTSUdFYmI0V0t0NDhCaTMweFFXby1zTU1nZlluMWlvV2llRm1qZEZ4TG43Z2JUZS13d2ZQcW1zRlcwLVdDT3FUNFBfTGsxamJPeVoxdTFNLVZ3Tk1lZGxNbmRkUXhzU1V6QUFDbGNxYVRxQkZOVHVLZUE3OVdxUXlfUElJYXZ1RDZRUXBzYmVEU0lJREdqaXc?oc=5",
+    "title": "Waymo Temporarily Suspends Service in LA",
+    "source": "MyNewsLA.com",
+    "published": "Wed, 30 Dec 2026 22:59:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Waymo has temporarily halted its driverless robotaxi operations in Los Angeles, though the company did not immediately specify the cause or duration of the suspension.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSlUwQmd6QUdmZTdqX245a3BSWWN6b3ZiajFXMVJOSzlNVWtwVjRzNGptZmh2RHVmNHItZG1jeHVfelZqZjFsLW0xUWpmVjV3SEktbHdZd3g3ckNnQkg2OUtBRVA3d013WFpfNy1sZzU2Zl9kYlp6UzFQVjB2UXh6c1Y5X0d5eVNwdkd3YUd5TGxmSVhIMXVraXZFWWtUMmxhS213NjFpNmxfVm9KS0g0cUlmUjI2MERJT0VPd193REpGTUI0aWpiVg?oc=5",
+    "title": "PA approved driverless cars; when will Waymo be in Philly?",
+    "source": "USA Today",
+    "published": "Wed, 30 Dec 2026 16:31:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "Pennsylvania approved driverless vehicles, raising questions about when Waymo will deploy in Philadelphia.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWlMwbTFUczNMd3dsakw1bmVpbUEwU3RHcElZRWVabE5IQnVBRTRsdGpZbU9Nc2dkN1RKZlRxR1k4OXJWWmNyeDctdHVZdGtleTRXdHM0eUE4WE51VmxvNGdBdlViTlpRNW5UaWxBNWxoQWtBQ2pnUm5YbFZiLUllNm1xaFZFdGo0VnJzN3U5QkZneDRCVGR6ZGFUdkExV2NkakNqM1NtLUNrbzRLcTR0c0J2dDc2UGZ0d1Jv?oc=5",
+    "title": "Tesla and Waymo are prepping self-driving cars for Boston roads. Is the state ready?",
+    "source": "The Boston Globe",
+    "published": "Wed, 30 Dec 2026 22:22:10 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Tesla and Waymo are preparing to deploy autonomous vehicles on Boston roads, testing the state's regulatory readiness for driverless cars.",
+    "companies": [
+      "Tesla",
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "deployment",
+      "regulation"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdXFKMlcxY1dlRzZfOG0yOVp1Nm85MDNsZEtEY2gzUkhSUzRtSDZ3QTBJY3pLZFFtZG90Tk04cVRCMm9nN0VNMTNnbFctM3F1WFhCeGlNR1ZfdG9OTjVuZ0ktTnJ3ckhsQmlCcVFldDcwb3RIYmJ6T2dGdU91d09TeWJ6YTgxZlFxRnFuQmszbS1CajVackg0b1VYQzJBTVlVdmRUQVgwcURBZ1hTTEJmZnBlbnlxWmlZUEHSAdoBQVVfeXFMTU84WmpLU0F0S0tiYS1ValZucF9pNTRGZHFwTmltTUxUQVhqdUVCOFNTbFduNHdacEtyWHREZ043NktldTM5NmpuM2VPWkZod09pbTZkb2lKRmZfYVZFcEZjVkZmaFJkUU5oUnUxYXduQi1OYm1CZ1BZZUtRLTJPUDkwSHlhWE1IQ1N0Zll6OTl5NGhCNlZzZnl4dlZCZjNVNXhtTVRlaF9La3BsQ3AxM1F3M2ZKVHpxc0VmSXNRMFVXbndpN3hYbjNydzk3QS1UMzh2MW9GLW9SR3c?oc=5",
+    "title": "Waymo Driverless Cars Approved In Delco: Here Are The Towns Where They'll Take The Streets",
+    "source": "Patch",
+    "published": "Wed, 30 Dec 2026 14:55:32 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo wins regulatory approval to operate driverless cars across multiple towns in Delaware County, Pennsylvania.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "regulatory approval"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUhSMWQ3ZmNhUmdZeGpTRUljS3ZlZ1BkSDRpeVJCT2RtaGRGVmZYYWtOS0xqVk5KX1pvcERackZ3TUR1S1pfZ0Q2alJsMXkwb25hV3JOaEgtU2VCeWw5RVZNRkJ3Nm1sM0VTejNYZmZ6VExTZkFtWlBaSmphcTBsWGlVaVN3dko3WXh5bmhpVUN1ZkNkM1HSAaoBQVVfeXFMUFlXLTlIQWhKTEZVQUNXQWlIWnUyUkZRQ1NSUEVWUWgzdnA1WHhkeThZME1tWk9WTUZhX1BlTnFCak82eklzQ1B4a0s2VGVCdWRmNjBWdXhWVUpsSVN1QWpCTmFXdGpNVlYxaVlsaWVvd1ViV3VlMXl1SGVvRU5jZXFhNmJwT2U2bmNQY0RYY0h0MzI0cnhvVnh0elRYZzFKdWFPbl9XRm1hYkE?oc=5",
+    "title": "Waymo Pushes East While Hitting Potholes in LA and Tampa",
+    "source": "NJ.com",
+    "published": "Wed, 30 Dec 2026 15:00:00 GMT",
+    "topic": "Driverless",
+    "category": "launch",
+    "one_line": "Waymo keeps expanding its robotaxi footprint — winning regulatory approval in Pennsylvania's Delaware County and announcing a 2027 launch in Philadelphia that has New Jersey eyeing its own rollout — even as it stumbles closer to home. The company abruptly suspended service in Los Angeles without explaining why, and in Tampa one of its robotaxis left the scene of a crash caused by a red-light-running rental car, reviving questions about how autonomous vehicles are supposed to handle accident protocol.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "robotaxi",
+      "autonomous vehicles",
+      "regulatory approval",
+      "deployment",
+      "autonomous vehicle",
+      "safety",
+      "incident"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUhSMWQ3ZmNhUmdZeGpTRUljS3ZlZ1BkSDRpeVJCT2RtaGRGVmZYYWtOS0xqVk5KX1pvcERackZ3TUR1S1pfZ0Q2alJsMXkwb25hV3JOaEgtU2VCeWw5RVZNRkJ3Nm1sM0VTejNYZmZ6VExTZkFtWlBaSmphcTBsWGlVaVN3dko3WXh5bmhpVUN1ZkNkM1HSAaoBQVVfeXFMUFlXLTlIQWhKTEZVQUNXQWlIWnUyUkZRQ1NSUEVWUWgzdnA1WHhkeThZME1tWk9WTUZhX1BlTnFCak82eklzQ1B4a0s2VGVCdWRmNjBWdXhWVUpsSVN1QWpCTmFXdGpNVlYxaVlsaWVvd1ViV3VlMXl1SGVvRU5jZXFhNmJwT2U2bmNQY0RYY0h0MzI0cnhvVnh0elRYZzFKdWFPbl9XRm1hYkE?oc=5",
+        "title": "Waymo Pushes East While Hitting Potholes in LA and Tampa",
+        "source": "NJ.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVg2QzZIenN5T2dxbXh1R2hrUHBZLTRWLVNFSzZGTWJfRGh2X0pSYmV3UXFVbTVvSWdESFhFbEl1eHBxRzgwS05aS1U0M0xhdEJLNUZIZFVKS2FjTFpOa0JMMXBlVm9rTzdvS0lLN3d2MTQtbmJvbWM5NzRSelNiMjdpcTZCczl3c3ZtRTB2LXNEWVNsUjF4alVzdzJMTDBFaUdwQ0RidGY?oc=5",
+        "title": "Waymo driverless vehicles greenlighted for some of Delaware County",
+        "source": "Delco Times"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdkE1YW91MkppM3V4aXJvbGQ2X2RmVTVXa05IMWJDVGs3V0F2MXV5UGxsTUotT0FFNExuWmgtZHVaWDFUenc2cER5UGR2SENwM2RVeGh2ZGpkMW9GcC1ReVV0VWFWNlJ4eUJTT3NfR3ZLVFJvMXpMWU41ZG9vNkV2dnNnRzJnanFfMkx0V2RnOF94M2EyNF90eE1QR2VaZ0FhUldXb0Nsa2FQRjZtQUhHd0xpV2duQkN6d2QyVHdwM3RNUWlsUXZpWFUyM2ZvTjF3NlFCeFlFUjc?oc=5",
+        "title": "Waymo Robotaxi Left Scene of Tampa Crash After Rental Car Ran Red Light",
+        "source": "NewsRadio WFLA"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVGlzVV94U1VVa1VTSUdFYmI0V0t0NDhCaTMweFFXby1zTU1nZlluMWlvV2llRm1qZEZ4TG43Z2JUZS13d2ZQcW1zRlcwLVdDT3FUNFBfTGsxamJPeVoxdTFNLVZ3Tk1lZGxNbmRkUXhzU1V6QUFDbGNxYVRxQkZOVHVLZUE3OVdxUXlfUElJYXZ1RDZRUXBzYmVEU0lJREdqaXc?oc=5",
+        "title": "Waymo Temporarily Suspends Service in LA",
+        "source": "MyNewsLA.com"
+      }
+    ],
+    "body": "<p>Waymo's expansion machine ground forward this week on one coast while sputtering on the other. In Pennsylvania, regulators cleared the company to run driverless vehicles in parts of Delaware County, and Waymo confirmed it will bring its robotaxi service to Philadelphia in 2027 — a move that has already prompted officials in neighboring New Jersey to ask, out loud, whether they're next. Meanwhile, in Los Angeles, Waymo quietly suspended service altogether, offering no explanation for the pause or a timeline for when cars might return to the streets. And in Tampa, one of its vehicles left the scene of a crash at an intersection after a rental car ran a red light and struck it, reopening a question that has dogged the industry since its earliest pilots: what, exactly, is an empty car supposed to do after an accident?</p>\n\n<p>The contrast is the story. Waymo has built its reputation on a kind of methodical, almost bureaucratic caution — mapping a city block by block, lobbying regulators county by county, treating expansion as a long game rather than a land grab. Philadelphia fits that pattern: a dense East Coast market, a 2027 horizon that gives the company years to tune its maps and its relationships with city hall, and a built-in advertisement for New Jersey, which is watching from across the river the way a neighbor eyes a new restaurant before deciding to book a table.</p>\n\n<p>But the Los Angeles shutdown and the Tampa crash puncture the narrative of inevitability that has carried Waymo past Cruise, past GM's retreat, past a graveyard of failed robotaxi ventures. A service suspension with no stated cause is the kind of silence that invites speculation — mechanical glitch, software fault, a request from regulators, a crash investigation nobody's disclosed yet. In an industry still haunted by Cruise's 2023 unraveling in San Francisco, where a pedestrian-dragging incident and a cover-up allegation erased a company's operating license almost overnight, ambiguity is not a neutral choice. It's a cost.</p>\n\n<p>The Tampa incident cuts closer to the everyday anxieties people have about sharing the road with a car that has no driver to exchange insurance information with, no one to call 911, no one to simply stand there looking stricken. Whether the Waymo vehicle was programmed to pull over and wait, or to continue to a safe stop, or whether its \"leaving the scene\" was a sensor's judgment call rather than a human's, is exactly the kind of procedural gap that state legislatures and insurance regulators have yet to fully resolve. As robotaxis multiply beyond Phoenix and San Francisco into Philadelphia's rowhouse grid and whatever New Jersey decides to greenlight, these are not edge cases. They're the ordinary Tuesday collisions that determine whether the public trusts a car with no one inside it enough to let it keep expanding into new cities — or whether, like in Los Angeles this week, the company itself decides it isn't ready to explain.</p>",
+    "slug": "waymo-pushes-east-while-hitting-potholes-in-la-and-tampa-64c2ce"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdkE1YW91MkppM3V4aXJvbGQ2X2RmVTVXa05IMWJDVGs3V0F2MXV5UGxsTUotT0FFNExuWmgtZHVaWDFUenc2cER5UGR2SENwM2RVeGh2ZGpkMW9GcC1ReVV0VWFWNlJ4eUJTT3NfR3ZLVFJvMXpMWU41ZG9vNkV2dnNnRzJnanFfMkx0V2RnOF94M2EyNF90eE1QR2VaZ0FhUldXb0Nsa2FQRjZtQUhHd0xpV2duQkN6d2QyVHdwM3RNUWlsUXZpWFUyM2ZvTjF3NlFCeFlFUjc?oc=5",
+    "title": "Waymo Robotaxi Left Scene of Tampa Crash After Rental Car Ran Red Light",
+    "source": "NewsRadio WFLA",
+    "published": "Wed, 30 Dec 2026 16:00:00 GMT",
+    "topic": "Driverless",
+    "category": "other",
+    "one_line": "A Waymo robotaxi left the scene of a Tampa intersection collision after a rental car ran a red light, raising questions about autonomous vehicle protocols in accident reporting.",
+    "companies": [
+      "Waymo"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicle",
+      "safety",
+      "incident"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdFZmMHNEUnBRNzY3RE5zc2NsdzBzMXNWWnd0Y0pOamlWUDN3c3BaNUZhWU1fdEIyRmRKZEV0RFdpTzZRdk5RenFkRnFCZmRXUVNvMThvMEh0SnIxRlBSSzdjbzJ1dFYxbkdmZTRBLUdfSGtDeWxYN2J0d2J3YmdHSURTWlo?oc=5",
+    "title": "Can You Make Money by Renting Out a Self-Driving Car? This Company Plans to Find Out",
+    "source": "CNET",
+    "published": "Wed, 30 Dec 2026 13:00:06 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "CNET explores the business model of autonomous vehicle rentals without naming the company or reporting a concrete development.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "business model"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PWm0wZ3V2NURuaWVvN2xZRFhXUDRhRnRSblJJSndxdFJ2OXlSNzlCT0wzeHhwdjlYbUNOQzJDYU9WSmJhem5NWjFWdU9WVERFUlhPbUhLTGZqeVVEeUEtdVJQYnJUbXU3ajRhZG9mS1NFb21PZGxueTBpbDdodw?oc=5",
+    "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
+    "source": "InsideEVs",
+    "published": "Wed, 30 Dec 2026 20:52:00 GMT",
+    "topic": "Driverless",
+    "category": "opinion",
+    "one_line": "Early Tesla Cybercab owners are running into the practical constraints of autonomous driving in real-world conditions.",
+    "companies": [
+      "Tesla"
+    ],
+    "people": [],
+    "themes": [
+      "driverless",
+      "autonomous vehicles",
+      "self-driving limitations"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUdZZXc2TXNPZWgydERXQi1oWHk4c19Sa3FUNmdVODlRWmNnaHFQRDJBWDJ2M2lKLWpTSFo4S1pIbWZ4RURmVDVLSjltT0xQVVNwLXBWbGM5RFZ4LUZwUjQ1LVJKZ0M2bE5zVTVMNVYxWHE4cmNsYzRvVEZyYm1YamhXdFpRc01meVV3Qm9oNEdQSFBqQmJ3dUsxVXUwQ01OM2ZJVm0yUXFvaE1TTEFZWEk3cmtIYU5ydTFBRzZGQ1Vndjd0VTM4?oc=5",
+    "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+    "source": "Military Times",
+    "published": "Wed, 30 Dec 2026 19:36:07 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "U.S. Special Operations Command and the Marines have deployed an autonomous drone-defense system capable of neutralizing Iranian Shahed drones.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "autonomous drone",
+      "air defense",
+      "military deployment"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeFVxQURLMldNWjg3SEZpaVpUeHFMRUpZdG5JM0RrRFh3ejUtUU1TZkhEUmc3Y3FvTUpkWVozTWhzZTdBaGtWTmktakRxMWYxZ3lhV0g1S25lV011Xzl3VlZhWjY1VmdrbURQSHpoaTl5U2dkYkJVdkZOQWlFMDFNSVJYVTRaTFAteXJQVTlJcXNpNm9LTTZPQnZXYlV4bXhvYklHdVBGRUZvU3RWX3htc2ZPbmhXT2FhSXBZSUQ1ZjRsX3NHLXlMZHJ4U1BBWnh2MHI1ZGxn?oc=5",
+    "title": "Fullerton Drone Lab secures $100,000 to integrate quantum AI into autonomous systems",
+    "source": "PR Newswire",
+    "published": "Wed, 30 Dec 2026 17:56:00 GMT",
+    "topic": "Drones",
+    "category": "funding",
+    "one_line": "Fullerton Drone Lab raised $100,000 to develop quantum-AI software for autonomous drones.",
+    "companies": [
+      "Fullerton Drone Lab"
+    ],
+    "people": [],
+    "themes": [
+      "drone",
+      "autonomous systems",
+      "quantum AI",
+      "funding"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVhyODMtNnFGVmtHR3kzVmFRbVBFYi1qRS05bXRjdDMwdUhFd1hiRGFhZGN0WE9GaFBORThjaEw1VTFjMU5fN3Q2MDA4RDcxR1R2N3I5Z0dyUktQOUYyc0djV0hoOFVORDhPZm1KczVwZEstZXVVNm1vTDY0QjV2YWJiQVJsdGxBdDJkLVVOZ005dTY1MDV5dTVFUmJsYVVYTWlhbFNNNFBGMUJ3SkJRQ2hSc0tQRDZOaGtEQlVDeUVBTFpKRmRHTGFjdWlvUUxIdG9jUjFzdk53TzFWSVY0?oc=5",
+    "title": "ZenaTech Announces ZenaDrone IQ Rover Autonomous Ground Vehicle Prototype for Defense and Commercial Applications",
+    "source": "Quiver Quantitative",
+    "published": "Wed, 30 Dec 2026 15:01:00 GMT",
+    "topic": "Drones",
+    "category": "launch",
+    "one_line": "ZenaTech unveiled the ZenaDrone IQ Rover, an autonomous ground vehicle prototype aimed at defense and commercial markets.",
+    "companies": [
+      "ZenaTech"
+    ],
+    "people": [],
+    "themes": [
+      "autonomous vehicles",
+      "ground robotics",
+      "defense",
+      "commercial applications"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMFl5RVJValRZSV8xU0NYTm5tc2p3MnE4NE1IWExqOGxTWHJtUWxPbng3VHFaRXpOWHRrTDRKdjRXekhlNWNTTzZrM2FVdkZXLTdEVGdlQmpCaWx1bHRGdGhjZlF3akx3Y3ZOMm4tNkthMi1TQmFVY2l5cmlJYVVGWkF0UXlESEwwUDdVNkNSNTJUTUs3YS1pejdNMGx4WmNJd3c5ODkxaXlhRHAxTEJ5SUk4eVhYRmtyY2pzREN3?oc=5",
+    "title": "New brain implant helps Michigan woman communicate by converting thoughts to speech",
+    "source": "Michigan Medicine",
+    "published": "Wed, 30 Dec 2026 12:00:00 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Michigan Medicine's brain implant successfully converted a paralyzed woman's thoughts into synthesized speech, demonstrating a significant advance in brain-computer interface technology.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "speech synthesis",
+      "paralysis",
+      "neurotechnology"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0ZZcmRISFdQX0RJMVNDYTBTckFhWjBjUHdtRFVmS3RBd2h5c3lpX0tDbzlXUTJMVkZRRndjYTE2a1hmdEtseEdxMDlRUUJjUk1xQ1JpdUVtdVhXVHNYTy0tMXNScFpRYkZnUU9aZ1h2V2t1ZzMzQVFMc2JEcnJ4RzVOWlJJTGhQZmN0Nk1IY3QzbGZ4T1d2NnQyYnJTczVfUmVMZUhGWE01b0o1T19F?oc=5",
+    "title": "Neuralink's Clinical Trial Widens, With New Milestones From Patients",
+    "source": "Global News",
+    "published": "Tue, 29 Dec 2026 22:49:23 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Neuralink's brain-chip trial keeps expanding and producing results: the company has now implanted its device in six Canadian patients, including a paralyzed man in Ontario, pushing Elon Musk's rollout beyond the U.S. Meanwhile, the trial's second participant, paralyzed for two decades, has used her implant to create visual art, offering an early glimpse of what the technology might do beyond cursor control and typing.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "paralysis treatment",
+      "clinical trial",
+      "paralysis",
+      "motor restoration"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0ZZcmRISFdQX0RJMVNDYTBTckFhWjBjUHdtRFVmS3RBd2h5c3lpX0tDbzlXUTJMVkZRRndjYTE2a1hmdEtseEdxMDlRUUJjUk1xQ1JpdUVtdVhXVHNYTy0tMXNScFpRYkZnUU9aZ1h2V2t1ZzMzQVFMc2JEcnJ4RzVOWlJJTGhQZmN0Nk1IY3QzbGZ4T1d2NnQyYnJTczVfUmVMZUhGWE01b0o1T19F?oc=5",
+        "title": "Neuralink's Clinical Trial Widens, With New Milestones From Patients",
+        "source": "Global News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVhQY0dZVjUwOFFtZnVmTGFfU1hzdVlpdGJWeDdBTlQzYTNsbHl6RUZxVmx3WXZFSmpYUThpa3dJSXVObFlFc1FXY2V6SXJEUjJzd1JfM2tjOWR2ZWxNTXR4aVhka0lOeWRIY1RacEVXNEoydF9ZLVg3LWNLZENDVGR2cDRLdjJmbmp2cEtkd0kxUGlXWmRMRG9DdWlKUmNWUUow?oc=5",
+        "title": "Neuralink Participant Paralyzed 20 Years Creates Art With Her Mind",
+        "source": "BASENOR"
+      }
+    ],
+    "body": "<p>Neuralink has quietly crossed the border. The company confirmed this month that six Canadian patients have now received its brain-computer implant, among them a paralyzed man in Ontario whose case marks the first public acknowledgment that Elon Musk's device is being tested outside the United States. The expansion, reported by Global News, pushes the trial into a second country at a moment when the company is still ramping up enrollment domestically, and it signals that Neuralink's ambitions were never going to stop at the 49th parallel.</p>\n\n<p>The Canadian news arrived alongside a smaller but stranger milestone. The trial's second-ever participant, a woman paralyzed for two decades, has used her implant not to move a cursor or type a sentence — the tasks Neuralink has showcased since its first human trial began — but to produce visual art, directing imagery on a screen with signals read from her motor cortex. It is a modest demonstration, but a telling one: proof that a device built to restore basic digital agency to paralyzed people might also open a door into something closer to self-expression.</p>\n\n<p>Taken together, the two items describe a trial that is widening on two axes at once — geographically, as Neuralink recruits beyond U.S. hospitals, and functionally, as early patients move from proving the chip works to showing what it might be used for. That distinction matters for an industry that has spent years oscillating between skepticism and spectacle. Brain-computer interfaces have existed in research labs for decades, tethered to bulky equipment and single patients in single buildings. Neuralink's pitch has always been that it could make the technology portable, wireless, and eventually common — and a six-patient cohort in Canada, however small, is a step toward testing that claim against a different regulatory system and a different pool of candidates.</p>\n\n<p>The stakes extend past one company's trial data. For the roughly tens of thousands of people living with paralysis from spinal cord injury or disease, a device that restores not just communication but creative output reframes what \"restoring function\" even means — not just email and web browsing, but painting, composition, design. That reframing will shape how insurers, regulators, and hospitals eventually think about reimbursement and access, questions that remain unanswered even as the technical demonstrations accumulate. It also raises the pressure on rivals like Synchron and Onward, who are racing to prove their own implants in parallel trials, aware that Neuralink's combination of Musk's publicity machine and now multinational reach gives it an outsized claim on the narrative of who gets to define this field's timeline. The chip itself is still experimental, the patient numbers still tiny. But the direction — outward, into new countries, and upward, into new kinds of human output — is the story Neuralink wants the public to see.</p>",
+    "slug": "neuralink-s-clinical-trial-widens-with-new-milestones-from-p-7dc538"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVhQY0dZVjUwOFFtZnVmTGFfU1hzdVlpdGJWeDdBTlQzYTNsbHl6RUZxVmx3WXZFSmpYUThpa3dJSXVObFlFc1FXY2V6SXJEUjJzd1JfM2tjOWR2ZWxNTXR4aVhka0lOeWRIY1RacEVXNEoydF9ZLVg3LWNLZENDVGR2cDRLdjJmbmp2cEtkd0kxUGlXWmRMRG9DdWlKUmNWUUow?oc=5",
+    "title": "Neuralink Participant Paralyzed 20 Years Creates Art With Her Mind",
+    "source": "BASENOR",
+    "published": "Wed, 30 Dec 2026 19:05:47 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "launch",
+    "one_line": "Neuralink's second implant recipient, paralyzed for two decades, demonstrated she can create visual art using the brain-computer interface.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "paralysis",
+      "motor restoration"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": true,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNenVWTFFxMnhPNHIwX0lqR1VGUVhWeGhCQ0xKQTg4aEN1UmE2em9kR3FoM2J5NTNEdXB4a0w4cnNyTlNabGt4Nl9DN0VoZzhFTVpYWVRPVEZBckVHTy1kdHQxMGtMX3IzaGVTTmFpUEJEbjZEb2p6VV9vSHlzSXY2c0xzRnR4Q2tqM3EwbE82cVdwMDhpWmpyamdtemU0cG92Q2c5V2tNcG9JaGNBd2kyQ01wUVZZVVRkdjdxYkdmeENKQTQ2QkJjQTdhS2JodkZLYmdQTlFhMy1mTVhFcTNSLUdQWVNoTmIwNXpEc2pEeTdyQQ?oc=5",
+    "title": "Elon Musk's Brain Implant Is ‘Leaps and Bounds Above Everything Else,’ Says Neuralink's First Human Patient",
+    "source": "NewsBreak: Local News & Alerts",
+    "published": "Tue, 29 Dec 2026 19:27:52 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "opinion",
+    "one_line": "Neuralink's first human patient praises Elon Musk's brain implant as superior to competitors, in what amounts to a testimonial rather than a reporting of new technical developments.",
+    "companies": [
+      "Neuralink"
+    ],
+    "people": [
+      "Elon Musk"
+    ],
+    "themes": [
+      "brain-computer interface",
+      "neural implant",
+      "patient testimonial"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": true,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWo1aEZtMF9PemhEZ0pMamQ0dERoVUFxNDJWZ0VXVm0tMlhFQk0tM1FZems1NEtWV0thaDlmZWU4VnpfS2pPVk5hUlVNQ05HWUsxVnBhUWJHY1pPb2xpQXRmeEE1SjRacGZrMjg3LW9fd29TUTJ2SmVzSnlIaWZKY282dVZmLTJwZGtrY2hJQXc3VzRiZnFTQUpQSEx1dw?oc=5",
+    "title": "Hybrid Brain–Computer Interface Doubles Commands with Intentional Blinks",
+    "source": "Bioengineer.org",
+    "published": "Wed, 30 Dec 2026 00:34:51 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "research",
+    "one_line": "Researchers have doubled the command capacity of brain-computer interfaces by incorporating intentional eye blinks as a parallel control channel alongside neural signals.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interface",
+      "neural control",
+      "assistive technology",
+      "signal processing"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12N0FlaHE5V2g3dWFXaWxiRTlpYmFMSDJNTzVWSWFRUDRrMmhzN1AyWkZWekRWb0YzaFhDdDAtMW1GS0pKTUdRRW1jeHQwaFBELWQ0?oc=5",
+    "title": "Brain-Computer Interface Industry Cooling Down: Key Focus Areas for the Coming Year",
+    "source": "36Kr",
+    "published": "Wed, 30 Dec 2026 00:23:37 GMT",
+    "topic": "Brain-Computer Interfaces",
+    "category": "opinion",
+    "one_line": "36Kr surveys the brain-computer interface market's contraction and identifies where the sector's focus will shift in the coming year.",
+    "companies": [],
+    "people": [],
+    "themes": [
+      "brain-computer interfaces",
+      "market analysis"
+    ],
+    "first_seen": "2026-12-30T23:41:57",
+    "week": "2026-W53",
+    "why": null,
+    "duplicate": false,
+    "folded": false,
+    "sources": [],
+    "body": "",
+    "slug": ""
   }
 ]
